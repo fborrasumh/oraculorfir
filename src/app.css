@@ -58,3 +58,13 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 
 .om-fila{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--linea,#e5e5e5)}
 .om-fila:last-child{border-bottom:0}
+.om-nota{margin:10px 0}
+
+/* temario en la corrección, seguridad, tarjetas y curva */
+.om-hecho{margin-top:10px;padding:12px 14px;border-radius:12px;background:#EEF8F3;border:1px solid #BFE3D2}.om-hecho p{margin:0 0 6px}.om-hecho p:last-child{margin-bottom:0}
+.om-seg{margin-top:10px;padding:10px 12px;border-radius:12px;background:#FFF7E8;border:1px solid #F3D9A4}.om-seg p{margin:0 0 4px;font-weight:600}
+.om-tarj .om-enun{font-size:17px}
+.om-evo{width:100%;height:auto;display:block;margin:6px 0}.om-evo-n{margin:0}.om-evo-n b{font-size:30px;color:#6B4FD8}
+
+/* lo que depende del temario se ve solo cuando temario/app.json existe */
+body:not(.con-temario) .om-temario{display:none}

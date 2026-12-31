@@ -12,7 +12,8 @@ self.addEventListener('fetch', e => {
   if (primeroCache) {
     e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(res => { if (res.ok) { const cp = res.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); } return res; })));
   } else {
-    e.respondWith(fetch(e.request, {cache: 'no-cache'}).then(res =>   // no-cache: pregunta siempre al servidor si hay versión nueva { if (res.ok) { const cp = res.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); } return res; })
+    // no-cache: pregunta siempre al servidor si hay versión nueva
+    e.respondWith(fetch(e.request, {cache: 'no-cache'}).then(res => { if (res.ok) { const cp = res.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); } return res; })
       .catch(() => caches.match(e.request, {ignoreSearch: true}).then(r => r || caches.match('index.html'))));
   }
 });

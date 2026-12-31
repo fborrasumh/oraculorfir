@@ -58,9 +58,20 @@ const ej = M.ejemplosRecientes(bq, 'cardio', 2, M.rng(1)); check('ejemplos: reci
 let e = M.registra(null, false, '2026-11-16'); check('fallo → caja 0, vuelve mañana', e.caja === 0 && e.prox === '2026-11-17' && e.ko === 1);
 e = M.registra(e, true, '2026-11-17'); check('acierto en repaso → caja 1, a los 1 día', e.caja === 1 && e.prox === '2026-11-18');
 e = M.registra(e, true, '2026-11-18'); check('caja 2 → 3 días', e.caja === 2 && e.prox === '2026-11-21');
-let d = M.registra(null, true, '2026-11-16'); check('acierto a la primera: no entra en repaso', d.caja === null && d.prox === null && d.ok === 1);
-let z = {caja: 4, prox: '2026-12-01', v: 5, ok: 4, ko: 1}; z = M.registra(z, true, '2026-12-01'); check('caja 5 = dominada: sale del repaso', z.caja === 5 && z.prox === null);
+let d = M.registra(null, true, '2026-11-16'); check('acierto a la primera: vuelve a los 21 días', d.caja === 4 && d.prox === '2026-12-07' && d.ok === 1);
+d = M.registra(d, true, '2026-12-07'); check('…y luego a los 60', d.caja === 5 && d.prox === '2027-02-05');
+d = M.registra(d, true, '2027-02-05'); check('…y después se da por dominada', d.caja === 6 && d.prox === null);
+const mg = M.migraAciertos({a: {caja: null, prox: null, ok: 1, ko: 0, ult: '2026-11-01'}, b: {caja: null, prox: null, ok: 1, ko: 1, ult: '2026-11-01'}});
+check('historial antiguo: los aciertos a la primera entran en el repaso', mg.a.prox === '2026-11-22' && mg.b.prox === null);
+let z = {caja: 5, prox: '2026-12-01', v: 6, ok: 5, ko: 1}; z = M.registra(z, true, '2026-12-01'); check('caja 6 = dominada: sale del repaso', z.caja === 6 && z.prox === null);
 check('pendientes de hoy, los más atrasados primero', M.pendientes({a: {prox: '2026-11-18', caja: 1}, b: {prox: '2026-11-15', caja: 0}, c: {prox: '2026-12-01', caja: 2}, d: {prox: null}}, '2026-11-18').join() === 'b,a');
+check('pendientes: los fallos respondidos «seguro» van primero', M.pendientes({a: {prox: '2026-11-10', caja: 0}, b: {prox: '2026-11-17', caja: 0, sk: true}}, '2026-11-18').join() === 'b,a');
+// plan por tema, neta prevista y consejo de seguridad
+const pt = M.planTemas({x1: {ok: 1, ko: 3}, y1: {ok: 4, ko: 0}}, [['t1', 'Tema 1', 'A', 2], ['t2', 'Tema 2', 'B', 5], ['t3', 'Tema 3', 'B', 9]], {x1: [0, -1], y1: [1, 3]});
+check('plan por tema: previsión × fallo; sin datos al final, por previsión', pt[0].id === 't1' && Math.abs(pt[0].enJuego - 1.5) < 1e-9 && pt[1].id === 't2' && pt[1].enJuego === 0 && pt[2].id === 't3' && !pt[2].datos, JSON.stringify(pt));
+check('neta prevista: Σ esperadas × (acierto − fallo/3)', Math.abs(M.netaPrevista({x1: {ok: 8, ko: 0}, y1: {ok: 0, ko: 1}}, [{id: 'x1', asig: 'A'}, {id: 'y1', asig: 'B'}], [{id: 'A', n: 10}, {id: 'B', n: 20}]) - (10 + 20 * (8 / 9 - 1 / 27))) < 1e-9 && M.netaPrevista({}, [{id: 'x1', asig: 'A'}], [{id: 'A', n: 10}]) === null);
+const cs = M.consejoSeguridad({seguro: {ok: 9, ko: 1}, dudo: {ok: 2, ko: 8}, azar: {ok: 1, ko: 1}});
+check('consejo: contesta si 4p−1 > 0, blanco si no, nada con pocas respuestas', cs[0].consejo === 'contesta' && cs[1].consejo === 'blanco' && cs[2].consejo === null && Math.abs(cs[1].puntos + 0.2) < 1e-9);
 // plan
 const pq = [{id: 'x1', asig: 'A'}, {id: 'x2', asig: 'A'}, {id: 'y1', asig: 'B'}];
 const H = {x1: {ok: 2, ko: 6}, x2: {ok: 0, ko: 2}, y1: {ok: 1, ko: 0}};

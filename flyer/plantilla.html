@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OráculoRFIR · flyer</title>
+<meta name="description" content="OráculoRFIR en una página: predicción del RFIR 2027, simulacros, reto diario, mapa del temario y repaso espaciado. Gratis y sin registro.">
+<link rel="icon" href="../icons/icon-192.png">
+<style>
+@font-face{font-family:Bric;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Bric;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2');font-weight:800}
+@font-face{font-family:Inst;src:url(fonts/instrument-sans-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Inst;src:url(fonts/instrument-sans-latin-600-normal.woff2) format('woff2');font-weight:600}
+@font-face{font-family:Inst;src:url(fonts/instrument-sans-latin-700-normal.woff2) format('woff2');font-weight:700}
+:root{--tinta:#0F2237;--acero:#2E4B6B;--papel:#F3F6FA;--brasa:#E4572E;--melocoton:#FFB38A;--menta:#7FD6C4;--violeta:#6B4FD8;--ambar:#C98200;--azul:#1F6FB2;--verde:#0E8C7A}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4;margin:0}
+html{background:#DCE3EB}
+body{font-family:Inst,system-ui,sans-serif;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.barra{max-width:210mm;margin:16px auto 10px;display:flex;gap:10px;flex-wrap:wrap;padding:0 12px}
+.barra a,.barra button{font:600 14px Inst,sans-serif;padding:9px 14px;border-radius:10px;border:1px solid #B9C6D4;background:#fff;color:var(--tinta);text-decoration:none;cursor:pointer}
+.barra .pri{background:var(--brasa);border-color:var(--brasa);color:#fff}
+.hoja{width:210mm;height:297mm;margin:0 auto 24px;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(15,34,55,.18)}
+@media print{html{background:#fff}.barra{display:none}.hoja{margin:0;box-shadow:none}}
+
+/* cabecera */
+.cab{background:var(--tinta);color:#fff;padding:10mm 14mm 8mm;position:relative}
+.cab::after{content:"";position:absolute;right:-30mm;top:-30mm;width:110mm;height:110mm;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(228,87,46,.55),rgba(228,87,46,0) 62%)}
+.marca{display:flex;align-items:center;gap:10px;position:relative;z-index:1}
+.marca img{width:12mm;height:12mm;border-radius:3mm}
+.marca b{font:800 22px Bric,sans-serif;letter-spacing:-.01em}
+.fecha{margin-left:auto;font:700 12.5px Inst,sans-serif;background:var(--brasa);padding:6px 12px;border-radius:99px;letter-spacing:.02em}
+h1{font:800 38px/1.03 Bric,sans-serif;letter-spacing:-.025em;margin-top:6.5mm;max-width:150mm;position:relative;z-index:1}
+h1 em{font-style:normal;color:var(--melocoton)}
+.lede{font-size:15px;line-height:1.42;color:#C9D6E3;margin-top:3mm;max-width:150mm;position:relative;z-index:1}
+
+/* cifras */
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--brasa);color:#fff}
+.cifras div{padding:3.8mm 4mm 3.8mm 6mm;border-left:1px solid rgba(255,255,255,.28)}
+.cifras div:first-child{border-left:0;padding-left:14mm}
+.cifras b{display:block;font:800 27px/1 Bric,sans-serif;letter-spacing:-.02em}
+.cifras span{font-size:12.5px;line-height:1.3;display:block;margin-top:1.5mm;color:#FFE6DC}
+
+/* cuerpo */
+.cuerpo{padding:6mm 14mm 0;display:grid;grid-template-columns:1fr 64mm;gap:7mm;flex:1;align-content:start}
+h2{font:800 18px Bric,sans-serif;letter-spacing:-.01em;margin-bottom:3mm}
+.funcs{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.f{border-radius:4mm;padding:3.2mm 3.6mm;background:var(--papel);border-top:4px solid var(--c)}
+.f svg{width:7mm;height:7mm;display:block;margin-bottom:1.5mm}
+.f h3{font:700 14px/1.15 Bric,sans-serif;margin-bottom:1.2mm}
+.f p{font-size:11.6px;line-height:1.36;color:#34495F}
+
+.lado{display:flex;flex-direction:column;gap:5mm}
+.peso{background:var(--tinta);color:#fff;border-radius:4mm;padding:4.2mm 5mm}
+.peso h2{color:#fff;font-size:16px;margin-bottom:1mm}
+.peso small{display:block;font-size:11px;color:#9DB6CD;margin-bottom:3mm}
+.bar{margin-bottom:2mm}
+.bar em{font-style:normal}.bar span{display:flex;justify-content:space-between;font-size:12px;font-weight:600;margin-bottom:.8mm}
+.bar i{display:block;height:2.6mm;border-radius:2mm;background:linear-gradient(90deg,var(--brasa),var(--melocoton))}
+.pasos{list-style:none;counter-reset:p}
+.pasos li{counter-increment:p;position:relative;padding-left:10mm;margin-bottom:2.6mm;font-size:12px;line-height:1.38}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:7mm;height:7mm;border-radius:50%;background:var(--violeta);color:#fff;font:800 13px/7mm Bric,sans-serif;text-align:center}
+.pasos b{display:block;font-size:13.4px}
+
+/* pie */
+.pie{margin-top:auto;background:var(--papel);padding:4.5mm 14mm;display:grid;grid-template-columns:27mm 1fr;gap:6mm;align-items:center;border-top:1px solid #DDE5EE}
+.qr{background:#fff;padding:2.4mm;border-radius:3mm;border:1px solid #D8E0E9}
+.qr svg{display:block;width:100%;height:auto}
+.url{font:800 21px Bric,sans-serif;color:var(--brasa);letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:2mm;margin:2.5mm 0}
+.chips span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #D2DCE7;border-radius:99px;padding:3px 9px}
+.cred{font-size:10.4px;line-height:1.4;color:#5D7691}
+</style>
+</head>
+<body>
+<div class="barra"><a href="../">← Abrir OráculoRFIR</a><button class="pri" type="button" onclick="print()">Imprimir o guardar en PDF</button><a href="oraculorfir_flyer.png" download>Descargar imagen</a><a href="oraculorfir_flyer.pdf" download>Descargar PDF</a></div>
+
+<main class="hoja" id="hoja">
+  <header class="cab">
+    <div class="marca"><img src="../icons/icon-192.png" alt=""><b>OráculoRFIR</b><span class="fecha">RFIR 2027 · sábado 23 de enero</span></div>
+    <h1>Estudia para el RFIR 2027 con lo que dicen <em>15 exámenes oficiales</em></h1>
+    <p class="lede">No hay temario oficial. Lo hemos sacado de las preguntas del 2010 al 2026: qué cae, cuánto pesa cada tema y qué sigues fallando tú. Gratis, sin registro y en el móvil.</p>
+  </header>
+
+  <section class="cifras" aria-label="La app en cifras">
+    <div><b>{{NPREG}}</b><span>preguntas oficiales con su respuesta</span></div>
+    <div><b>{{NASIG}}</b><span>asignaturas con su previsión para 2027</span></div>
+    <div><b>{{NTEMAS}}</b><span>temas con ficha, esquema e infografía</span></div>
+    <div><b>{{NTARJ}}</b><span>tarjetas de repaso</span></div>
+  </section>
+
+  <div class="cuerpo">
+    <section>
+      <h2>Qué puedes hacer</h2>
+      <div class="funcs">
+        <article class="f" style="--c:var(--brasa)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#E4572E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <h3>Predicción por asignatura</h3><p>Cuántas preguntas tendrá cada asignatura en 2027, con su margen. Probada a ciegas con exámenes anteriores.</p></article>
+        <article class="f" style="--c:var(--azul)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+          <h3>Mapa del temario</h3><p>{{NTEMAS}} temas por peso y tendencia. Cada ficha resume lo que pregunta el RFIR y cita las preguntas oficiales.</p></article>
+        <article class="f" style="--c:var(--ambar)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C98200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+          <h3>Reto diario y simulacros</h3><p>Diez preguntas al día, iguales para todos, y simulacros en la proporción prevista, puntuados +3/−1.</p></article>
+        <article class="f" style="--c:var(--violeta)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6B4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+          <h3>Repaso espaciado</h3><p>Tus fallos, tus aciertos y las tarjetas vuelven justo antes de que los olvides: 1, 3, 7, 21 y 60 días.</p></article>
+        <article class="f" style="--c:var(--verde)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0E8C7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg>
+          <h3>Plan por tema</h3><p>Te dice en qué temas pierdes más puntos y cómo evoluciona tu neta prevista día a día.</p></article>
+        <article class="f" style="--c:var(--acero)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2E4B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3>¿Contesto o la dejo?</h3><p>Según lo seguro que estabas y lo que aciertas, te dice cuándo te compensa contestar y cuándo dejar en blanco.</p></article>
+      </div>
+    </section>
+
+    <aside class="lado">
+      <section class="peso">
+        <h2>Lo que más pesa en 2027</h2>
+        <small>Preguntas previstas sobre 200</small>
+        {{BARRAS}}
+      </section>
+      <section>
+        <h2>Cómo usarla</h2>
+        <ol class="pasos">
+          <li><b>Mira el mapa</b>Empieza por los temas grandes y los que suben.</li>
+          <li><b>Practica cada día</b>El reto diario y «Practicar este tema».</li>
+          <li><b>Repasa lo que toca</b>«Mi estudio» te dice qué y cuánto.</li>
+        </ol>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="pie">
+    <div class="qr" role="img" aria-label="Código QR de fborrasumh.github.io/oraculorfir">{{QR}}</div>
+    <div>
+      <div class="url">fborrasumh.github.io/oraculorfir</div>
+      <div class="chips"><span>Gratis</span><span>Sin registro</span><span>Funciona sin conexión</span><span>Tus datos no salen del móvil</span><span>Español · English · Português</span></div>
+      <p class="cred">Fernando Borrás Rocher · Universidad Miguel Hernández de Elche. Preguntas y respuestas de los cuadernos y plantillas definitivas del Ministerio de Sanidad. Temario elaborado por Claude Opus 5.6, sin revisión de especialistas. La predicción es una estimación estadística, no una filtración.</p>
+    </div>
+  </footer>
+</main>
+<script>
+/* en pantallas estrechas, la hoja A4 se escala para caber */
+function ajusta(){const h=document.getElementById('hoja'),w=innerWidth;if(matchMedia('print').matches)return;const mm=210*96/25.4;if(w<mm+16){const k=(w-16)/mm;h.style.transform=`scale(${k})`;h.style.transformOrigin='top left';h.style.marginLeft='8px';h.style.marginBottom=`${-(297*96/25.4)*(1-k)+16}px`}else{h.style.transform='';h.style.marginLeft='';h.style.marginBottom=''}}
+addEventListener('resize',ajusta);ajusta();
+</script>
+</body>
+</html>

@@ -15,7 +15,7 @@ const GLOS = [
   ['Instalable y sin conexión', 'En Android o en el ordenador, pulsa «Instalar la app» (o «Añadir a la pantalla de inicio» en el menú del navegador). En iPhone: botón Compartir → «Añadir a pantalla de inicio». Una vez abierta con conexión, la predicción, los simulacros, el reto, el repaso y las imágenes ya vistas funcionan sin internet.'],
   ['Puntuación', 'Como en el RFIR: +3 por acierto, −1 por fallo y 0 en blanco. La «neta» es aciertos menos fallos entre tres.']
 ];
-let S = {sim: null, reto: null, racha: {ultima: null, n: 0}, gen: [], genStats: null, asigSim: 'probable', hist: {}, explic: {}, prac: null, examenIA: null, archivo: []};
+let S = {sim: null, reto: null, racha: {ultima: null, n: 0}, gen: [], genStats: null, asigSim: 'probable', hist: {}, explic: {}, prac: null, examenIA: null, archivo: [], tarj: {}, tses: null, seg: {}, evo: {}, copia: null};
 let ENVIO_OK = false, PRED = {filas: [], anios: []}, VAL = null, relojT = null;
 const BASE_URL = () => location.origin + location.pathname;
 const pct = x => Math.round(x * 100) + ' %';
@@ -105,17 +105,19 @@ $('btnCompartePred').onclick = () => {
 function pintaPregunta(box, ex, modo) {
   const ids = ex.qs, i = Math.min(ex.idx || 0, ids.length - 1), q = preg(ids[i]);
   if (!q) { box.innerHTML = `<p class="empty">${esc(t('No se encontró la pregunta.'))}</p>`; return; }
-  const inm = modo !== 'sim', r = ex.resp[q.id], ver = ex.fin || (inm && r);
+  const inm = modo !== 'sim', r = ex.resp[q.id], ver = ex.fin || (inm && r), elegida = !ver && inm && ex.sel && ex.sel.id === q.id ? ex.sel.op : 0;
   const rejilla = ids.map((id, k) => { const rr = ex.resp[id], qq = preg(id), est = !rr ? '' : (ex.fin || inm) ? (qq && rr === qq.correcta ? 'ok' : 'ko') : 'resp'; return `<button type="button" class="om-cel ${est} ${k === i ? 'act' : ''}" data-ir="${k}" aria-label="${esc(t('Pregunta {0}', k + 1))}">${k + 1}</button>`; }).join('');
   box.innerHTML = `<div class="card om-preg">
     <div class="om-cab"><span class="fa-chip">${esc(t('Pregunta {0} de {1}', i + 1, ids.length))}</span><span class="fa-chip">${esc(nombreAsig(q.asig))}</span>${modo === 'sim' && !ex.fin && ex.limite ? `<span class="fa-chip aviso" id="reloj"></span>` : ''}</div>
     <p class="om-enun">${esc(q.enunciado)}</p>
     ${q.img ? `<a class="om-img" href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="${esc(t('Abrir la imagen a tamaño completo'))}"><img src="${esc(q.img)}" alt="${esc(t('Imagen de la pregunta {0} del RFIR {1}', q.n, q.anio))}" loading="lazy"></a>` : ''}
     <div class="om-ops" role="radiogroup" aria-label="${esc(t('Opciones'))}">${q.opciones.map((o, k) => {
-      const n = k + 1, cls = ver ? (n === q.correcta ? 'ok' : n === r ? 'ko' : '') : (n === r ? 'sel' : '');
-      return `<button type="button" role="radio" aria-checked="${n === r}" class="om-op ${cls}" data-op="${n}" ${ver ? 'disabled' : ''}><b>${n}</b><span>${esc(o)}</span></button>`; }).join('')}</div>
+      const n = k + 1, cls = ver ? (n === q.correcta ? 'ok' : n === r ? 'ko' : '') : (n === (r || elegida) ? 'sel' : '');
+      return `<button type="button" role="radio" aria-checked="${n === (r || elegida)}" class="om-op ${cls}" data-op="${n}" ${ver ? 'disabled' : ''}><b>${n}</b><span>${esc(o)}</span></button>`; }).join('')}</div>
+    ${elegida ? `<div class="om-seg"><p>${esc(t('¿Cómo de seguro estás? Al elegir, se corrige.'))}</p><div class="actions"><button class="btn btn-primary btn-sm" type="button" data-seg="seguro">${esc(t('Seguro'))}</button><button class="btn btn-ghost btn-sm" type="button" data-seg="dudo">${esc(t('Dudo'))}</button><button class="btn btn-ghost btn-sm" type="button" data-seg="azar">${esc(t('Al azar'))}</button></div></div>` : ''}
     ${ver ? `<p class="help">${esc(origenDe(q))}${r ? '' : ' · ' + esc(t('en blanco'))}. ${esc(t('Respuesta correcta: {0}.', q.correcta))}</p>
       <div class="actions" style="margin-top:6px"><button class="btn btn-ghost btn-sm" type="button" data-porque="1">${ico('sparkles')} ${esc(t(S.explic[q.id] || q.ia ? 'Ver la explicación' : '¿Por qué? (IA)'))}</button>${q.demo || q.ia ? '' : `<a class="btn btn-ghost btn-sm" href="${esc(urlAviso(REPO, q))}" target="_blank" rel="noopener">${ico('github')} ${esc(t('Avisar de un error'))}</a>`}</div>
+      ${hechoHTML(q)}${notaHTML(q)}
       <div class="om-exp" data-exp="${esc(q.id)}">${S.explic[q.id] ? expHTML(S.explic[q.id]) : ''}</div>` : ''}
     <div class="actions"><button class="btn btn-ghost btn-sm" type="button" data-mov="-1" ${i === 0 ? 'disabled' : ''}>${ico('left')} ${esc(t('Anterior'))}</button>
       ${!ver && r && modo === 'sim' ? `<button class="btn btn-ghost btn-sm" type="button" data-blanco="1">${esc(t('Dejar en blanco'))}</button>` : ''}
@@ -125,9 +127,14 @@ function pintaPregunta(box, ex, modo) {
   box.onclick = ev => {
     const b = ev.target.closest('button'); if (!b || b.disabled) return;
     if (b.dataset.op) {
+      if (inm) { ex.sel = {id: q.id, op: +b.dataset.op}; guarda(); return RENDER[step](); }   // primero la seguridad, luego se corrige
       ex.resp[q.id] = +b.dataset.op;
-      if (inm) { anota(q, ex.resp[q.id] === q.correcta); if (Object.keys(ex.resp).length === ids.length) (modo === 'reto' ? cierraReto : () => { ex.fin = true; })(); }
-      else if (i < ids.length - 1) ex.idx = i + 1;
+      if (i < ids.length - 1) ex.idx = i + 1;
+      guarda(); return RENDER[step]();
+    }
+    if (b.dataset.seg && elegida) {
+      ex.resp[q.id] = elegida; ex.sel = null; anota(q, elegida === q.correcta, b.dataset.seg);
+      if (Object.keys(ex.resp).length === ids.length) (modo === 'reto' ? cierraReto : () => { ex.fin = true; })();
       guarda(); return RENDER[step]();
     }
     if (b.dataset.porque) return explica(q, box);
@@ -192,7 +199,25 @@ function terminaSim() {
   pintaSim(); window.scrollTo({top: 0});
 }
 /* historial personal (repaso espaciado y plan): solo preguntas con respuesta oficial */
-function anota(q, acierto) { if (q && q.correcta && !q.demo && !q.ia) S.hist[q.id] = registra(S.hist[q.id], acierto, fechaMadrid()); }
+function anota(q, acierto, seg) {
+  if (!(q && q.correcta && !q.demo && !q.ia)) return;
+  const e = S.hist[q.id] = registra(S.hist[q.id], acierto, fechaMadrid());
+  if (acierto) delete e.sk; else if (seg === 'seguro') e.sk = true;   // fallo con seguridad: se repasa primero
+  if (seg) { const c = (S.seg[seg] = S.seg[seg] || {ok: 0, ko: 0}); c[acierto ? 'ok' : 'ko']++; }
+}
+/* ── temario (temario/app.json): tema y hecho de cada pregunta, y tarjetas de repaso ── */
+let TEM = null;
+async function cargaTemario() {
+  if (TEM) return TEM;
+  try { const r = await fetch('temario/app.json', {cache: 'no-cache'}); if (r.ok) { TEM = await r.json(); TEM.idx = Object.fromEntries(TEM.temas.map((x, i) => [x[0], i])); TEM.porId = Object.fromEntries(TEM.tarjetas.map(x => [x[0], x])); document.body.classList.add('con-temario'); } } catch {}
+  return TEM;
+}
+function hechoHTML(q) {
+  const tp = TEM && !q.ia && !q.demo && TEM.preg[q.id]; if (!tp) return '';
+  const tm = TEM.temas[tp[0]];
+  return `<div class="om-hecho"><p><b>${esc(t('Lo que hay que saber'))}</b>${LANG !== 'es' ? ' <small>(' + esc(t('en español')) + ')</small>' : ''}</p>${tp[1] >= 0 ? `<p>${esc(TEM.hechos[tp[1]])}</p>` : ''}
+    <p class="help">${esc(t('Tema «{0}» del temario.', tm[1]))} <a href="temario/#${esc(tm[0])}">${esc(t('Ver la ficha del tema'))}</a></p></div>`;
+}
 
 /* ── 4 · reto diario (mismas 10 preguntas para todos hoy) ── */
 function retoDeHoy() {
@@ -225,7 +250,7 @@ function pintaReto() {
 /* ── «¿Por qué?»: la IA explica la respuesta OFICIAL; no la puede cambiar. Si cree que hoy sería discutible, lo avisa aparte ── */
 const PROMPT_EXP = q => `Eres profesor de una academia de preparación del RFIR. Explica a un estudiante esta pregunta OFICIAL del RFIR ${q.anio}.
 La respuesta correcta es la ${q.correcta}, según la plantilla definitiva del Ministerio de Sanidad: NO la discutas ni la cambies; explica el razonamiento que lleva a ella.${q.imagen ? '\nLa pregunta lleva una imagen que tú no ves: no describas la imagen ni inventes lo que muestra; explica a partir del texto y dilo si hace falta.' : ''}
-Si con los manuales de Física y de Física Médica, los informes de la ICRU y la ICRP, los protocolos del OIEA y la legislación española de protección radiológica vigentes o el conocimiento científico actual esa respuesta te parece desfasada o discutible, dilo SOLO en el campo "aviso" (si no, déjalo vacío).
+Si con los manuales de Física y de Física Médica, los informes de la ICRU y la ICRP, los protocolos del OIEA y la legislación española de protección radiológica vigentes o el conocimiento científico actual esa respuesta te parece desfasada o discutible, dilo SOLO en el campo "aviso" (si no, déjalo vacío).${NOTAS[q.id] ? '\nNota de la app sobre esta pregunta (tenla en cuenta en el aviso): ' + NOTAS[q.id].nota : ''}
 Devuelve SOLO este JSON, en ${langIA()}:
 {"clave":"la idea que hay que saber, en una frase","explicacion":"por qué la ${q.correcta} es la correcta, en 3-5 frases","opciones":["por qué falla o acierta la opción 1, en una frase", "…una por opción, en orden…"],"aviso":"","repaso":"qué tema repasar"}
 
@@ -260,7 +285,7 @@ function pintaEstudio() {
   const pl = plan(S.hist, DATA.preguntas, PRED.filas), conDatos = pl.filter(f => f.datos), total = conDatos.reduce((a, f) => a + f.enJuego, 0);
   $('repasoBox').innerHTML = `<p>${esc(t('Preguntas en tu repaso: {0}. Para hoy: {1}.', enRepaso(S.hist), pend.length))}</p>
     <div class="actions"><button class="btn btn-primary" type="button" id="btnRepaso" ${pend.length ? '' : 'disabled'}>${ico('refresh')} ${esc(pend.length ? t('Repasar {0} ahora', Math.min(30, pend.length)) : t('Nada pendiente hoy'))}</button></div>
-    <p class="help">${esc(t('Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Tras cinco aciertos seguidos se da por dominado.'))}</p>`;
+    <p class="help">${esc(t('Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Lo que aciertas a la primera vuelve a los 21 y a los 60 días, para comprobar que no se ha olvidado. Primero salen los fallos que respondiste «seguro».'))}</p>`;
   $('btnRepaso').onclick = () => { S.prac = {tipo: 'repaso', qs: pend.slice(0, 30), resp: {}, idx: 0, fin: false}; guarda(); pintaEstudio(); };
   $('planBox').innerHTML = !resp ? `<p class="empty">${esc(t('Todavía no has respondido preguntas. Haz el reto diario o un simulacro y aquí verás dónde estás perdiendo más puntos.'))}</p>` : `
     ${conDatos.length ? `<p>${esc(t('Con tu nivel actual, fallarías unas {0} de las 200 preguntas del RFIR 2027 en las asignaturas con datos. Empieza por arriba: ahí es donde más puntos ganas.', Math.round(total)))}</p>` : ''}
@@ -269,6 +294,7 @@ function pintaEstudio() {
       <td>${f.datos ? `<b>${f.enJuego.toFixed(1)}</b>` : `<small class="muted">${esc(t('sin datos (mín. 8)'))}</small>`}</td>
       <td><button class="btn btn-ghost btn-sm" type="button" data-practica="${esc(f.id)}">${esc(t('Practicar'))}</button></td></tr>`).join('')}</tbody></table></div>
     <p class="help">${esc(t('«Preguntas en juego» = preguntas esperadas × tu porcentaje de fallo. Cada pregunta que pasa de fallo a acierto vale 4 puntos (+3 en vez de −1).'))}</p>`;
+  pintaEvo(); pintaTarjetas(); pintaTemas(); pintaSeg(); pintaCopia();
   const box = $('pracBox');
   if (!S.prac) { box.innerHTML = ''; return; }
   const p = S.prac;
@@ -279,6 +305,120 @@ function pintaEstudio() {
     return pintaPregunta($('pracQ'), p, 'practica');
   }
   box.innerHTML = '<div id="pracQ"></div>'; pintaPregunta($('pracQ'), p, 'practica');
+}
+
+/* 8 · neta prevista: un punto por día, con tu acierto actual en cada asignatura */
+function apuntaEvo() {
+  const r = Object.values(S.hist).reduce((a, e) => a + e.ok + e.ko, 0); if (r < 20 || !DATA.real) return null;   // con pocas respuestas la cifra engaña
+  const n = netaPrevista(S.hist, DATA.preguntas, PRED.filas);
+  const hoy = fechaMadrid(), v = Math.round(n * 10) / 10; if (S.evo[hoy] !== v) { S.evo[hoy] = v; guarda(); } return v;
+}
+function pintaEvo() {
+  const v = apuntaEvo(), box = $('evoBox');
+  if (v === null) { box.innerHTML = `<p class="empty">${esc(t('Cuando lleves 20 respuestas a preguntas oficiales verás aquí tu neta prevista y cómo cambia cada día.'))}</p>`; return; }
+  const ps = Object.entries(S.evo).sort((a, b) => a[0].localeCompare(b[0])).slice(-120);
+  let svg = '';
+  if (ps.length >= 2) {
+    const W = 600, H = 150, xs = ps.map(([f]) => Date.parse(f)), ys = ps.map(([, y]) => y), x0 = xs[0], x1 = Math.max(xs.at(-1), x0 + 864e5);
+    const lo = Math.min(...ys), hi = Math.max(...ys), m = Math.max(4, (hi - lo) * 0.15), a = lo - m, b = hi + m;
+    const X = x => 30 + (x - x0) / (x1 - x0) * (W - 50), Y = y => 12 + (b - y) / (b - a) * (H - 34);
+    svg = `<svg class="om-evo" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t('Neta prevista por día: de {0} a {1}', ys[0], ys.at(-1)))}">
+      <line x1="30" x2="${W - 20}" y1="${H - 22}" y2="${H - 22}" stroke="#D8D4CA"/>
+      <polyline fill="none" stroke="#6B4FD8" stroke-width="2.5" points="${ps.map(([f, y]) => `${X(Date.parse(f)).toFixed(1)},${Y(y).toFixed(1)}`).join(' ')}"/>
+      ${ps.map(([f, y]) => `<circle cx="${X(Date.parse(f)).toFixed(1)}" cy="${Y(y).toFixed(1)}" r="3" fill="#6B4FD8"><title>${f}: ${y}</title></circle>`).join('')}
+      <text x="30" y="${H - 6}" font-size="12" fill="#6B6B6B">${ps[0][0]}</text><text x="${W - 20}" y="${H - 6}" font-size="12" fill="#6B6B6B" text-anchor="end">${ps.at(-1)[0]}</text>
+      <text x="4" y="${(Y(hi) + 4).toFixed(1)}" font-size="12" fill="#6B6B6B">${Math.round(hi)}</text><text x="4" y="${(Y(lo) + 4).toFixed(1)}" font-size="12" fill="#6B6B6B">${Math.round(lo)}</text></svg>`;
+  }
+  box.innerHTML = `<p class="om-evo-n"><b>${v.toFixed(1)}</b> <span>${esc(t('netas sobre 200'))}</span></p>${svg}
+    <p class="help">${esc(t('Es la neta (aciertos − fallos/3) que sacarías si contestaras las 200 preguntas con tu acierto actual en cada asignatura, en la proporción que se espera en 2027. Las asignaturas con menos de 8 respuestas usan tu acierto global. Se apunta un punto cada día que abres «Mi estudio».'))}${ps.length < 2 ? ' ' + esc(t('La curva aparece a partir del segundo día.')) : ''}</p>`;
+}
+
+/* 2 · tarjetas del temario con repaso espaciado: primero las que tocan hoy, luego nuevas de los temas donde más puntos ganas */
+function colaTarjetas(asig) {
+  const hoy = fechaMadrid(), vale = id => TEM.porId[id] && (!asig || TEM.temas[TEM.porId[id][1]][2] === asig);
+  const due = pendientes(S.tarj, hoy).filter(vale).slice(0, 30);
+  if (due.length >= 30) return due;
+  const orden = planTemas(S.hist, TEM.temas, TEM.preg).map(f => TEM.idx[f.id]), rango = Object.fromEntries(orden.map((ti, k) => [ti, k]));
+  const nuevas = TEM.tarjetas.filter(x => !S.tarj[x[0]] && vale(x[0])).sort((a, b) => rango[a[1]] - rango[b[1]]).slice(0, Math.min(10, 30 - due.length)).map(x => x[0]);
+  return due.concat(nuevas);
+}
+function pintaTarjetas() {
+  const box = $('tarjBox');
+  if (!TEM) { box.innerHTML = `<p class="help"><span class="spin"></span> ${esc(t('Cargando el temario…'))}</p>`; return; }
+  const ses = S.tses;
+  if (ses && ses.ids.length) {
+    if (ses.idx >= ses.ids.length) {
+      box.innerHTML = `<p><b>${esc(t('Tarjetas terminadas: sabías {0} de {1}.', ses.ok, ses.ids.length))}</b></p><div class="actions"><button class="btn btn-ghost" type="button" id="btnTarjFin">${esc(t('Cerrar'))}</button></div>`;
+      $('btnTarjFin').onclick = () => { S.tses = null; guarda(); pintaTarjetas(); }; return;
+    }
+    const x = TEM.porId[ses.ids[ses.idx]]; if (!x) { ses.idx++; guarda(); return pintaTarjetas(); }
+    const tm = TEM.temas[x[1]], nueva = !S.tarj[x[0]];
+    box.innerHTML = `<div class="om-tarj"><div class="om-cab"><span class="fa-chip">${esc(t('Tarjeta {0} de {1}', ses.idx + 1, ses.ids.length))}</span><span class="fa-chip">${esc(nombreAsig(tm[2]))}</span>${nueva ? `<span class="fa-chip ok">${esc(t('nueva'))}</span>` : ''}</div>
+      <p class="om-enun">${esc(x[2])}</p>
+      ${ses.ver ? `<div class="om-hecho"><p>${esc(x[3])}</p><p class="help">${esc(t('Tema «{0}» del temario.', tm[1]))} <a href="temario/#${esc(tm[0])}">${esc(t('Ver la ficha del tema'))}</a></p></div>
+        <div class="actions"><button class="btn btn-ghost" type="button" data-tj="0">${esc(t('No lo sabía'))}</button><button class="btn btn-primary" type="button" data-tj="1">${esc(t('Lo sabía'))}</button></div>`
+      : `<div class="actions"><button class="btn btn-primary" type="button" data-tj="ver">${esc(t('Ver la respuesta'))}</button></div><p class="help">${esc(t('Dila de memoria antes de girar la tarjeta: recordar es lo que fija.'))}</p>`}</div>`;
+    box.onclick = ev => {
+      const b = ev.target.closest('[data-tj]'); if (!b) return;
+      if (b.dataset.tj === 'ver') ses.ver = true;
+      else { const sabe = b.dataset.tj === '1'; S.tarj[x[0]] = registra(S.tarj[x[0]], sabe, fechaMadrid()); if (sabe) ses.ok++; ses.idx++; ses.ver = false; }
+      guarda(); pintaTarjetas();
+    };
+    return;
+  }
+  box.onclick = null;
+  const hoy = fechaMadrid(), vistas = Object.keys(S.tarj).length, pend = pendientes(S.tarj, hoy).filter(id => TEM.porId[id]).length;
+  const asigs = [...new Set(TEM.temas.map(x => x[2]))];
+  box.innerHTML = `<p>${esc(t('Has visto {0} de {1} tarjetas. Para repasar hoy: {2}.', nf(vistas), nf(TEM.tarjetas.length), pend))}</p>
+    <div class="field"><label for="tarjAsig">${esc(t('De qué'))}</label><select id="tarjAsig"><option value="">${esc(t('Donde más puntos ganas'))}</option>${asigs.map(a => `<option value="${esc(a)}">${esc(nombreAsig(a))}</option>`).join('')}</select></div>
+    <div class="actions"><button class="btn btn-primary" type="button" id="btnTarj">${ico('refresh')} ${esc(t('Repasar tarjetas'))}</button></div>
+    <p class="help">${esc(t('Hasta 30 por sesión: primero las que tocan hoy y luego hasta 10 nuevas. «No lo sabía» la trae mañana; «Lo sabía», a los 21 días la primera vez.'))}</p>`;
+  $('btnTarj').onclick = () => { const ids = colaTarjetas($('tarjAsig').value); if (!ids.length) return toast(t('No hay tarjetas pendientes aquí')); S.tses = {ids, idx: 0, ver: false, ok: 0}; guarda(); pintaTarjetas(); };
+}
+
+/* 5 · plan por tema */
+function pintaTemas() {
+  const box = $('temasBox');
+  if (!TEM) { box.innerHTML = `<p class="help"><span class="spin"></span> ${esc(t('Cargando el temario…'))}</p>`; return; }
+  const pl = planTemas(S.hist, TEM.temas, TEM.preg), con = pl.filter(f => f.datos && f.enJuego > 0), filas = (con.length ? con : pl).slice(0, 12);
+  box.innerHTML = (con.length ? `<p>${esc(t('Hoy te conviene empezar por «{0}» ({1}): ahí pierdes más puntos.', con[0].nombre, nombreAsig(con[0].asig)))}</p>`
+      : `<p class="empty">${esc(t('Aún no tienes 4 respuestas en ningún tema con fallos. Mientras, estos son los temas con más preguntas previstas.'))}</p>`)
+    + `<div class="table-wrap"><table class="om-tabla"><thead><tr><th>${esc(t('Tema'))}</th><th>${esc(t('Esperadas 2027'))}</th><th>${esc(t('Respondidas'))}</th><th>${esc(t('Fallo'))}</th><th>${esc(t('Preguntas en juego'))}</th><th></th></tr></thead><tbody>
+    ${filas.map(f => `<tr><td><b>${esc(f.nombre)}</b><br><small class="muted">${esc(nombreAsig(f.asig))}</small></td><td>${f.esperadas.toFixed(1)}</td><td>${f.respondidas}</td><td>${f.tasa === null ? '–' : pct(f.tasa)}</td>
+      <td>${f.datos ? `<b>${f.enJuego.toFixed(1)}</b>` : `<small class="muted">${esc(t('sin datos (mín. 4)'))}</small>`}</td>
+      <td><button class="btn btn-ghost btn-sm" type="button" data-ptema="${esc(f.id)}">${esc(t('Practicar'))}</button> <a class="btn btn-ghost btn-sm" href="temario/#${esc(f.id)}">${esc(t('Ficha'))}</a></td></tr>`).join('')}</tbody></table></div>
+    <p class="help">${esc(t('«Preguntas en juego» = preguntas previstas del tema en 2027 × tu porcentaje de fallo en sus preguntas oficiales.'))}</p>`;
+}
+document.addEventListener('click', async e => { const b = e.target.closest('[data-ptema]'); if (!b) return; if (await practicaTema(b.dataset.ptema)) { pintaEstudio(); $('pracBox').scrollIntoView({behavior: 'smooth'}); } });
+
+/* 4 · cuándo contestar: tu acierto según lo seguro que estabas */
+function pintaSeg() {
+  const cs = consejoSeguridad(S.seg), nom = {seguro: t('Seguro'), dudo: t('Dudo'), azar: t('Al azar')};
+  $('segBox').innerHTML = !cs.some(c => c.n) ? `<p class="empty">${esc(t('En el reto diario y en los repasos, antes de corregir te pregunto cómo de seguro estás. Con unas respuestas verás aquí cuándo te conviene contestar y cuándo dejar en blanco.'))}</p>` : `
+    <div class="table-wrap"><table class="om-tabla"><thead><tr><th>${esc(t('Seguridad'))}</th><th>${esc(t('Respuestas'))}</th><th>${esc(t('Acierto'))}</th><th>${esc(t('Puntos por respuesta'))}</th><th>${esc(t('Consejo'))}</th></tr></thead><tbody>
+    ${cs.map(c => `<tr><td><b>${esc(nom[c.nivel])}</b></td><td>${c.n}</td><td>${c.p === null ? '–' : pct(c.p)}</td><td>${c.puntos === null ? '–' : (c.puntos > 0 ? '+' : '') + c.puntos.toFixed(2)}</td>
+      <td>${c.consejo === 'contesta' ? `<span class="fa-chip ok">${esc(t('Contesta'))}</span>` : c.consejo === 'blanco' ? `<span class="fa-chip aviso">${esc(t('Deja en blanco'))}</span>` : `<small class="muted">${esc(t('faltan datos (mín. 10)'))}</small>`}</td></tr>`).join('')}</tbody></table></div>
+    <p class="help">${esc(t('Con +3 por acierto y −1 por fallo, cada respuesta vale de media 4 × acierto − 1. Al azar entre cuatro opciones sale 0; si descartas una opción, contestar ya suma. Los fallos que respondiste «seguro» salen primero en el repaso: son los que más se aprenden al corregirlos.'))}</p>`;
+}
+
+/* 7 · copia de seguridad del progreso (todo vive en este navegador) */
+function pintaCopia() {
+  const n = Object.keys(S.hist).length + Object.keys(S.tarj).length, dias = S.copia ? Math.round((Date.parse(fechaMadrid()) - Date.parse(S.copia)) / 864e5) : null;
+  $('copiaBox').innerHTML = `${n >= 30 && (dias === null || dias > 14) ? `<div class="aviso">${esc(dias === null ? t('Aún no has guardado ninguna copia de tu progreso.') : t('Tu última copia es de hace {0} días.', dias))}</div>` : ''}
+    <p>${esc(t('Tu progreso (respuestas, repasos, tarjetas, racha y explicaciones) se guarda solo en este navegador. Si borras sus datos o cambias de móvil, se pierde. Descarga una copia y restáurala donde quieras.'))}</p>
+    <div class="actions"><button class="btn btn-primary" type="button" id="btnCopia">${ico('download')} ${esc(t('Descargar copia'))}</button><label class="btn btn-ghost">${esc(t('Restaurar una copia'))}<input type="file" id="copiaFich" accept=".json,application/json" hidden></label></div>
+    ${S.copia ? `<p class="help">${esc(t('Última copia: {0}.', S.copia))}</p>` : ''}`;
+  $('btnCopia').onclick = () => { S.copia = fechaMadrid(); const {tses, ...estado} = S; dl(`oraculorfir_progreso_${S.copia}.json`, JSON.stringify({app: 'oraculorfir', version: 1, fecha: S.copia, estado}), 'application/json'); guarda(); pintaCopia(); };
+  $('copiaFich').onchange = async ev => {
+    const f = ev.target.files[0]; if (!f) return;
+    try {
+      const j = JSON.parse(await f.text());
+      if (j.app !== 'oraculorfir' || !j.estado || typeof j.estado.hist !== 'object') throw 0;
+      if (!confirm(t('Esto sustituye tu progreso en este navegador por el de la copia del {0}. ¿Seguir?', j.fecha || '?'))) return;
+      S = {...S, ...j.estado, tses: null}; S.tarj = S.tarj || {}; S.seg = S.seg || {}; S.evo = S.evo || {}; migraAciertos(S.hist);
+      await guardaYa(); toast(t('Copia restaurada')); pintaEstudio();
+    } catch { toast(t('Ese archivo no es una copia de OráculoRFIR')); }
+  };
 }
 
 /* ── 6 · banco y exámenes: un RFIR completo de un año, y buscador ── */
@@ -299,6 +439,18 @@ function buscaPinta() {
 $('busTexto').oninput = () => { clearTimeout(buscaPinta.t); buscaPinta.t = setTimeout(buscaPinta, 250); };
 $('busAsig').onchange = buscaPinta; $('busAnio').onchange = buscaPinta;
 $('btnBusPrac').onclick = () => { const ids = baraja(ULTIMA_BUSQUEDA, rng('b' + Date.now())).slice(0, 40); if (!ids.length) return; S.prac = {tipo: 'banco', qs: ids, resp: {}, idx: 0, fin: false}; guarda(); go(6); };
+/* ── práctica de un tema del temario (temario/temas.json): ?tema=nefro-03 ── */
+async function practicaTema(id) {
+  try {
+    await cargaTemario();
+    const ti = TEM && TEM.idx[id]; if (ti === undefined || ti === null) return false;
+    const ids = baraja(DATA.preguntas.filter(q => utilizable(q) && (TEM.preg[q.id] || [])[0] === ti).map(q => q.id), rng('t' + Date.now()));
+    if (!ids.length) return false;
+    S.prac = {tipo: 'banco', tema: TEM.temas[ti][1], qs: ids, resp: {}, idx: 0, fin: false}; guarda();
+    toast(t('Practicando el tema «{0}»: {1} preguntas oficiales.', TEM.temas[ti][1], nf(ids.length)));
+    return true;
+  } catch { return false; }
+}
 function creaExamenAnio(y, tiempo) {
   const qs = DATA.preguntas.filter(q => q.anio === +y && utilizable(q)).sort((a, b) => a.n - b.n);
   if (!qs.length) return false;
@@ -438,6 +590,14 @@ async function calibra(N = 100, rev = '', avance = () => {}) {
   return {fecha: new Date().toISOString().slice(0, 10), prov: PROV[pv1].n, modelo: getMod(), prov2: rev ? PROV[rev].n : PROV[pv1].n, ...metricas(filas), filas};
 }
 let CALIB = null;   // medición publicada (data/calibracion.json)
+let NOTAS = {};   // data/notas.json: preguntas oficiales cuyo criterio ha cambiado o tienen una alegación (no cambia la respuesta oficial)
+async function cargaNotas() { try { const r = await fetch('data/notas.json', {cache: 'no-cache'}); if (r.ok) NOTAS = (await r.json()).notas || {}; } catch {} }
+function notaHTML(q) {
+  const n = !q.ia && NOTAS[q.id]; if (!n) return '';
+  const tit = {desactualizada: 'El criterio ha cambiado desde este examen', discutible: 'Respuesta discutible con los criterios actuales', alegacion: 'Alegación en revisión'}[n.estado] || 'Nota sobre esta pregunta';
+  return `<div class="aviso om-nota"><b>${esc(t(tit))}</b>${LANG !== 'es' ? ' <small>(' + esc(t('nota en español')) + ')</small>' : ''}<br>${esc(n.nota)}
+    ${n.opcion_actual ? '<br>' + esc(t('Hoy sería mejor la opción {0}.', n.opcion_actual)) : ''}<br><small>${esc(t('La respuesta oficial de {0} sigue contando como correcta.', q.anio))} ${esc(t(n.revisada ? 'Revisada por una persona.' : 'Detectado con IA; pendiente de revisión por un profesor.'))}${n.aviso ? ` <a href="${esc(n.aviso)}" target="_blank" rel="noopener">${esc(t('Ver el aviso'))}</a>` : ''}</small></div>`;
+}
 async function cargaCalibracion() { try { const r = await fetch('data/calibracion.json', {cache: 'no-cache'}); if (r.ok) CALIB = await r.json(); } catch {} }
 function calibHTML(c) {
   if (!c || !c.n) return '';
@@ -700,13 +860,15 @@ function pintaClave() {
 /* ── arranque: datos → predicción → enlaces compartidos (?reto, ?sim=…) ── */
 (async () => {
   const p = await cargaEstado(); if (p) S = {...S, ...p};
-  S.archivo = S.archivo || []; S.gen = S.gen || [];
+  S.archivo = S.archivo || []; S.gen = S.gen || []; S.tarj = S.tarj || {}; S.seg = S.seg || {}; S.evo = S.evo || {}; migraAciertos(S.hist);
   if (S.examenIA) { const a = S.archivo.find(X => X.id === S.examenIA.id); if (a) S.examenIA = a; else S.archivo.unshift(S.examenIA); }
   S.gen.forEach(g => { if (!/^g-/.test(g.id || '')) g.id = uid('g-'); });
-  await cargaDatos(); await cargaCalibracion(); calcula(); iniciaUI();
+  await cargaDatos(); await cargaCalibracion(); await cargaNotas(); calcula(); iniciaUI();
+  cargaTemario().then(() => { if (TEM && RENDER[step] && [2, 5, 6].includes(step)) RENDER[step](); });
   const q = new URLSearchParams(location.search);
   if (q.has('reto')) return go(5);
   if (q.get('anio') && creaExamenAnio(q.get('anio'), 'rfir')) return go(2);
+  if (q.get('tema') && await practicaTema(q.get('tema'))) return go(6);
   if (q.get('sim')) { const a = q.get('a') || 'probable'; S.asigSim = a; if (creaSim(q.get('sim'), Math.min(200, Math.max(1, +q.get('n') || 25)), a, 'rfir')) toast(t('Mismo examen que quien te ha retado. ¡Suerte!')); return go(2); }
   go(0);
 })();

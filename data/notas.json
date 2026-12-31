@@ -1,0 +1,13 @@
+{
+ "_instrucciones": [
+  "Notas sobre preguntas oficiales cuyo criterio ha cambiado desde su examen, o que han recibido una alegación.",
+  "La app NUNCA cambia la respuesta oficial: la sigue puntuando y muestra la nota al corregir.",
+  "Para añadir una: copia una entrada, usa el id de la pregunta (AAAA-NNN, se ve en el aviso de error), y rellena:",
+  "  estado: 'desactualizada' (hoy sería mejor otra opción) | 'discutible' (dudosa con criterios actuales) | 'alegacion' (aviso recibido, en revisión)",
+  "  nota: texto para el estudiante, en una o dos frases, con el cambio de guía y su año",
+  "  opcion_actual: número de la opción que hoy sería la mejor, o null",
+  "  origen: quién la ha propuesto (IA, aviso de usuario, profesor…) · revisada: true cuando la ha confirmado una persona · aviso: enlace a la incidencia de GitHub, si la hay",
+  "Para quitar una nota, borra su entrada. Las pruebas de datos comprueban que cada id existe y que los campos son válidos."
+ ],
+ "notas": {}
+}

@@ -426,6 +426,16 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 
 .om-fila{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--linea,#e5e5e5)}
 .om-fila:last-child{border-bottom:0}
+.om-nota{margin:10px 0}
+
+/* temario en la corrección, seguridad, tarjetas y curva */
+.om-hecho{margin-top:10px;padding:12px 14px;border-radius:12px;background:#EEF8F3;border:1px solid #BFE3D2}.om-hecho p{margin:0 0 6px}.om-hecho p:last-child{margin-bottom:0}
+.om-seg{margin-top:10px;padding:10px 12px;border-radius:12px;background:#FFF7E8;border:1px solid #F3D9A4}.om-seg p{margin:0 0 4px;font-weight:600}
+.om-tarj .om-enun{font-size:17px}
+.om-evo{width:100%;height:auto;display:block;margin:6px 0}.om-evo-n{margin:0}.om-evo-n b{font-size:30px;color:#6B4FD8}
+
+/* lo que depende del temario se ve solo cuando temario/app.json existe */
+body:not(.con-temario) .om-temario{display:none}
 </style></head>
 <body>
 <svg style="display:none" aria-hidden="true">
@@ -497,12 +507,12 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
     <h1 data-i18n="hero.h1">Lo que dicen los exámenes RFIR oficiales <em>sobre tu examen de 2027</em></h1>
     <p class="lede" data-i18n="hero.lede">OráculoRFIR cuenta cuántas preguntas ha puesto cada asignatura en los exámenes RFIR oficiales, estima cuántas caerán el 23 de enero de 2027 y te dice cuánto fiarte de esa estimación. Practica gratis con preguntas oficiales y su respuesta de la plantilla definitiva.</p>
     <div class="om-cuenta" id="cuenta" role="status"></div>
-    <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-target"/></svg><span data-i18n="s.empezar">Ver la predicción</span></button><button class="btn btn-ghost btn-big" id="btnInstalar" type="button" hidden><svg class="i"><use href="#i-phone"/></svg><span data-i18n="s.instalar">Instalar la app</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-flame"/></svg><span data-i18n="s.ejemplo">Reto de hoy</span></button></div>
+    <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-target"/></svg><span data-i18n="s.empezar">Ver la predicción</span></button><button class="btn btn-ghost btn-big" id="btnInstalar" type="button" hidden><svg class="i"><use href="#i-phone"/></svg><span data-i18n="s.instalar">Instalar la app</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-flame"/></svg><span data-i18n="s.ejemplo">Reto de hoy</span></button><a class="btn btn-ghost btn-big om-temario" id="btnMapa" href="temario/"><svg class="i"><use href="#i-grid"/></svg><span data-i18n="s.mapa">Mapa del temario</span></a><a class="btn btn-ghost btn-big om-temario" id="btnFlyer" href="flyer/"><svg class="i"><use href="#i-doc"/></svg><span data-i18n="s.flyer">OráculoRFIR en una página</span></a><a class="btn btn-ghost btn-big om-temario" id="btnInfografias" href="infografias/"><svg class="i"><use href="#i-cards"/></svg><span data-i18n="s.infografias">Infografías por tema</span></a><a class="btn btn-ghost btn-big om-temario" id="btnInfografiasPdf" href="infografias/infografias_oraculorfir.pdf"><svg class="i"><use href="#i-download"/></svg><span data-i18n="s.infografiasPdf">Infografías en PDF</span></a></div>
     <div class="actions om-atajos"><button class="btn btn-ghost btn-sm" type="button" data-irpaso="9"><svg class="i"><use href="#i-folder"/></svg><span data-i18n="Mis generadas">Mis generadas</span></button><button class="btn btn-ghost btn-sm" type="button" data-irpaso="6"><svg class="i"><use href="#i-bookmark"/></svg><span data-i18n="Mi estudio">Mi estudio</span></button><button class="btn btn-ghost btn-sm" type="button" data-irpaso="7"><svg class="i"><use href="#i-archive"/></svg><span data-i18n="Banco y exámenes">Banco y exámenes</span></button><button class="btn btn-ghost btn-sm" type="button" data-irpaso="10"><svg class="i"><use href="#i-key"/></svg><span data-i18n="Tu clave de IA">Tu clave de IA</span></button><button class="btn btn-ghost btn-sm" type="button" data-irpaso="8"><svg class="i"><use href="#i-shield"/></svg><span data-i18n="Validación">Validación</span></button></div>
     <p class="fa-inicio" id="inicioProj"></p>
     <div class="fa-autores"><span class="fa-autores-cap" data-i18n="Realizada por">Realizada por</span>
       <div class="fa-autor"><span class="fa-av" style="--c:#E4572E">FB</span><div><b>Fernando Borrás Rocher</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-5519-4573" target="_blank" rel="noopener">ORCID 0000-0002-5519-4573</a></div></div>
-      <p class="fa-idea" data-i18n="s.idea">Basada en OráculoMIR y OráculoRFIR, adaptada al examen RFIR.</p></div>
+      <p class="fa-idea" data-i18n="s.idea">Basada en OráculoMIR y OráculoFIR, adaptada al examen RFIR.</p></div>
   </div>
   <div class="om-estado" id="estadoDatos"></div>
   <h2 class="sec-title" data-i18n="Cómo funciona">Cómo funciona</h2>
@@ -586,10 +596,15 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 
 <!-- 6 · MI ESTUDIO -->
 <section class="screen" data-step="6">
-  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-calendar"/></svg></div><div><h2 data-i18n="s.est">Mi estudio</h2><p class="sh-lede" data-i18n="s.est.lede">Tus fallos vuelven cuando toca, y el plan te dice en qué asignaturas estás perdiendo más puntos según lo que se espera en el RFIR 2027. Todo se calcula y se guarda en tu navegador.</p></div></header>
+  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-calendar"/></svg></div><div><h2 data-i18n="s.est">Mi estudio</h2><p class="sh-lede" data-i18n="s.est.lede">Tus fallos, tus aciertos y las tarjetas del temario vuelven cuando toca, y el plan te dice en qué temas estás perdiendo más puntos según lo que se espera en el RFIR 2027. Todo se calcula y se guarda en tu navegador.</p></div></header>
+  <div class="card"><h3 data-i18n="s.evo">Tu neta prevista</h3><div id="evoBox"></div></div>
   <div class="card"><h3 data-i18n="s.repaso">Repaso espaciado de tus fallos</h3><div id="repasoBox"></div></div>
   <div id="pracBox"></div>
+  <div class="card om-temario"><h3 data-i18n="s.tarj">Tarjetas del temario</h3><div id="tarjBox"></div></div>
+  <div class="card om-temario"><h3 data-i18n="s.temas">Temas donde más puntos ganas</h3><div id="temasBox"></div></div>
   <div class="card"><h3 data-i18n="s.plan">Dónde ganas más puntos</h3><div id="planBox"></div></div>
+  <div class="card"><h3 data-i18n="s.seg">Cuándo contestar y cuándo dejar en blanco</h3><div id="segBox"></div></div>
+  <div class="card"><h3 data-i18n="s.copia">Copia de seguridad</h3><div id="copiaBox"></div></div>
 </section>
 
 <!-- 7 · BANCO Y EXÁMENES -->
@@ -1422,7 +1437,12 @@ const I18N = {
 "hero.lede": "OráculoRFIR counts how many questions each subject has had in the official RFIR exams (Physics), estimates how many will come up on 23 January 2027 and tells you how far to trust that estimate. Practise for free with official questions and the answer from the final answer key.",
 "s.empezar": "See the forecast",
 "s.ejemplo": "Today's challenge",
-"s.idea": "Based on OráculoMIR and OráculoRFIR, adapted to the RFIR exam.",
+"s.mapa": "Syllabus map",
+"s.infografias": "Topic infographics (Spanish)",
+"s.infografiasPdf": "Infographics PDF (Spanish)",
+"s.flyer": "OráculoRFIR on one page",
+"Practicando el tema «{0}»: {1} preguntas oficiales.": "Practising the topic «{0}»: {1} official questions.",
+"s.idea": "Based on OráculoMIR and OráculoFIR, adapted to the RFIR exam.",
 "s.j1b": "Forecast by subject",
 "s.j1s": "How many questions each subject will have, with a margin and a blind test of what it would have got right in other years.",
 "s.j2b": "Likely mock exam",
@@ -1626,7 +1646,7 @@ const I18N = {
 "Preguntas en tu repaso: {0}. Para hoy: {1}.": "Questions in your review: {0}. Due today: {1}.",
 "Repasar {0} ahora": "Review {0} now",
 "Nada pendiente hoy": "Nothing due today",
-"Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Tras cinco aciertos seguidos se da por dominado.": "Each wrong answer comes back the next day; if you get it right, after 1, 3, 7, 21 and 60 days. After five correct answers in a row it counts as mastered.",
+"Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Lo que aciertas a la primera vuelve a los 21 y a los 60 días, para comprobar que no se ha olvidado. Primero salen los fallos que respondiste «seguro».": "Each wrong answer comes back the next day; if you get it right, after 1, 3, 7, 21 and 60 days. What you get right the first time comes back after 21 and 60 days, to check you have not forgotten it. Wrong answers you marked «sure» come first.",
 "Todavía no has respondido preguntas. Haz el reto diario o un simulacro y aquí verás dónde estás perdiendo más puntos.": "You have not answered any questions yet. Do the daily challenge or a mock exam and you will see here where you are losing the most points.",
 "Con tu nivel actual, fallarías unas {0} de las 200 preguntas del RFIR 2027 en las asignaturas con datos. Empieza por arriba: ahí es donde más puntos ganas.": "At your current level, you would miss about {0} of the 200 RFIR 2027 questions in the subjects with data. Start at the top: that is where you gain the most points.",
 "Respondidas": "Answered",
@@ -1657,7 +1677,7 @@ const I18N = {
 "Ver la explicación": "Show the explanation",
 "¿Por qué? (IA)": "Why? (AI)",
 "s.est": "My study",
-"s.est.lede": "Your wrong answers come back when due, and the plan shows in which subjects you are losing the most points given what is expected in the RFIR 2027. Everything is computed and stored in your browser.",
+"s.est.lede": "Your wrong answers, your right answers and the syllabus cards come back when due, and the plan shows in which topics you are losing the most points given what is expected in RFIR 2027. Everything is computed and stored in your browser.",
 "s.repaso": "Spaced review of your wrong answers",
 "s.plan": "Where you gain the most points",
 "s.banco": "Bank and exams",
@@ -1795,6 +1815,16 @@ const I18N = {
 "¿Cómo consigo una clave? Guía paso a paso": "How do I get a key? Step-by-step guide",
 "¿No tienes clave? Así se consigue (y lo que cuesta)": "No key? Here is how to get one (and what it costs)",
 "Ver todo lo que he generado": "See everything I have generated",
+"El criterio ha cambiado desde este examen": "The criterion has changed since this exam",
+"Respuesta discutible con los criterios actuales": "Answer debatable by current criteria",
+"Alegación en revisión": "Appeal under review",
+"Nota sobre esta pregunta": "Note on this question",
+"nota en español": "note in Spanish",
+"Hoy sería mejor la opción {0}.": "Today option {0} would be better.",
+"La respuesta oficial de {0} sigue contando como correcta.": "The official {0} answer still counts as correct.",
+"Revisada por una persona.": "Reviewed by a person.",
+"Detectado con IA; pendiente de revisión por un profesor.": "Detected with AI; pending review by a lecturer.",
+"Ver el aviso": "See the report",
 "sube": "rising",
 "baja": "falling",
 "estable": "stable",
@@ -1810,7 +1840,64 @@ const I18N = {
 "2/3 de acuerdo": "2/3 agree",
 "El reparto por asignaturas es bastante estable: úsalo para repartir tus horas.": "The split by subject is fairly stable: use it to allocate your study hours.",
 "Mejora poco a las referencias sencillas: tómalo como orientación.": "It barely beats the simple baselines: take it as a guide.",
-"No mejora a las referencias sencillas: úsalo solo como orden de prioridad y no dejes ninguna asignatura a cero.": "It does not beat the simple baselines: use it only as a priority order and do not leave any subject at zero."
+"No mejora a las referencias sencillas: úsalo solo como orden de prioridad y no dejes ninguna asignatura a cero.": "It does not beat the simple baselines: use it only as a priority order and do not leave any subject at zero.",
+"s.evo": "Your expected net score",
+"s.tarj": "Syllabus cards",
+"s.temas": "Topics where you gain the most points",
+"s.seg": "When to answer and when to leave blank",
+"s.copia": "Backup",
+"Acierto": "Correct rate",
+"Al azar": "Guessing",
+"Seguro": "Sure",
+"Dudo": "Unsure",
+"¿Cómo de seguro estás? Al elegir, se corrige.": "How sure are you? Choosing marks the answer.",
+"Aún no has guardado ninguna copia de tu progreso.": "You have not saved any backup of your progress yet.",
+"Aún no tienes 4 respuestas en ningún tema con fallos. Mientras, estos son los temas con más preguntas previstas.": "You do not yet have 4 answers with mistakes in any topic. Meanwhile, these are the topics with the most expected questions.",
+"Cargando el temario…": "Loading the syllabus…",
+"Con +3 por acierto y −1 por fallo, cada respuesta vale de media 4 × acierto − 1. Al azar entre cuatro opciones sale 0; si descartas una opción, contestar ya suma. Los fallos que respondiste «seguro» salen primero en el repaso: son los que más se aprenden al corregirlos.": "With +3 per correct answer and −1 per wrong one, each answer is worth on average 4 × correct rate − 1. Guessing among four options gives 0; if you can rule out one option, answering already pays. Wrong answers you marked «sure» come first in the review: they are the ones you learn most from when corrected.",
+"Consejo": "Advice",
+"Contesta": "Answer",
+"Deja en blanco": "Leave blank",
+"Copia restaurada": "Backup restored",
+"Cuando lleves 20 respuestas a preguntas oficiales verás aquí tu neta prevista y cómo cambia cada día.": "Once you have answered 20 official questions you will see your expected net score here and how it changes each day.",
+"De qué": "From",
+"Donde más puntos ganas": "Where you gain the most points",
+"Descargar copia": "Download backup",
+"Restaurar una copia": "Restore a backup",
+"Dila de memoria antes de girar la tarjeta: recordar es lo que fija.": "Say it from memory before flipping the card: recalling is what makes it stick.",
+"En el reto diario y en los repasos, antes de corregir te pregunto cómo de seguro estás. Con unas respuestas verás aquí cuándo te conviene contestar y cuándo dejar en blanco.": "In the daily challenge and in reviews, before marking I ask how sure you are. After some answers you will see here when it pays to answer and when to leave blank.",
+"Es la neta (aciertos − fallos/3) que sacarías si contestaras las 200 preguntas con tu acierto actual en cada asignatura, en la proporción que se espera en 2027. Las asignaturas con menos de 8 respuestas usan tu acierto global. Se apunta un punto cada día que abres «Mi estudio».": "It is the net score (correct − wrong/3) you would get if you answered all 200 questions with your current correct rate in each subject, in the proportion expected for 2027. Subjects with fewer than 8 answers use your overall correct rate. A point is recorded each day you open «My study».",
+"Ese archivo no es una copia de OráculoRFIR": "That file is not an OráculoRFIR backup",
+"Esto sustituye tu progreso en este navegador por el de la copia del {0}. ¿Seguir?": "This replaces your progress in this browser with the backup from {0}. Continue?",
+"Ficha": "Topic page",
+"Tema": "Topic",
+"Respuestas": "Answers",
+"Seguridad": "Confidence",
+"Puntos por respuesta": "Points per answer",
+"Has visto {0} de {1} tarjetas. Para repasar hoy: {2}.": "You have seen {0} of {1} cards. Due today: {2}.",
+"Hasta 30 por sesión: primero las que tocan hoy y luego hasta 10 nuevas. «No lo sabía» la trae mañana; «Lo sabía», a los 21 días la primera vez.": "Up to 30 per session: first the ones due today, then up to 10 new ones. «I did not know it» brings it back tomorrow; «I knew it», after 21 days the first time.",
+"Hoy te conviene empezar por «{0}» ({1}): ahí pierdes más puntos.": "Today you should start with «{0}» ({1}): that is where you lose the most points.",
+"La curva aparece a partir del segundo día.": "The curve appears from the second day.",
+"Lo que hay que saber": "What you need to know",
+"en español": "in Spanish",
+"Lo sabía": "I knew it",
+"No lo sabía": "I did not know it",
+"Neta prevista por día: de {0} a {1}": "Expected net score per day: from {0} to {1}",
+"No hay tarjetas pendientes aquí": "No cards due here",
+"Repasar tarjetas": "Review cards",
+"Tarjeta {0} de {1}": "Card {0} of {1}",
+"Tarjetas terminadas: sabías {0} de {1}.": "Cards done: you knew {0} of {1}.",
+"Tema «{0}» del temario.": "Syllabus topic «{0}».",
+"Ver la ficha del tema": "See the topic page",
+"Ver la respuesta": "Show the answer",
+"Tu progreso (respuestas, repasos, tarjetas, racha y explicaciones) se guarda solo en este navegador. Si borras sus datos o cambias de móvil, se pierde. Descarga una copia y restáurala donde quieras.": "Your progress (answers, reviews, cards, streak and explanations) is stored only in this browser. If you clear its data or change phone, it is lost. Download a backup and restore it wherever you like.",
+"Tu última copia es de hace {0} días.": "Your last backup is {0} days old.",
+"Última copia: {0}.": "Last backup: {0}.",
+"faltan datos (mín. 10)": "not enough data (min. 10)",
+"sin datos (mín. 4)": "no data (min. 4)",
+"netas sobre 200": "net out of 200",
+"nueva": "new",
+"«Preguntas en juego» = preguntas previstas del tema en 2027 × tu porcentaje de fallo en sus preguntas oficiales.": "«Questions at stake» = expected 2027 questions for the topic × your error rate on its official questions."
 },
   pt: {
 "title": "OráculoRFIR · Que disciplinas vão sair no RFIR 2027",
@@ -1819,7 +1906,12 @@ const I18N = {
 "hero.lede": "O OráculoRFIR conta quantas perguntas cada disciplina teve nos exames RFIR oficiais (Física), estima quantas vão sair a 23 de janeiro de 2027 e diz-lhe até que ponto confiar nessa estimativa. Pratique grátis com perguntas oficiais e a resposta da grelha definitiva.",
 "s.empezar": "Ver a previsão",
 "s.ejemplo": "Desafio de hoje",
-"s.idea": "Baseada no OráculoMIR e no OráculoRFIR, adaptada ao exame RFIR.",
+"s.mapa": "Mapa do temário",
+"s.infografias": "Infografias por tema (em espanhol)",
+"s.infografiasPdf": "Infografias em PDF (em espanhol)",
+"s.flyer": "OráculoRFIR numa página",
+"Practicando el tema «{0}»: {1} preguntas oficiales.": "A praticar o tema «{0}»: {1} perguntas oficiais.",
+"s.idea": "Baseada no OráculoMIR e no OráculoFIR, adaptada ao exame RFIR.",
 "s.j1b": "Previsão por disciplina",
 "s.j1s": "Quantas perguntas terá cada disciplina, com uma margem e um teste às cegas do que teria acertado noutros anos.",
 "s.j2b": "Simulado provável",
@@ -2023,7 +2115,7 @@ const I18N = {
 "Preguntas en tu repaso: {0}. Para hoy: {1}.": "Perguntas na sua revisão: {0}. Para hoje: {1}.",
 "Repasar {0} ahora": "Rever {0} agora",
 "Nada pendiente hoy": "Nada pendente hoje",
-"Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Tras cinco aciertos seguidos se da por dominado.": "Cada erro volta a sair no dia seguinte; se acertar, ao fim de 1, 3, 7, 21 e 60 dias. Após cinco acertos seguidos considera-se dominado.",
+"Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Lo que aciertas a la primera vuelve a los 21 y a los 60 días, para comprobar que no se ha olvidado. Primero salen los fallos que respondiste «seguro».": "Cada erro volta no dia seguinte; se acertar, aos 1, 3, 7, 21 e 60 dias. O que acerta à primeira volta aos 21 e aos 60 dias, para confirmar que não esqueceu. Primeiro saem os erros que respondeu «seguro».",
 "Todavía no has respondido preguntas. Haz el reto diario o un simulacro y aquí verás dónde estás perdiendo más puntos.": "Ainda não respondeu a perguntas. Faça o desafio diário ou um simulado e verá aqui onde está a perder mais pontos.",
 "Con tu nivel actual, fallarías unas {0} de las 200 preguntas del RFIR 2027 en las asignaturas con datos. Empieza por arriba: ahí es donde más puntos ganas.": "Com o seu nível atual, falharia cerca de {0} das 200 perguntas do RFIR 2027 nas disciplinas com dados. Comece por cima: é aí que ganha mais pontos.",
 "Respondidas": "Respondidas",
@@ -2054,7 +2146,7 @@ const I18N = {
 "Ver la explicación": "Ver a explicação",
 "¿Por qué? (IA)": "Porquê? (IA)",
 "s.est": "O meu estudo",
-"s.est.lede": "Os seus erros voltam quando é preciso, e o plano diz-lhe em que disciplinas está a perder mais pontos segundo o que se espera no RFIR 2027. Tudo é calculado e guardado no seu navegador.",
+"s.est.lede": "Os seus erros, os seus acertos e os cartões do temário voltam quando toca, e o plano mostra em que temas está a perder mais pontos segundo o que se espera no RFIR 2027. Tudo se calcula e guarda no seu navegador.",
 "s.repaso": "Revisão espaçada dos seus erros",
 "s.plan": "Onde ganha mais pontos",
 "s.banco": "Banco e exames",
@@ -2179,7 +2271,7 @@ const I18N = {
 "Cada pregunta pasa por un panel de cinco agentes; solo se queda lo que lo supera.": "Cada pergunta passa por um painel de cinco agentes; só fica o que o supera.",
 "Todo lo que generas queda guardado en este navegador, en «Mis generadas».": "Tudo o que gera fica guardado neste navegador, em «As minhas geradas».",
 "Por API, OpenAI no usa tus datos para entrenar sus modelos por defecto.": "Por API, a OpenAI não usa os seus dados para treinar os modelos por defeito.",
-"Son complementarios: el chatbot va bien para preguntar dudas; la clave en OráculoRFIR, para generar preguntas y exámenes revisados por el panel. Y recuerda: no hace falta ninguna de las dos para la predicción, los simulacros con preguntas oficiales ni el reto diario.": "São complementares: o chatbot serve para tirar dúvidas; a chave no OráculoRFIR, para gerar perguntas e exames revistos pelo painel. E lembre-se: não precisa de nenhuma das duas para a previsão, os simulados com perguntas oficiais nem o desafio diário.",
+"Son complementarios: el chatbot va bien para preguntar dudas; la clave en OráculoRFIR, para generar preguntas y exámenes revisados por el panel. Y recuerda: no hace falta ninguna de las dos para la predicción, los simulacros con preguntas oficiales ni el reto diario.": "São complementares: o chatbot serve para tirar dúvidas; a chave no OráculoFIR, para gerar perguntas e exames revistos pelo painel. E lembre-se: não precisa de nenhuma das duas para a previsão, os simulados com perguntas oficiais nem o desafio diário.",
 "s.mias.lede": "Tudo o que gerou com IA: os exames do passo 4 e as perguntas soltas do passo 3. Fica guardado neste navegador, sem servidor.",
 "Hacer una copia (JSON)": "Fazer uma cópia (JSON)",
 "Recuperar una copia": "Recuperar uma cópia",
@@ -2192,6 +2284,16 @@ const I18N = {
 "¿Cómo consigo una clave? Guía paso a paso": "Como consigo uma chave? Guia passo a passo",
 "¿No tienes clave? Así se consigue (y lo que cuesta)": "Não tem chave? Veja como se consegue (e quanto custa)",
 "Ver todo lo que he generado": "Ver tudo o que gerei",
+"El criterio ha cambiado desde este examen": "O critério mudou desde este exame",
+"Respuesta discutible con los criterios actuales": "Resposta discutível com os critérios atuais",
+"Alegación en revisión": "Alegação em revisão",
+"Nota sobre esta pregunta": "Nota sobre esta pergunta",
+"nota en español": "nota em espanhol",
+"Hoy sería mejor la opción {0}.": "Hoje seria melhor a opção {0}.",
+"La respuesta oficial de {0} sigue contando como correcta.": "A resposta oficial de {0} continua a contar como correta.",
+"Revisada por una persona.": "Revista por uma pessoa.",
+"Detectado con IA; pendiente de revisión por un profesor.": "Detetado com IA; pendente de revisão por um professor.",
+"Ver el aviso": "Ver o aviso",
 "sube": "sobe",
 "baja": "desce",
 "estable": "estável",
@@ -2207,7 +2309,64 @@ const I18N = {
 "2/3 de acuerdo": "2/3 de acordo",
 "El reparto por asignaturas es bastante estable: úsalo para repartir tus horas.": "A distribuição por disciplinas é bastante estável: use-a para distribuir as suas horas.",
 "Mejora poco a las referencias sencillas: tómalo como orientación.": "Melhora pouco as referências simples: tome-o como orientação.",
-"No mejora a las referencias sencillas: úsalo solo como orden de prioridad y no dejes ninguna asignatura a cero.": "Não melhora as referências simples: use-o só como ordem de prioridade e não deixe nenhuma disciplina a zero."
+"No mejora a las referencias sencillas: úsalo solo como orden de prioridad y no dejes ninguna asignatura a cero.": "Não melhora as referências simples: use-o só como ordem de prioridade e não deixe nenhuma disciplina a zero.",
+"s.evo": "A sua nota líquida prevista",
+"s.tarj": "Cartões do temário",
+"s.temas": "Temas onde ganha mais pontos",
+"s.seg": "Quando responder e quando deixar em branco",
+"s.copia": "Cópia de segurança",
+"Acierto": "Acerto",
+"Al azar": "Ao acaso",
+"Seguro": "Seguro",
+"Dudo": "Tenho dúvidas",
+"¿Cómo de seguro estás? Al elegir, se corrige.": "Que segurança tem? Ao escolher, corrige-se.",
+"Aún no has guardado ninguna copia de tu progreso.": "Ainda não guardou nenhuma cópia do seu progresso.",
+"Aún no tienes 4 respuestas en ningún tema con fallos. Mientras, estos son los temas con más preguntas previstas.": "Ainda não tem 4 respostas com erros em nenhum tema. Entretanto, estes são os temas com mais perguntas previstas.",
+"Cargando el temario…": "A carregar o temário…",
+"Con +3 por acierto y −1 por fallo, cada respuesta vale de media 4 × acierto − 1. Al azar entre cuatro opciones sale 0; si descartas una opción, contestar ya suma. Los fallos que respondiste «seguro» salen primero en el repaso: son los que más se aprenden al corregirlos.": "Com +3 por acerto e −1 por erro, cada resposta vale em média 4 × acerto − 1. Ao acaso entre quatro opções dá 0; se descartar uma opção, responder já compensa. Os erros que respondeu «seguro» saem primeiro na revisão: são os que mais se aprendem ao corrigi-los.",
+"Consejo": "Conselho",
+"Contesta": "Responda",
+"Deja en blanco": "Deixe em branco",
+"Copia restaurada": "Cópia restaurada",
+"Cuando lleves 20 respuestas a preguntas oficiales verás aquí tu neta prevista y cómo cambia cada día.": "Quando tiver 20 respostas a perguntas oficiais verá aqui a sua nota líquida prevista e como muda cada dia.",
+"De qué": "De quê",
+"Donde más puntos ganas": "Onde ganha mais pontos",
+"Descargar copia": "Descarregar cópia",
+"Restaurar una copia": "Restaurar uma cópia",
+"Dila de memoria antes de girar la tarjeta: recordar es lo que fija.": "Diga-a de memória antes de virar o cartão: recordar é o que fixa.",
+"En el reto diario y en los repasos, antes de corregir te pregunto cómo de seguro estás. Con unas respuestas verás aquí cuándo te conviene contestar y cuándo dejar en blanco.": "No desafio diário e nas revisões, antes de corrigir pergunto que segurança tem. Com algumas respostas verá aqui quando lhe convém responder e quando deixar em branco.",
+"Es la neta (aciertos − fallos/3) que sacarías si contestaras las 200 preguntas con tu acierto actual en cada asignatura, en la proporción que se espera en 2027. Las asignaturas con menos de 8 respuestas usan tu acierto global. Se apunta un punto cada día que abres «Mi estudio».": "É a nota líquida (acertos − erros/3) que teria se respondesse às 200 perguntas com o seu acerto atual em cada disciplina, na proporção esperada para 2027. As disciplinas com menos de 8 respostas usam o seu acerto global. Regista-se um ponto cada dia que abre «O meu estudo».",
+"Ese archivo no es una copia de OráculoRFIR": "Esse ficheiro não é uma cópia do OráculoRFIR",
+"Esto sustituye tu progreso en este navegador por el de la copia del {0}. ¿Seguir?": "Isto substitui o seu progresso neste navegador pelo da cópia de {0}. Continuar?",
+"Ficha": "Ficha",
+"Tema": "Tema",
+"Respuestas": "Respostas",
+"Seguridad": "Segurança",
+"Puntos por respuesta": "Pontos por resposta",
+"Has visto {0} de {1} tarjetas. Para repasar hoy: {2}.": "Viu {0} de {1} cartões. Para rever hoje: {2}.",
+"Hasta 30 por sesión: primero las que tocan hoy y luego hasta 10 nuevas. «No lo sabía» la trae mañana; «Lo sabía», a los 21 días la primera vez.": "Até 30 por sessão: primeiro os que tocam hoje e depois até 10 novos. «Não sabia» trá-lo amanhã; «Sabia», aos 21 dias da primeira vez.",
+"Hoy te conviene empezar por «{0}» ({1}): ahí pierdes más puntos.": "Hoje convém começar por «{0}» ({1}): é aí que perde mais pontos.",
+"La curva aparece a partir del segundo día.": "A curva aparece a partir do segundo dia.",
+"Lo que hay que saber": "O que é preciso saber",
+"en español": "em espanhol",
+"Lo sabía": "Sabia",
+"No lo sabía": "Não sabia",
+"Neta prevista por día: de {0} a {1}": "Nota líquida prevista por dia: de {0} a {1}",
+"No hay tarjetas pendientes aquí": "Não há cartões pendentes aqui",
+"Repasar tarjetas": "Rever cartões",
+"Tarjeta {0} de {1}": "Cartão {0} de {1}",
+"Tarjetas terminadas: sabías {0} de {1}.": "Cartões terminados: sabia {0} de {1}.",
+"Tema «{0}» del temario.": "Tema «{0}» do temário.",
+"Ver la ficha del tema": "Ver a ficha do tema",
+"Ver la respuesta": "Ver a resposta",
+"Tu progreso (respuestas, repasos, tarjetas, racha y explicaciones) se guarda solo en este navegador. Si borras sus datos o cambias de móvil, se pierde. Descarga una copia y restáurala donde quieras.": "O seu progresso (respostas, revisões, cartões, sequência e explicações) guarda-se só neste navegador. Se apagar os dados ou mudar de telemóvel, perde-se. Descarregue uma cópia e restaure-a onde quiser.",
+"Tu última copia es de hace {0} días.": "A sua última cópia é de há {0} dias.",
+"Última copia: {0}.": "Última cópia: {0}.",
+"faltan datos (mín. 10)": "faltam dados (mín. 10)",
+"sin datos (mín. 4)": "sem dados (mín. 4)",
+"netas sobre 200": "líquidas em 200",
+"nueva": "novo",
+"«Preguntas en juego» = preguntas previstas del tema en 2027 × tu porcentaje de fallo en sus preguntas oficiales.": "«Perguntas em jogo» = perguntas previstas do tema em 2027 × a sua percentagem de erro nas suas perguntas oficiais."
 }
 };
 
@@ -2382,18 +2541,22 @@ function ejemplosRecientes(preguntas, asig, n, r) {
 
 /* ── historial personal, repaso espaciado (Leitner) y plan ──
    Cada pregunta respondida guarda {v: vistas, ok, ko, caja 0-5, prox: fecha AAAA-MM-DD del próximo repaso, ult}.
-   Fallo → caja 0 y vuelve mañana. Acierto en un repaso → sube de caja: 1, 3, 7, 21 y 60 días. Caja 5 = dominada (sale del repaso). */
+   Fallo → caja 0 y vuelve mañana. Acierto en un repaso → sube de caja: 1, 3, 7, 21 y 60 días. Caja 6 = dominada (sale del repaso).
+   Acierto a la primera → caja 4: vuelve a los 21 días y luego a los 60, para comprobar que no se ha olvidado. Sirve igual para las tarjetas del temario. */
 const INTERVALOS = [1, 3, 7, 21, 60];
 const sumaDias = (f, d) => new Date(Date.parse(f + 'T12:00:00Z') + d * 864e5).toISOString().slice(0, 10);
 function registra(h, acierto, hoy) {
   const e = {v: 0, ok: 0, ko: 0, caja: null, prox: null, ...(h || {})}; e.v++; e.ult = hoy;
   if (acierto) {
     e.ok++;
-    if (e.caja !== null) { e.caja = Math.min(5, e.caja + 1); e.prox = e.caja >= 5 ? null : sumaDias(hoy, INTERVALOS[e.caja - 1]); }
+    e.caja = e.caja === null ? 4 : Math.min(6, e.caja + 1); e.prox = e.caja >= 6 ? null : sumaDias(hoy, INTERVALOS[e.caja - 1]);
   } else { e.ko++; e.caja = 0; e.prox = sumaDias(hoy, INTERVALOS[0]); }
   return e;
 }
-const pendientes = (hist, hoy) => Object.entries(hist || {}).filter(([, e]) => e.prox && e.prox <= hoy).sort((a, b) => a[1].prox.localeCompare(b[1].prox) || a[1].caja - b[1].caja).map(([id]) => id);
+/* pendientes de hoy: primero los fallos que se respondieron «seguro» (sk), que son los que más se aprenden al corregirlos; luego los más atrasados */
+const pendientes = (hist, hoy) => Object.entries(hist || {}).filter(([, e]) => e.prox && e.prox <= hoy).sort((a, b) => (!!b[1].sk - !!a[1].sk) || a[1].prox.localeCompare(b[1].prox) || a[1].caja - b[1].caja).map(([id]) => id);
+/* historiales antiguos: los aciertos a la primera no tenían repaso; entran a los 21 días de la última vez */
+function migraAciertos(hist) { for (const e of Object.values(hist || {})) if (e.caja === null && !e.ko && e.ok) { e.caja = 4; e.prox = sumaDias(e.ult, INTERVALOS[3]); } return hist; }
 const enRepaso = hist => Object.values(hist || {}).filter(e => e.prox).length;
 /* plan: por asignatura, preguntas esperadas en 2027 × tu tasa de fallo = preguntas que hoy probablemente fallarías.
    Con menos de «minimo» respuestas no hay dato fiable: se marca «sin datos» y se pide practicar. */
@@ -2404,6 +2567,32 @@ function plan(hist, preguntas, filas, minimo = 8) {
     const a = ag[f.id] || {v: 0, ok: 0, ko: 0}, tasa = a.v ? a.ko / a.v : null, datos = a.v >= minimo;
     return {id: f.id, esperadas: f.n, respondidas: a.v, aciertos: a.ok, fallos: a.ko, tasa, datos, enJuego: datos ? f.n * tasa : null};
   }).sort((x, y) => (y.datos - x.datos) || ((y.enJuego ?? 0) - (x.enJuego ?? 0)) || (y.esperadas - x.esperadas));
+}
+/* plan por tema: previsión 2027 del tema × tu tasa de fallo en sus preguntas. temas: [[id, nombre, asig, prevision]]; preg: {qid: [índice de tema, …]} */
+function planTemas(hist, temas, preg, minimo = 4) {
+  const ag = temas.map(() => ({ok: 0, ko: 0}));
+  for (const [id, e] of Object.entries(hist || {})) { const p = preg[id]; if (p) { ag[p[0]].ok += e.ok; ag[p[0]].ko += e.ko; } }
+  return temas.map(([id, nombre, asig, prev], i) => {
+    const v = ag[i].ok + ag[i].ko, tasa = v ? ag[i].ko / v : null, datos = v >= minimo;
+    return {id, nombre, asig, esperadas: prev, respondidas: v, tasa, datos, enJuego: datos ? prev * tasa : null};
+  }).sort((x, y) => (y.datos - x.datos) || ((y.enJuego ?? 0) - (x.enJuego ?? 0)) || (y.esperadas - x.esperadas));
+}
+/* neta prevista sobre 200 si se contestara todo: Σ preguntas esperadas × (acierto − fallo/3) por asignatura.
+   Asignaturas con menos de «minimo» respuestas: se usa tu acierto global. Sin respuestas: null */
+function netaPrevista(hist, preguntas, filas, minimo = 8) {
+  const porId = Object.fromEntries(preguntas.map(q => [q.id, q])), ag = {}; let ok = 0, ko = 0;
+  for (const [id, e] of Object.entries(hist || {})) { const q = porId[id]; if (!q) continue; const a = (ag[q.asig] = ag[q.asig] || {ok: 0, ko: 0}); a.ok += e.ok; a.ko += e.ko; ok += e.ok; ko += e.ko; }
+  if (ok + ko === 0) return null;
+  const g = ok / (ok + ko);
+  return filas.reduce((s, f) => { const a = ag[f.id], v = a ? a.ok + a.ko : 0, p = v >= minimo ? a.ok / v : g; return s + f.n * (p - (1 - p) / 3); }, 0);
+}
+/* ¿contestar o dejar en blanco? Con +3/−1, cada respuesta vale de media 4·p − 1 puntos (p = tu acierto con esa seguridad).
+   Al azar entre 4 opciones p = 0,25 → 0 puntos; si descartas una, p = 0,33 → +0,33. Con menos de «minimo» respuestas no se aconseja. */
+function consejoSeguridad(seg, minimo = 10) {
+  return ['seguro', 'dudo', 'azar'].map(k => {
+    const s = (seg || {})[k] || {ok: 0, ko: 0}, n = s.ok + s.ko, p = n ? s.ok / n : null;
+    return {nivel: k, n, p, puntos: p === null ? null : 4 * p - 1, consejo: n < minimo ? null : 4 * p - 1 > 0 ? 'contesta' : 'blanco'};
+  });
 }
 /* búsqueda en el banco: todas las palabras (sin tildes) deben aparecer en enunciado u opciones */
 function busca(preguntas, texto, {asig, anio, solo} = {}) {
@@ -2463,7 +2652,7 @@ function metricas(filas) {
 const giftEsc = s => String(s).replace(/([~=#{}:\\])/g, '\\$1');
 function aGIFT(qs) { return qs.map((q, i) => `::OraculoRFIR ${i + 1}::${giftEsc(q.enunciado)} {\n${q.opciones.map((o, k) => `${k + 1 === q.correcta ? '=' : '~'}${giftEsc(o)}`).join('\n')}\n}`).join('\n\n') + '\n'; }
 
-if (typeof module !== 'undefined') module.exports = {N_RFIR, FECHA_RFIR, rng, baraja, conteos, cuotas, predice, valida, reparto, simulacro, puntua, utilizable, fechaMadrid, numReto, diasHastaRFIR, textoCompartirReto, jaccard, revisaFormato, parecidoBanco, permuta, veredicto, aGIFT, temasRecurrentes, ejemplosRecientes, registra, pendientes, enRepaso, plan, busca, urlAviso, sumaDias, revisaEstilo, veredictoPanel, metricas};
+if (typeof module !== 'undefined') module.exports = {N_RFIR, FECHA_RFIR, rng, baraja, conteos, cuotas, predice, valida, reparto, simulacro, puntua, utilizable, fechaMadrid, numReto, diasHastaRFIR, textoCompartirReto, jaccard, revisaFormato, parecidoBanco, permuta, veredicto, aGIFT, temasRecurrentes, ejemplosRecientes, registra, pendientes, enRepaso, plan, migraAciertos, planTemas, netaPrevista, consejoSeguridad, busca, urlAviso, sumaDias, revisaEstilo, veredictoPanel, metricas};
 
 /* ══ Datos: el banco oficial (data/rfir.json, lo genera la GitHub Action) o, si aún no existe, un DEMO marcado como ficticio ══ */
 const ASIGS_BASE = [
@@ -2531,7 +2720,7 @@ const GLOS = [
   ['Instalable y sin conexión', 'En Android o en el ordenador, pulsa «Instalar la app» (o «Añadir a la pantalla de inicio» en el menú del navegador). En iPhone: botón Compartir → «Añadir a pantalla de inicio». Una vez abierta con conexión, la predicción, los simulacros, el reto, el repaso y las imágenes ya vistas funcionan sin internet.'],
   ['Puntuación', 'Como en el RFIR: +3 por acierto, −1 por fallo y 0 en blanco. La «neta» es aciertos menos fallos entre tres.']
 ];
-let S = {sim: null, reto: null, racha: {ultima: null, n: 0}, gen: [], genStats: null, asigSim: 'probable', hist: {}, explic: {}, prac: null, examenIA: null, archivo: []};
+let S = {sim: null, reto: null, racha: {ultima: null, n: 0}, gen: [], genStats: null, asigSim: 'probable', hist: {}, explic: {}, prac: null, examenIA: null, archivo: [], tarj: {}, tses: null, seg: {}, evo: {}, copia: null};
 let ENVIO_OK = false, PRED = {filas: [], anios: []}, VAL = null, relojT = null;
 const BASE_URL = () => location.origin + location.pathname;
 const pct = x => Math.round(x * 100) + ' %';
@@ -2621,17 +2810,19 @@ $('btnCompartePred').onclick = () => {
 function pintaPregunta(box, ex, modo) {
   const ids = ex.qs, i = Math.min(ex.idx || 0, ids.length - 1), q = preg(ids[i]);
   if (!q) { box.innerHTML = `<p class="empty">${esc(t('No se encontró la pregunta.'))}</p>`; return; }
-  const inm = modo !== 'sim', r = ex.resp[q.id], ver = ex.fin || (inm && r);
+  const inm = modo !== 'sim', r = ex.resp[q.id], ver = ex.fin || (inm && r), elegida = !ver && inm && ex.sel && ex.sel.id === q.id ? ex.sel.op : 0;
   const rejilla = ids.map((id, k) => { const rr = ex.resp[id], qq = preg(id), est = !rr ? '' : (ex.fin || inm) ? (qq && rr === qq.correcta ? 'ok' : 'ko') : 'resp'; return `<button type="button" class="om-cel ${est} ${k === i ? 'act' : ''}" data-ir="${k}" aria-label="${esc(t('Pregunta {0}', k + 1))}">${k + 1}</button>`; }).join('');
   box.innerHTML = `<div class="card om-preg">
     <div class="om-cab"><span class="fa-chip">${esc(t('Pregunta {0} de {1}', i + 1, ids.length))}</span><span class="fa-chip">${esc(nombreAsig(q.asig))}</span>${modo === 'sim' && !ex.fin && ex.limite ? `<span class="fa-chip aviso" id="reloj"></span>` : ''}</div>
     <p class="om-enun">${esc(q.enunciado)}</p>
     ${q.img ? `<a class="om-img" href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="${esc(t('Abrir la imagen a tamaño completo'))}"><img src="${esc(q.img)}" alt="${esc(t('Imagen de la pregunta {0} del RFIR {1}', q.n, q.anio))}" loading="lazy"></a>` : ''}
     <div class="om-ops" role="radiogroup" aria-label="${esc(t('Opciones'))}">${q.opciones.map((o, k) => {
-      const n = k + 1, cls = ver ? (n === q.correcta ? 'ok' : n === r ? 'ko' : '') : (n === r ? 'sel' : '');
-      return `<button type="button" role="radio" aria-checked="${n === r}" class="om-op ${cls}" data-op="${n}" ${ver ? 'disabled' : ''}><b>${n}</b><span>${esc(o)}</span></button>`; }).join('')}</div>
+      const n = k + 1, cls = ver ? (n === q.correcta ? 'ok' : n === r ? 'ko' : '') : (n === (r || elegida) ? 'sel' : '');
+      return `<button type="button" role="radio" aria-checked="${n === (r || elegida)}" class="om-op ${cls}" data-op="${n}" ${ver ? 'disabled' : ''}><b>${n}</b><span>${esc(o)}</span></button>`; }).join('')}</div>
+    ${elegida ? `<div class="om-seg"><p>${esc(t('¿Cómo de seguro estás? Al elegir, se corrige.'))}</p><div class="actions"><button class="btn btn-primary btn-sm" type="button" data-seg="seguro">${esc(t('Seguro'))}</button><button class="btn btn-ghost btn-sm" type="button" data-seg="dudo">${esc(t('Dudo'))}</button><button class="btn btn-ghost btn-sm" type="button" data-seg="azar">${esc(t('Al azar'))}</button></div></div>` : ''}
     ${ver ? `<p class="help">${esc(origenDe(q))}${r ? '' : ' · ' + esc(t('en blanco'))}. ${esc(t('Respuesta correcta: {0}.', q.correcta))}</p>
       <div class="actions" style="margin-top:6px"><button class="btn btn-ghost btn-sm" type="button" data-porque="1">${ico('sparkles')} ${esc(t(S.explic[q.id] || q.ia ? 'Ver la explicación' : '¿Por qué? (IA)'))}</button>${q.demo || q.ia ? '' : `<a class="btn btn-ghost btn-sm" href="${esc(urlAviso(REPO, q))}" target="_blank" rel="noopener">${ico('github')} ${esc(t('Avisar de un error'))}</a>`}</div>
+      ${hechoHTML(q)}${notaHTML(q)}
       <div class="om-exp" data-exp="${esc(q.id)}">${S.explic[q.id] ? expHTML(S.explic[q.id]) : ''}</div>` : ''}
     <div class="actions"><button class="btn btn-ghost btn-sm" type="button" data-mov="-1" ${i === 0 ? 'disabled' : ''}>${ico('left')} ${esc(t('Anterior'))}</button>
       ${!ver && r && modo === 'sim' ? `<button class="btn btn-ghost btn-sm" type="button" data-blanco="1">${esc(t('Dejar en blanco'))}</button>` : ''}
@@ -2641,9 +2832,14 @@ function pintaPregunta(box, ex, modo) {
   box.onclick = ev => {
     const b = ev.target.closest('button'); if (!b || b.disabled) return;
     if (b.dataset.op) {
+      if (inm) { ex.sel = {id: q.id, op: +b.dataset.op}; guarda(); return RENDER[step](); }   // primero la seguridad, luego se corrige
       ex.resp[q.id] = +b.dataset.op;
-      if (inm) { anota(q, ex.resp[q.id] === q.correcta); if (Object.keys(ex.resp).length === ids.length) (modo === 'reto' ? cierraReto : () => { ex.fin = true; })(); }
-      else if (i < ids.length - 1) ex.idx = i + 1;
+      if (i < ids.length - 1) ex.idx = i + 1;
+      guarda(); return RENDER[step]();
+    }
+    if (b.dataset.seg && elegida) {
+      ex.resp[q.id] = elegida; ex.sel = null; anota(q, elegida === q.correcta, b.dataset.seg);
+      if (Object.keys(ex.resp).length === ids.length) (modo === 'reto' ? cierraReto : () => { ex.fin = true; })();
       guarda(); return RENDER[step]();
     }
     if (b.dataset.porque) return explica(q, box);
@@ -2708,7 +2904,25 @@ function terminaSim() {
   pintaSim(); window.scrollTo({top: 0});
 }
 /* historial personal (repaso espaciado y plan): solo preguntas con respuesta oficial */
-function anota(q, acierto) { if (q && q.correcta && !q.demo && !q.ia) S.hist[q.id] = registra(S.hist[q.id], acierto, fechaMadrid()); }
+function anota(q, acierto, seg) {
+  if (!(q && q.correcta && !q.demo && !q.ia)) return;
+  const e = S.hist[q.id] = registra(S.hist[q.id], acierto, fechaMadrid());
+  if (acierto) delete e.sk; else if (seg === 'seguro') e.sk = true;   // fallo con seguridad: se repasa primero
+  if (seg) { const c = (S.seg[seg] = S.seg[seg] || {ok: 0, ko: 0}); c[acierto ? 'ok' : 'ko']++; }
+}
+/* ── temario (temario/app.json): tema y hecho de cada pregunta, y tarjetas de repaso ── */
+let TEM = null;
+async function cargaTemario() {
+  if (TEM) return TEM;
+  try { const r = await fetch('temario/app.json', {cache: 'no-cache'}); if (r.ok) { TEM = await r.json(); TEM.idx = Object.fromEntries(TEM.temas.map((x, i) => [x[0], i])); TEM.porId = Object.fromEntries(TEM.tarjetas.map(x => [x[0], x])); document.body.classList.add('con-temario'); } } catch {}
+  return TEM;
+}
+function hechoHTML(q) {
+  const tp = TEM && !q.ia && !q.demo && TEM.preg[q.id]; if (!tp) return '';
+  const tm = TEM.temas[tp[0]];
+  return `<div class="om-hecho"><p><b>${esc(t('Lo que hay que saber'))}</b>${LANG !== 'es' ? ' <small>(' + esc(t('en español')) + ')</small>' : ''}</p>${tp[1] >= 0 ? `<p>${esc(TEM.hechos[tp[1]])}</p>` : ''}
+    <p class="help">${esc(t('Tema «{0}» del temario.', tm[1]))} <a href="temario/#${esc(tm[0])}">${esc(t('Ver la ficha del tema'))}</a></p></div>`;
+}
 
 /* ── 4 · reto diario (mismas 10 preguntas para todos hoy) ── */
 function retoDeHoy() {
@@ -2741,7 +2955,7 @@ function pintaReto() {
 /* ── «¿Por qué?»: la IA explica la respuesta OFICIAL; no la puede cambiar. Si cree que hoy sería discutible, lo avisa aparte ── */
 const PROMPT_EXP = q => `Eres profesor de una academia de preparación del RFIR. Explica a un estudiante esta pregunta OFICIAL del RFIR ${q.anio}.
 La respuesta correcta es la ${q.correcta}, según la plantilla definitiva del Ministerio de Sanidad: NO la discutas ni la cambies; explica el razonamiento que lleva a ella.${q.imagen ? '\nLa pregunta lleva una imagen que tú no ves: no describas la imagen ni inventes lo que muestra; explica a partir del texto y dilo si hace falta.' : ''}
-Si con los manuales de Física y de Física Médica, los informes de la ICRU y la ICRP, los protocolos del OIEA y la legislación española de protección radiológica vigentes o el conocimiento científico actual esa respuesta te parece desfasada o discutible, dilo SOLO en el campo "aviso" (si no, déjalo vacío).
+Si con los manuales de Física y de Física Médica, los informes de la ICRU y la ICRP, los protocolos del OIEA y la legislación española de protección radiológica vigentes o el conocimiento científico actual esa respuesta te parece desfasada o discutible, dilo SOLO en el campo "aviso" (si no, déjalo vacío).${NOTAS[q.id] ? '\nNota de la app sobre esta pregunta (tenla en cuenta en el aviso): ' + NOTAS[q.id].nota : ''}
 Devuelve SOLO este JSON, en ${langIA()}:
 {"clave":"la idea que hay que saber, en una frase","explicacion":"por qué la ${q.correcta} es la correcta, en 3-5 frases","opciones":["por qué falla o acierta la opción 1, en una frase", "…una por opción, en orden…"],"aviso":"","repaso":"qué tema repasar"}
 
@@ -2776,7 +2990,7 @@ function pintaEstudio() {
   const pl = plan(S.hist, DATA.preguntas, PRED.filas), conDatos = pl.filter(f => f.datos), total = conDatos.reduce((a, f) => a + f.enJuego, 0);
   $('repasoBox').innerHTML = `<p>${esc(t('Preguntas en tu repaso: {0}. Para hoy: {1}.', enRepaso(S.hist), pend.length))}</p>
     <div class="actions"><button class="btn btn-primary" type="button" id="btnRepaso" ${pend.length ? '' : 'disabled'}>${ico('refresh')} ${esc(pend.length ? t('Repasar {0} ahora', Math.min(30, pend.length)) : t('Nada pendiente hoy'))}</button></div>
-    <p class="help">${esc(t('Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Tras cinco aciertos seguidos se da por dominado.'))}</p>`;
+    <p class="help">${esc(t('Cada fallo vuelve a salir al día siguiente; si lo aciertas, a los 1, 3, 7, 21 y 60 días. Lo que aciertas a la primera vuelve a los 21 y a los 60 días, para comprobar que no se ha olvidado. Primero salen los fallos que respondiste «seguro».'))}</p>`;
   $('btnRepaso').onclick = () => { S.prac = {tipo: 'repaso', qs: pend.slice(0, 30), resp: {}, idx: 0, fin: false}; guarda(); pintaEstudio(); };
   $('planBox').innerHTML = !resp ? `<p class="empty">${esc(t('Todavía no has respondido preguntas. Haz el reto diario o un simulacro y aquí verás dónde estás perdiendo más puntos.'))}</p>` : `
     ${conDatos.length ? `<p>${esc(t('Con tu nivel actual, fallarías unas {0} de las 200 preguntas del RFIR 2027 en las asignaturas con datos. Empieza por arriba: ahí es donde más puntos ganas.', Math.round(total)))}</p>` : ''}
@@ -2785,6 +2999,7 @@ function pintaEstudio() {
       <td>${f.datos ? `<b>${f.enJuego.toFixed(1)}</b>` : `<small class="muted">${esc(t('sin datos (mín. 8)'))}</small>`}</td>
       <td><button class="btn btn-ghost btn-sm" type="button" data-practica="${esc(f.id)}">${esc(t('Practicar'))}</button></td></tr>`).join('')}</tbody></table></div>
     <p class="help">${esc(t('«Preguntas en juego» = preguntas esperadas × tu porcentaje de fallo. Cada pregunta que pasa de fallo a acierto vale 4 puntos (+3 en vez de −1).'))}</p>`;
+  pintaEvo(); pintaTarjetas(); pintaTemas(); pintaSeg(); pintaCopia();
   const box = $('pracBox');
   if (!S.prac) { box.innerHTML = ''; return; }
   const p = S.prac;
@@ -2795,6 +3010,120 @@ function pintaEstudio() {
     return pintaPregunta($('pracQ'), p, 'practica');
   }
   box.innerHTML = '<div id="pracQ"></div>'; pintaPregunta($('pracQ'), p, 'practica');
+}
+
+/* 8 · neta prevista: un punto por día, con tu acierto actual en cada asignatura */
+function apuntaEvo() {
+  const r = Object.values(S.hist).reduce((a, e) => a + e.ok + e.ko, 0); if (r < 20 || !DATA.real) return null;   // con pocas respuestas la cifra engaña
+  const n = netaPrevista(S.hist, DATA.preguntas, PRED.filas);
+  const hoy = fechaMadrid(), v = Math.round(n * 10) / 10; if (S.evo[hoy] !== v) { S.evo[hoy] = v; guarda(); } return v;
+}
+function pintaEvo() {
+  const v = apuntaEvo(), box = $('evoBox');
+  if (v === null) { box.innerHTML = `<p class="empty">${esc(t('Cuando lleves 20 respuestas a preguntas oficiales verás aquí tu neta prevista y cómo cambia cada día.'))}</p>`; return; }
+  const ps = Object.entries(S.evo).sort((a, b) => a[0].localeCompare(b[0])).slice(-120);
+  let svg = '';
+  if (ps.length >= 2) {
+    const W = 600, H = 150, xs = ps.map(([f]) => Date.parse(f)), ys = ps.map(([, y]) => y), x0 = xs[0], x1 = Math.max(xs.at(-1), x0 + 864e5);
+    const lo = Math.min(...ys), hi = Math.max(...ys), m = Math.max(4, (hi - lo) * 0.15), a = lo - m, b = hi + m;
+    const X = x => 30 + (x - x0) / (x1 - x0) * (W - 50), Y = y => 12 + (b - y) / (b - a) * (H - 34);
+    svg = `<svg class="om-evo" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t('Neta prevista por día: de {0} a {1}', ys[0], ys.at(-1)))}">
+      <line x1="30" x2="${W - 20}" y1="${H - 22}" y2="${H - 22}" stroke="#D8D4CA"/>
+      <polyline fill="none" stroke="#6B4FD8" stroke-width="2.5" points="${ps.map(([f, y]) => `${X(Date.parse(f)).toFixed(1)},${Y(y).toFixed(1)}`).join(' ')}"/>
+      ${ps.map(([f, y]) => `<circle cx="${X(Date.parse(f)).toFixed(1)}" cy="${Y(y).toFixed(1)}" r="3" fill="#6B4FD8"><title>${f}: ${y}</title></circle>`).join('')}
+      <text x="30" y="${H - 6}" font-size="12" fill="#6B6B6B">${ps[0][0]}</text><text x="${W - 20}" y="${H - 6}" font-size="12" fill="#6B6B6B" text-anchor="end">${ps.at(-1)[0]}</text>
+      <text x="4" y="${(Y(hi) + 4).toFixed(1)}" font-size="12" fill="#6B6B6B">${Math.round(hi)}</text><text x="4" y="${(Y(lo) + 4).toFixed(1)}" font-size="12" fill="#6B6B6B">${Math.round(lo)}</text></svg>`;
+  }
+  box.innerHTML = `<p class="om-evo-n"><b>${v.toFixed(1)}</b> <span>${esc(t('netas sobre 200'))}</span></p>${svg}
+    <p class="help">${esc(t('Es la neta (aciertos − fallos/3) que sacarías si contestaras las 200 preguntas con tu acierto actual en cada asignatura, en la proporción que se espera en 2027. Las asignaturas con menos de 8 respuestas usan tu acierto global. Se apunta un punto cada día que abres «Mi estudio».'))}${ps.length < 2 ? ' ' + esc(t('La curva aparece a partir del segundo día.')) : ''}</p>`;
+}
+
+/* 2 · tarjetas del temario con repaso espaciado: primero las que tocan hoy, luego nuevas de los temas donde más puntos ganas */
+function colaTarjetas(asig) {
+  const hoy = fechaMadrid(), vale = id => TEM.porId[id] && (!asig || TEM.temas[TEM.porId[id][1]][2] === asig);
+  const due = pendientes(S.tarj, hoy).filter(vale).slice(0, 30);
+  if (due.length >= 30) return due;
+  const orden = planTemas(S.hist, TEM.temas, TEM.preg).map(f => TEM.idx[f.id]), rango = Object.fromEntries(orden.map((ti, k) => [ti, k]));
+  const nuevas = TEM.tarjetas.filter(x => !S.tarj[x[0]] && vale(x[0])).sort((a, b) => rango[a[1]] - rango[b[1]]).slice(0, Math.min(10, 30 - due.length)).map(x => x[0]);
+  return due.concat(nuevas);
+}
+function pintaTarjetas() {
+  const box = $('tarjBox');
+  if (!TEM) { box.innerHTML = `<p class="help"><span class="spin"></span> ${esc(t('Cargando el temario…'))}</p>`; return; }
+  const ses = S.tses;
+  if (ses && ses.ids.length) {
+    if (ses.idx >= ses.ids.length) {
+      box.innerHTML = `<p><b>${esc(t('Tarjetas terminadas: sabías {0} de {1}.', ses.ok, ses.ids.length))}</b></p><div class="actions"><button class="btn btn-ghost" type="button" id="btnTarjFin">${esc(t('Cerrar'))}</button></div>`;
+      $('btnTarjFin').onclick = () => { S.tses = null; guarda(); pintaTarjetas(); }; return;
+    }
+    const x = TEM.porId[ses.ids[ses.idx]]; if (!x) { ses.idx++; guarda(); return pintaTarjetas(); }
+    const tm = TEM.temas[x[1]], nueva = !S.tarj[x[0]];
+    box.innerHTML = `<div class="om-tarj"><div class="om-cab"><span class="fa-chip">${esc(t('Tarjeta {0} de {1}', ses.idx + 1, ses.ids.length))}</span><span class="fa-chip">${esc(nombreAsig(tm[2]))}</span>${nueva ? `<span class="fa-chip ok">${esc(t('nueva'))}</span>` : ''}</div>
+      <p class="om-enun">${esc(x[2])}</p>
+      ${ses.ver ? `<div class="om-hecho"><p>${esc(x[3])}</p><p class="help">${esc(t('Tema «{0}» del temario.', tm[1]))} <a href="temario/#${esc(tm[0])}">${esc(t('Ver la ficha del tema'))}</a></p></div>
+        <div class="actions"><button class="btn btn-ghost" type="button" data-tj="0">${esc(t('No lo sabía'))}</button><button class="btn btn-primary" type="button" data-tj="1">${esc(t('Lo sabía'))}</button></div>`
+      : `<div class="actions"><button class="btn btn-primary" type="button" data-tj="ver">${esc(t('Ver la respuesta'))}</button></div><p class="help">${esc(t('Dila de memoria antes de girar la tarjeta: recordar es lo que fija.'))}</p>`}</div>`;
+    box.onclick = ev => {
+      const b = ev.target.closest('[data-tj]'); if (!b) return;
+      if (b.dataset.tj === 'ver') ses.ver = true;
+      else { const sabe = b.dataset.tj === '1'; S.tarj[x[0]] = registra(S.tarj[x[0]], sabe, fechaMadrid()); if (sabe) ses.ok++; ses.idx++; ses.ver = false; }
+      guarda(); pintaTarjetas();
+    };
+    return;
+  }
+  box.onclick = null;
+  const hoy = fechaMadrid(), vistas = Object.keys(S.tarj).length, pend = pendientes(S.tarj, hoy).filter(id => TEM.porId[id]).length;
+  const asigs = [...new Set(TEM.temas.map(x => x[2]))];
+  box.innerHTML = `<p>${esc(t('Has visto {0} de {1} tarjetas. Para repasar hoy: {2}.', nf(vistas), nf(TEM.tarjetas.length), pend))}</p>
+    <div class="field"><label for="tarjAsig">${esc(t('De qué'))}</label><select id="tarjAsig"><option value="">${esc(t('Donde más puntos ganas'))}</option>${asigs.map(a => `<option value="${esc(a)}">${esc(nombreAsig(a))}</option>`).join('')}</select></div>
+    <div class="actions"><button class="btn btn-primary" type="button" id="btnTarj">${ico('refresh')} ${esc(t('Repasar tarjetas'))}</button></div>
+    <p class="help">${esc(t('Hasta 30 por sesión: primero las que tocan hoy y luego hasta 10 nuevas. «No lo sabía» la trae mañana; «Lo sabía», a los 21 días la primera vez.'))}</p>`;
+  $('btnTarj').onclick = () => { const ids = colaTarjetas($('tarjAsig').value); if (!ids.length) return toast(t('No hay tarjetas pendientes aquí')); S.tses = {ids, idx: 0, ver: false, ok: 0}; guarda(); pintaTarjetas(); };
+}
+
+/* 5 · plan por tema */
+function pintaTemas() {
+  const box = $('temasBox');
+  if (!TEM) { box.innerHTML = `<p class="help"><span class="spin"></span> ${esc(t('Cargando el temario…'))}</p>`; return; }
+  const pl = planTemas(S.hist, TEM.temas, TEM.preg), con = pl.filter(f => f.datos && f.enJuego > 0), filas = (con.length ? con : pl).slice(0, 12);
+  box.innerHTML = (con.length ? `<p>${esc(t('Hoy te conviene empezar por «{0}» ({1}): ahí pierdes más puntos.', con[0].nombre, nombreAsig(con[0].asig)))}</p>`
+      : `<p class="empty">${esc(t('Aún no tienes 4 respuestas en ningún tema con fallos. Mientras, estos son los temas con más preguntas previstas.'))}</p>`)
+    + `<div class="table-wrap"><table class="om-tabla"><thead><tr><th>${esc(t('Tema'))}</th><th>${esc(t('Esperadas 2027'))}</th><th>${esc(t('Respondidas'))}</th><th>${esc(t('Fallo'))}</th><th>${esc(t('Preguntas en juego'))}</th><th></th></tr></thead><tbody>
+    ${filas.map(f => `<tr><td><b>${esc(f.nombre)}</b><br><small class="muted">${esc(nombreAsig(f.asig))}</small></td><td>${f.esperadas.toFixed(1)}</td><td>${f.respondidas}</td><td>${f.tasa === null ? '–' : pct(f.tasa)}</td>
+      <td>${f.datos ? `<b>${f.enJuego.toFixed(1)}</b>` : `<small class="muted">${esc(t('sin datos (mín. 4)'))}</small>`}</td>
+      <td><button class="btn btn-ghost btn-sm" type="button" data-ptema="${esc(f.id)}">${esc(t('Practicar'))}</button> <a class="btn btn-ghost btn-sm" href="temario/#${esc(f.id)}">${esc(t('Ficha'))}</a></td></tr>`).join('')}</tbody></table></div>
+    <p class="help">${esc(t('«Preguntas en juego» = preguntas previstas del tema en 2027 × tu porcentaje de fallo en sus preguntas oficiales.'))}</p>`;
+}
+document.addEventListener('click', async e => { const b = e.target.closest('[data-ptema]'); if (!b) return; if (await practicaTema(b.dataset.ptema)) { pintaEstudio(); $('pracBox').scrollIntoView({behavior: 'smooth'}); } });
+
+/* 4 · cuándo contestar: tu acierto según lo seguro que estabas */
+function pintaSeg() {
+  const cs = consejoSeguridad(S.seg), nom = {seguro: t('Seguro'), dudo: t('Dudo'), azar: t('Al azar')};
+  $('segBox').innerHTML = !cs.some(c => c.n) ? `<p class="empty">${esc(t('En el reto diario y en los repasos, antes de corregir te pregunto cómo de seguro estás. Con unas respuestas verás aquí cuándo te conviene contestar y cuándo dejar en blanco.'))}</p>` : `
+    <div class="table-wrap"><table class="om-tabla"><thead><tr><th>${esc(t('Seguridad'))}</th><th>${esc(t('Respuestas'))}</th><th>${esc(t('Acierto'))}</th><th>${esc(t('Puntos por respuesta'))}</th><th>${esc(t('Consejo'))}</th></tr></thead><tbody>
+    ${cs.map(c => `<tr><td><b>${esc(nom[c.nivel])}</b></td><td>${c.n}</td><td>${c.p === null ? '–' : pct(c.p)}</td><td>${c.puntos === null ? '–' : (c.puntos > 0 ? '+' : '') + c.puntos.toFixed(2)}</td>
+      <td>${c.consejo === 'contesta' ? `<span class="fa-chip ok">${esc(t('Contesta'))}</span>` : c.consejo === 'blanco' ? `<span class="fa-chip aviso">${esc(t('Deja en blanco'))}</span>` : `<small class="muted">${esc(t('faltan datos (mín. 10)'))}</small>`}</td></tr>`).join('')}</tbody></table></div>
+    <p class="help">${esc(t('Con +3 por acierto y −1 por fallo, cada respuesta vale de media 4 × acierto − 1. Al azar entre cuatro opciones sale 0; si descartas una opción, contestar ya suma. Los fallos que respondiste «seguro» salen primero en el repaso: son los que más se aprenden al corregirlos.'))}</p>`;
+}
+
+/* 7 · copia de seguridad del progreso (todo vive en este navegador) */
+function pintaCopia() {
+  const n = Object.keys(S.hist).length + Object.keys(S.tarj).length, dias = S.copia ? Math.round((Date.parse(fechaMadrid()) - Date.parse(S.copia)) / 864e5) : null;
+  $('copiaBox').innerHTML = `${n >= 30 && (dias === null || dias > 14) ? `<div class="aviso">${esc(dias === null ? t('Aún no has guardado ninguna copia de tu progreso.') : t('Tu última copia es de hace {0} días.', dias))}</div>` : ''}
+    <p>${esc(t('Tu progreso (respuestas, repasos, tarjetas, racha y explicaciones) se guarda solo en este navegador. Si borras sus datos o cambias de móvil, se pierde. Descarga una copia y restáurala donde quieras.'))}</p>
+    <div class="actions"><button class="btn btn-primary" type="button" id="btnCopia">${ico('download')} ${esc(t('Descargar copia'))}</button><label class="btn btn-ghost">${esc(t('Restaurar una copia'))}<input type="file" id="copiaFich" accept=".json,application/json" hidden></label></div>
+    ${S.copia ? `<p class="help">${esc(t('Última copia: {0}.', S.copia))}</p>` : ''}`;
+  $('btnCopia').onclick = () => { S.copia = fechaMadrid(); const {tses, ...estado} = S; dl(`oraculorfir_progreso_${S.copia}.json`, JSON.stringify({app: 'oraculorfir', version: 1, fecha: S.copia, estado}), 'application/json'); guarda(); pintaCopia(); };
+  $('copiaFich').onchange = async ev => {
+    const f = ev.target.files[0]; if (!f) return;
+    try {
+      const j = JSON.parse(await f.text());
+      if (j.app !== 'oraculorfir' || !j.estado || typeof j.estado.hist !== 'object') throw 0;
+      if (!confirm(t('Esto sustituye tu progreso en este navegador por el de la copia del {0}. ¿Seguir?', j.fecha || '?'))) return;
+      S = {...S, ...j.estado, tses: null}; S.tarj = S.tarj || {}; S.seg = S.seg || {}; S.evo = S.evo || {}; migraAciertos(S.hist);
+      await guardaYa(); toast(t('Copia restaurada')); pintaEstudio();
+    } catch { toast(t('Ese archivo no es una copia de OráculoRFIR')); }
+  };
 }
 
 /* ── 6 · banco y exámenes: un RFIR completo de un año, y buscador ── */
@@ -2815,6 +3144,18 @@ function buscaPinta() {
 $('busTexto').oninput = () => { clearTimeout(buscaPinta.t); buscaPinta.t = setTimeout(buscaPinta, 250); };
 $('busAsig').onchange = buscaPinta; $('busAnio').onchange = buscaPinta;
 $('btnBusPrac').onclick = () => { const ids = baraja(ULTIMA_BUSQUEDA, rng('b' + Date.now())).slice(0, 40); if (!ids.length) return; S.prac = {tipo: 'banco', qs: ids, resp: {}, idx: 0, fin: false}; guarda(); go(6); };
+/* ── práctica de un tema del temario (temario/temas.json): ?tema=nefro-03 ── */
+async function practicaTema(id) {
+  try {
+    await cargaTemario();
+    const ti = TEM && TEM.idx[id]; if (ti === undefined || ti === null) return false;
+    const ids = baraja(DATA.preguntas.filter(q => utilizable(q) && (TEM.preg[q.id] || [])[0] === ti).map(q => q.id), rng('t' + Date.now()));
+    if (!ids.length) return false;
+    S.prac = {tipo: 'banco', tema: TEM.temas[ti][1], qs: ids, resp: {}, idx: 0, fin: false}; guarda();
+    toast(t('Practicando el tema «{0}»: {1} preguntas oficiales.', TEM.temas[ti][1], nf(ids.length)));
+    return true;
+  } catch { return false; }
+}
 function creaExamenAnio(y, tiempo) {
   const qs = DATA.preguntas.filter(q => q.anio === +y && utilizable(q)).sort((a, b) => a.n - b.n);
   if (!qs.length) return false;
@@ -2954,6 +3295,14 @@ async function calibra(N = 100, rev = '', avance = () => {}) {
   return {fecha: new Date().toISOString().slice(0, 10), prov: PROV[pv1].n, modelo: getMod(), prov2: rev ? PROV[rev].n : PROV[pv1].n, ...metricas(filas), filas};
 }
 let CALIB = null;   // medición publicada (data/calibracion.json)
+let NOTAS = {};   // data/notas.json: preguntas oficiales cuyo criterio ha cambiado o tienen una alegación (no cambia la respuesta oficial)
+async function cargaNotas() { try { const r = await fetch('data/notas.json', {cache: 'no-cache'}); if (r.ok) NOTAS = (await r.json()).notas || {}; } catch {} }
+function notaHTML(q) {
+  const n = !q.ia && NOTAS[q.id]; if (!n) return '';
+  const tit = {desactualizada: 'El criterio ha cambiado desde este examen', discutible: 'Respuesta discutible con los criterios actuales', alegacion: 'Alegación en revisión'}[n.estado] || 'Nota sobre esta pregunta';
+  return `<div class="aviso om-nota"><b>${esc(t(tit))}</b>${LANG !== 'es' ? ' <small>(' + esc(t('nota en español')) + ')</small>' : ''}<br>${esc(n.nota)}
+    ${n.opcion_actual ? '<br>' + esc(t('Hoy sería mejor la opción {0}.', n.opcion_actual)) : ''}<br><small>${esc(t('La respuesta oficial de {0} sigue contando como correcta.', q.anio))} ${esc(t(n.revisada ? 'Revisada por una persona.' : 'Detectado con IA; pendiente de revisión por un profesor.'))}${n.aviso ? ` <a href="${esc(n.aviso)}" target="_blank" rel="noopener">${esc(t('Ver el aviso'))}</a>` : ''}</small></div>`;
+}
 async function cargaCalibracion() { try { const r = await fetch('data/calibracion.json', {cache: 'no-cache'}); if (r.ok) CALIB = await r.json(); } catch {} }
 function calibHTML(c) {
   if (!c || !c.n) return '';
@@ -3216,13 +3565,15 @@ function pintaClave() {
 /* ── arranque: datos → predicción → enlaces compartidos (?reto, ?sim=…) ── */
 (async () => {
   const p = await cargaEstado(); if (p) S = {...S, ...p};
-  S.archivo = S.archivo || []; S.gen = S.gen || [];
+  S.archivo = S.archivo || []; S.gen = S.gen || []; S.tarj = S.tarj || {}; S.seg = S.seg || {}; S.evo = S.evo || {}; migraAciertos(S.hist);
   if (S.examenIA) { const a = S.archivo.find(X => X.id === S.examenIA.id); if (a) S.examenIA = a; else S.archivo.unshift(S.examenIA); }
   S.gen.forEach(g => { if (!/^g-/.test(g.id || '')) g.id = uid('g-'); });
-  await cargaDatos(); await cargaCalibracion(); calcula(); iniciaUI();
+  await cargaDatos(); await cargaCalibracion(); await cargaNotas(); calcula(); iniciaUI();
+  cargaTemario().then(() => { if (TEM && RENDER[step] && [2, 5, 6].includes(step)) RENDER[step](); });
   const q = new URLSearchParams(location.search);
   if (q.has('reto')) return go(5);
   if (q.get('anio') && creaExamenAnio(q.get('anio'), 'rfir')) return go(2);
+  if (q.get('tema') && await practicaTema(q.get('tema'))) return go(6);
   if (q.get('sim')) { const a = q.get('a') || 'probable'; S.asigSim = a; if (creaSim(q.get('sim'), Math.min(200, Math.max(1, +q.get('n') || 25)), a, 'rfir')) toast(t('Mismo examen que quien te ha retado. ¡Suerte!')); return go(2); }
   go(0);
 })();

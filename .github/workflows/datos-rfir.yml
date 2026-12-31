@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       paso:
-        description: 'todo | cosecha | externos | imagenes | procesar | clasificar | calibrar | sondear | descubrir | descargar'
+        description: 'todo | cosecha | externos | imagenes | procesar | clasificar | calibrar | vigencia | sondear | descubrir | descargar'
         default: 'todo'
         required: true
 permissions:
@@ -59,10 +59,10 @@ jobs:
         if: env.PASO == 'descargar'
         run: python scripts/rfir_fetch.py --descargar
       - name: Extraer preguntas y clasificar
-        if: env.PASO != 'descubrir' && env.PASO != 'sondear' && env.PASO != 'calibrar'
+        if: env.PASO != 'descubrir' && env.PASO != 'sondear' && env.PASO != 'calibrar' && env.PASO != 'vigencia'
         run: python scripts/rfir_datos.py || true
       - name: Clasificar por asignatura con IA (secreto OPENAI_API_KEY, modelo gpt-6-luna)
-        if: env.PASO != 'descubrir' && env.PASO != 'sondear' && env.PASO != 'calibrar'
+        if: env.PASO != 'descubrir' && env.PASO != 'sondear' && env.PASO != 'calibrar' && env.PASO != 'vigencia'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -74,6 +74,13 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           MODELO_IA: gpt-6-luna
         run: python scripts/rfir_calibracion.py 100
+      - name: Revisar con IA si las respuestas oficiales siguen vigentes con las guías actuales (secreto OPENAI_API_KEY)
+        if: env.PASO == 'vigencia'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          MODELO_IA: gpt-6-luna
+          MINUTOS: '45'
+        run: python scripts/rfir_vigencia.py
       - name: Informe en el resumen de la ejecución
         if: always()
         run: cat data/informe.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "Sin informe todavía" >> "$GITHUB_STEP_SUMMARY"

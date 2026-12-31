@@ -169,18 +169,22 @@ function ejemplosRecientes(preguntas, asig, n, r) {
 
 /* ── historial personal, repaso espaciado (Leitner) y plan ──
    Cada pregunta respondida guarda {v: vistas, ok, ko, caja 0-5, prox: fecha AAAA-MM-DD del próximo repaso, ult}.
-   Fallo → caja 0 y vuelve mañana. Acierto en un repaso → sube de caja: 1, 3, 7, 21 y 60 días. Caja 5 = dominada (sale del repaso). */
+   Fallo → caja 0 y vuelve mañana. Acierto en un repaso → sube de caja: 1, 3, 7, 21 y 60 días. Caja 6 = dominada (sale del repaso).
+   Acierto a la primera → caja 4: vuelve a los 21 días y luego a los 60, para comprobar que no se ha olvidado. Sirve igual para las tarjetas del temario. */
 const INTERVALOS = [1, 3, 7, 21, 60];
 const sumaDias = (f, d) => new Date(Date.parse(f + 'T12:00:00Z') + d * 864e5).toISOString().slice(0, 10);
 function registra(h, acierto, hoy) {
   const e = {v: 0, ok: 0, ko: 0, caja: null, prox: null, ...(h || {})}; e.v++; e.ult = hoy;
   if (acierto) {
     e.ok++;
-    if (e.caja !== null) { e.caja = Math.min(5, e.caja + 1); e.prox = e.caja >= 5 ? null : sumaDias(hoy, INTERVALOS[e.caja - 1]); }
+    e.caja = e.caja === null ? 4 : Math.min(6, e.caja + 1); e.prox = e.caja >= 6 ? null : sumaDias(hoy, INTERVALOS[e.caja - 1]);
   } else { e.ko++; e.caja = 0; e.prox = sumaDias(hoy, INTERVALOS[0]); }
   return e;
 }
-const pendientes = (hist, hoy) => Object.entries(hist || {}).filter(([, e]) => e.prox && e.prox <= hoy).sort((a, b) => a[1].prox.localeCompare(b[1].prox) || a[1].caja - b[1].caja).map(([id]) => id);
+/* pendientes de hoy: primero los fallos que se respondieron «seguro» (sk), que son los que más se aprenden al corregirlos; luego los más atrasados */
+const pendientes = (hist, hoy) => Object.entries(hist || {}).filter(([, e]) => e.prox && e.prox <= hoy).sort((a, b) => (!!b[1].sk - !!a[1].sk) || a[1].prox.localeCompare(b[1].prox) || a[1].caja - b[1].caja).map(([id]) => id);
+/* historiales antiguos: los aciertos a la primera no tenían repaso; entran a los 21 días de la última vez */
+function migraAciertos(hist) { for (const e of Object.values(hist || {})) if (e.caja === null && !e.ko && e.ok) { e.caja = 4; e.prox = sumaDias(e.ult, INTERVALOS[3]); } return hist; }
 const enRepaso = hist => Object.values(hist || {}).filter(e => e.prox).length;
 /* plan: por asignatura, preguntas esperadas en 2027 × tu tasa de fallo = preguntas que hoy probablemente fallarías.
    Con menos de «minimo» respuestas no hay dato fiable: se marca «sin datos» y se pide practicar. */
@@ -191,6 +195,32 @@ function plan(hist, preguntas, filas, minimo = 8) {
     const a = ag[f.id] || {v: 0, ok: 0, ko: 0}, tasa = a.v ? a.ko / a.v : null, datos = a.v >= minimo;
     return {id: f.id, esperadas: f.n, respondidas: a.v, aciertos: a.ok, fallos: a.ko, tasa, datos, enJuego: datos ? f.n * tasa : null};
   }).sort((x, y) => (y.datos - x.datos) || ((y.enJuego ?? 0) - (x.enJuego ?? 0)) || (y.esperadas - x.esperadas));
+}
+/* plan por tema: previsión 2027 del tema × tu tasa de fallo en sus preguntas. temas: [[id, nombre, asig, prevision]]; preg: {qid: [índice de tema, …]} */
+function planTemas(hist, temas, preg, minimo = 4) {
+  const ag = temas.map(() => ({ok: 0, ko: 0}));
+  for (const [id, e] of Object.entries(hist || {})) { const p = preg[id]; if (p) { ag[p[0]].ok += e.ok; ag[p[0]].ko += e.ko; } }
+  return temas.map(([id, nombre, asig, prev], i) => {
+    const v = ag[i].ok + ag[i].ko, tasa = v ? ag[i].ko / v : null, datos = v >= minimo;
+    return {id, nombre, asig, esperadas: prev, respondidas: v, tasa, datos, enJuego: datos ? prev * tasa : null};
+  }).sort((x, y) => (y.datos - x.datos) || ((y.enJuego ?? 0) - (x.enJuego ?? 0)) || (y.esperadas - x.esperadas));
+}
+/* neta prevista sobre 200 si se contestara todo: Σ preguntas esperadas × (acierto − fallo/3) por asignatura.
+   Asignaturas con menos de «minimo» respuestas: se usa tu acierto global. Sin respuestas: null */
+function netaPrevista(hist, preguntas, filas, minimo = 8) {
+  const porId = Object.fromEntries(preguntas.map(q => [q.id, q])), ag = {}; let ok = 0, ko = 0;
+  for (const [id, e] of Object.entries(hist || {})) { const q = porId[id]; if (!q) continue; const a = (ag[q.asig] = ag[q.asig] || {ok: 0, ko: 0}); a.ok += e.ok; a.ko += e.ko; ok += e.ok; ko += e.ko; }
+  if (ok + ko === 0) return null;
+  const g = ok / (ok + ko);
+  return filas.reduce((s, f) => { const a = ag[f.id], v = a ? a.ok + a.ko : 0, p = v >= minimo ? a.ok / v : g; return s + f.n * (p - (1 - p) / 3); }, 0);
+}
+/* ¿contestar o dejar en blanco? Con +3/−1, cada respuesta vale de media 4·p − 1 puntos (p = tu acierto con esa seguridad).
+   Al azar entre 4 opciones p = 0,25 → 0 puntos; si descartas una, p = 0,33 → +0,33. Con menos de «minimo» respuestas no se aconseja. */
+function consejoSeguridad(seg, minimo = 10) {
+  return ['seguro', 'dudo', 'azar'].map(k => {
+    const s = (seg || {})[k] || {ok: 0, ko: 0}, n = s.ok + s.ko, p = n ? s.ok / n : null;
+    return {nivel: k, n, p, puntos: p === null ? null : 4 * p - 1, consejo: n < minimo ? null : 4 * p - 1 > 0 ? 'contesta' : 'blanco'};
+  });
 }
 /* búsqueda en el banco: todas las palabras (sin tildes) deben aparecer en enunciado u opciones */
 function busca(preguntas, texto, {asig, anio, solo} = {}) {
@@ -250,4 +280,4 @@ function metricas(filas) {
 const giftEsc = s => String(s).replace(/([~=#{}:\\])/g, '\\$1');
 function aGIFT(qs) { return qs.map((q, i) => `::OraculoRFIR ${i + 1}::${giftEsc(q.enunciado)} {\n${q.opciones.map((o, k) => `${k + 1 === q.correcta ? '=' : '~'}${giftEsc(o)}`).join('\n')}\n}`).join('\n\n') + '\n'; }
 
-if (typeof module !== 'undefined') module.exports = {N_RFIR, FECHA_RFIR, rng, baraja, conteos, cuotas, predice, valida, reparto, simulacro, puntua, utilizable, fechaMadrid, numReto, diasHastaRFIR, textoCompartirReto, jaccard, revisaFormato, parecidoBanco, permuta, veredicto, aGIFT, temasRecurrentes, ejemplosRecientes, registra, pendientes, enRepaso, plan, busca, urlAviso, sumaDias, revisaEstilo, veredictoPanel, metricas};
+if (typeof module !== 'undefined') module.exports = {N_RFIR, FECHA_RFIR, rng, baraja, conteos, cuotas, predice, valida, reparto, simulacro, puntua, utilizable, fechaMadrid, numReto, diasHastaRFIR, textoCompartirReto, jaccard, revisaFormato, parecidoBanco, permuta, veredicto, aGIFT, temasRecurrentes, ejemplosRecientes, registra, pendientes, enRepaso, plan, migraAciertos, planTemas, netaPrevista, consejoSeguridad, busca, urlAviso, sumaDias, revisaEstilo, veredictoPanel, metricas};

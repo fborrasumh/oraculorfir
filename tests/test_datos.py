@@ -89,4 +89,30 @@ check('año del examen: convocatoria 2025-2026 → 2026', F.anio_de('Convocatori
 check('tipo de documento', F.tipo_de('Cuaderno de examen') == 'cuaderno' and F.tipo_de('Plantilla de respuestas correctas') == 'plantilla' and F.tipo_de('Cuaderno de imágenes') == 'imagenes')
 check('titulación: Física sí, Medicina y Enfermería no', F.es_titulacion('FÍSICA cuaderno 2020') and not F.es_titulacion('MEDICINA cuaderno 2020') and not F.es_titulacion('ENFERMERÍA cuaderno 2020'))
 c = []; F.anota(c, 'https://x/a.pdf', 'Plantilla provisional de respuestas FÍSICA 2024'); check('plantilla provisional se distingue de la definitiva', c and c[0]['tipo'] == 'plantilla_provisional')
+# imágenes reales del banco publicado: cada pregunta con imagen apunta a un JPEG válido y con el mismo nº que cita su enunciado
+import json, re
+from PIL import Image
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+_d = json.loads((RAIZ / 'data' / 'rfir.json').read_text(encoding='utf-8')); _P = _d['preguntas'] if isinstance(_d, dict) else _d
+_mal = []
+for q in [q for q in _P if q.get('img')]:
+    f = RAIZ / q['img']; m = re.search(r'imagen\s*(?:n[ºo°.]*\s*)?(\d+)', q['enunciado'], re.I)
+    try:
+        with Image.open(f) as I: I.verify()
+        with Image.open(f) as I: w, h = I.size
+    except Exception as e: _mal.append((q['id'], 'no se abre: ' + str(e))); continue
+    if w < 200 or h < 80: _mal.append((q['id'], f'demasiado pequeña {w}x{h}'))
+    fn = re.search(r'/(q?)(\d+)\.jpg$', q['img'])   # «imagen N» del enunciado → N.jpg; estructuras dibujadas en el cuaderno → q<nº de pregunta>.jpg
+    esperado = int(m.group(1)) if m and not (fn and fn.group(1)) else (q.get('n') if fn and fn.group(1) else None)
+    if not fn or esperado is None or int(fn.group(2)) != esperado: _mal.append((q['id'], 'el nº de imagen no coincide con el enunciado'))
+check(f'imágenes del banco ({sum(1 for q in _P if q.get("img"))}): existen, se abren y corresponden a su pregunta', not _mal, str(_mal[:5]))
+# notas de vigencia / alegaciones: ids que existen y campos válidos
+_N = json.loads((RAIZ / 'data' / 'notas.json').read_text(encoding='utf-8'))['notas']; _ids = {q['id']: q for q in _P}; _mn = []
+for i, n in _N.items():
+    if i not in _ids: _mn.append((i, 'id inexistente')); continue
+    if n.get('estado') not in ('desactualizada', 'discutible', 'alegacion'): _mn.append((i, 'estado'))
+    if not str(n.get('nota', '')).strip(): _mn.append((i, 'nota vacía'))
+    if n.get('opcion_actual') not in (None, *range(1, len(_ids[i]['opciones']) + 1)) or n.get('opcion_actual') == _ids[i].get('correcta'): _mn.append((i, 'opcion_actual'))
+    if not isinstance(n.get('revisada'), bool): _mn.append((i, 'revisada'))
+check(f'notas de preguntas ({len(_N)}): ids existentes y campos válidos', not _mn, str(_mn[:5]))
 print('\nTODO OK' if ok else '\nHAY FALLOS'); sys.exit(0 if ok else 1)
