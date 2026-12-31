@@ -1,0 +1,3997 @@
+{
+ "asig": "electromagnetismo",
+ "temas": [
+  {
+   "id": "electromagnetismo-01",
+   "nombre": "Cargas puntuales, dipolos y multipolos",
+   "resumen": "Coulomb, energía de un sistema de cargas, momento dipolar y caída con la distancia.",
+   "hechos": [
+    {
+     "texto": "Coulomb: F = kq₁q₂/r². Si la fuerza se multiplica por 5, la distancia se divide por √5.",
+     "preguntas": [
+      "2020-078",
+      "2018-086",
+      "2018-116",
+      "2021-043",
+      "2011-128",
+      "2021-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza eléctrica entre protón y electrón es unas 10³⁹ veces la gravitatoria.",
+     "preguntas": [
+      "2013-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencial de una carga: kq/r. A un radio de Bohr del protón, 27,2 V.",
+     "preguntas": [
+      "2015-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de un sistema: suma de k·q_i·q_j/r por parejas. Cuadrado de cuatro cargas: 5,41·kq²/s.",
+     "preguntas": [
+      "2021-051",
+      "2011-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Momento dipolar: p = q·L, de la carga negativa a la positiva. Es independiente del origen si la carga total es 0.",
+     "preguntas": [
+      "2019-119",
+      "2020-080",
+      "2025-063",
+      "2024-059",
+      "2024-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campo de un dipolo: 1/r³. Potencial: dipolo 1/r², cuadrupolo 1/r³.",
+     "preguntas": [
+      "2012-111",
+      "2010-101",
+      "2022-061",
+      "2015-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Par sobre un dipolo: p·E·sen θ.",
+     "preguntas": [
+      "2019-091",
+      "2015-137",
+      "2018-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía del dipolo: −p·E·cos θ. Es máxima a 180° y nula a 90°.",
+     "preguntas": [
+      "2021-057",
+      "2012-100",
+      "2024-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre dos cargas de igual módulo y signo opuesto no hay ningún punto del eje con fuerza nula, salvo el infinito.",
+     "preguntas": [
+      "2018-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuadrupolo de un elipsoide uniforme: proporcional a la carga y a la diferencia de cuadrados de los semiejes.",
+     "preguntas": [
+      "2021-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hilo semiinfinito visto desde su extremo: el campo forma 45° con la perpendicular.",
+     "preguntas": [
+      "2020-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escalera multipolar",
+     "puntos": [
+      "Potencial: monopolo 1/r, dipolo 1/r², cuadrupolo 1/r³. El campo cae con una potencia más."
+     ]
+    },
+    {
+     "titulo": "Dato",
+     "puntos": [
+      "k = 8,99·10⁹ N·m²/C²; ε₀ = 8,85·10⁻¹² F/m."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo cae el potencial de un cuadrupolo?",
+     "r": "Como 1/r³."
+    },
+    {
+     "p": "¿Cómo cae el campo de un dipolo?",
+     "r": "Como 1/r³."
+    },
+    {
+     "p": "¿Cuál es la energía de un dipolo en un campo?",
+     "r": "−p·E·cos θ."
+    },
+    {
+     "p": "¿Cuándo no depende el momento dipolar del origen?",
+     "r": "Cuando la carga total es 0."
+    },
+    {
+     "p": "¿Cuál es el par sobre un dipolo?",
+     "r": "p·E·sen θ."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-02",
+   "nombre": "Ley de Gauss y campos de distribuciones",
+   "resumen": "Campo de esferas, hilos, planos y cilindros, y flujo eléctrico.",
+   "hechos": [
+    {
+     "texto": "Flujo por una superficie cerrada: Q_interior/ε₀. Un dipolo dentro da 0; un campo uniforme, también.",
+     "preguntas": [
+      "2022-056",
+      "2019-082",
+      "2021-039",
+      "2013-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cubo con la carga en el centro: Q/(6ε₀) por cara.",
+     "preguntas": [
+      "2011-138",
+      "2024-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Flujo de un campo uniforme: E·A·cos θ.",
+     "preguntas": [
+      "2010-143",
+      "2011-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hilo infinito: E = λ/(2πε₀r), solo perpendicular al hilo.",
+     "preguntas": [
+      "2018-089",
+      "2018-088",
+      "2015-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plano infinito: E = σ/(2ε₀), sin depender de la distancia. Dos planos perpendiculares: se suman como vectores, 0,7·σ/ε₀.",
+     "preguntas": [
+      "2024-063",
+      "2019-112",
+      "2019-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esfera uniforme: dentro E = kQr/R³; fuera E = kQ/r².",
+     "preguntas": [
+      "2019-111",
+      "2026-064",
+      "2010-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una carga dentro de una esfera uniforme de signo contrario oscila de forma armónica.",
+     "preguntas": [
+      "2011-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cilindro uniforme: dentro E = ρr/(2ε₀). Con ρ = k·s, E = k·s²/(3ε₀).",
+     "preguntas": [
+      "2014-113",
+      "2021-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de una esfera uniforme: 3Q²/(20πε₀R).",
+     "preguntas": [
+      "2026-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anillo: V = kQ/√(x² + a²).",
+     "preguntas": [
+      "2013-111",
+      "2012-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barra finita en su eje: V = (λ/4πε₀)·ln[(L + d)/d].",
+     "preguntas": [
+      "2018-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Átomo de nube uniforme: polarizabilidad 4πε₀a³. Modelo de Rutherford: E = kZe·(1/x² − x/r³).",
+     "preguntas": [
+      "2020-054",
+      "2023-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "E = −∇V.",
+     "preguntas": [
+      "2018-091",
+      "2018-115",
+      "2020-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Laplace vale donde no hay carga; Poisson, donde la hay.",
+     "preguntas": [
+      "2019-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga total: se integra la densidad.",
+     "preguntas": [
+      "2018-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contador Geiger: E = V/[r·ln(b/a)] en el hilo.",
+     "preguntas": [
+      "2022-209"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cómo elegir la superficie",
+     "puntos": [
+      "Esfera para simetría esférica, cilindro para hilos y caja para planos."
+     ]
+    },
+    {
+     "titulo": "Dos planos",
+     "puntos": [
+      "Entre dos placas con cargas opuestas, E = σ/ε₀; fuera, 0."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice la ley de Gauss?",
+     "r": "El flujo es Q_interior/ε₀."
+    },
+    {
+     "p": "¿Cómo depende el campo de un hilo de r?",
+     "r": "Como 1/r."
+    },
+    {
+     "p": "¿Depende de la distancia el campo de un plano infinito?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cómo varía E dentro de una esfera uniforme?",
+     "r": "Es proporcional a r."
+    },
+    {
+     "p": "¿Qué flujo atraviesa una cara de un cubo con la carga en el centro?",
+     "r": "Q/(6ε₀)."
+    },
+    {
+     "p": "¿Qué relación hay entre E y V?",
+     "r": "E = −∇V."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-03",
+   "nombre": "Conductores en equilibrio",
+   "resumen": "Campo nulo dentro, cargas inducidas, esferas conectadas y gotas que se unen.",
+   "hechos": [
+    {
+     "texto": "Dentro de un conductor en equilibrio, E = 0.",
+     "preguntas": [
+      "2010-119",
+      "2013-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corteza con carga −Q y una carga q dentro: −q en la cara interior y q − Q en la exterior.",
+     "preguntas": [
+      "2024-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corteza mantenida a potencial V: densidad exterior ε₀V/b.",
+     "preguntas": [
+      "2024-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un conductor conectado a tierra cerca de una carga positiva queda con carga negativa. Esfera a tierra: −qR/a.",
+     "preguntas": [
+      "2014-129",
+      "2022-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga frente a un plano a tierra: método de las imágenes, con una carga −Q al otro lado.",
+     "preguntas": [
+      "2019-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Capacidad de una esfera: 4πε₀R. No depende de la carga ni del potencial.",
+     "preguntas": [
+      "2014-096",
+      "2019-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esferas unidas por un hilo: igual potencial, y carga proporcional al radio.",
+     "preguntas": [
+      "2021-059",
+      "2010-124",
+      "2011-156",
+      "2025-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "N gotas iguales que se unen: el potencial se multiplica por N^(2/3). Ocho gotas: la energía total, por 4.",
+     "preguntas": [
+      "2023-052",
+      "2023-053",
+      "2023-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Relajación de la carga en un conductor: τ = ε/σ.",
+     "preguntas": [
+      "2015-085",
+      "2024-058",
+      "2014-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esferas concéntricas con densidades −σ y +σ: se aplica Gauss a cada región.",
+     "preguntas": [
+      "2022-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las superficies equipotenciales son perpendiculares al campo.",
+     "preguntas": [
+      "2019-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Superficie del conductor",
+     "puntos": [
+      "Justo fuera, E = σ/ε₀, perpendicular a la superficie."
+     ]
+    },
+    {
+     "titulo": "Puntas",
+     "puntos": [
+      "La densidad de carga es mayor donde el radio de curvatura es menor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale E dentro de un conductor en equilibrio?",
+     "r": "0."
+    },
+    {
+     "p": "¿Qué se iguala al unir dos esferas con un hilo?",
+     "r": "El potencial."
+    },
+    {
+     "p": "¿Cuál es la capacidad de una esfera aislada?",
+     "r": "4πε₀R."
+    },
+    {
+     "p": "¿Qué carga adquiere una esfera a tierra frente a q?",
+     "r": "−qR/a."
+    },
+    {
+     "p": "¿Cuál es el tiempo de relajación de un conductor?",
+     "r": "ε/σ."
+    },
+    {
+     "p": "¿Dónde se acumula más la carga?",
+     "r": "En las puntas."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-04",
+   "nombre": "Condensadores: capacidad, energía y dieléctricos",
+   "resumen": "Placas planas, esféricas y cilíndricas, y qué cambia al separar placas o meter un dieléctrico.",
+   "hechos": [
+    {
+     "texto": "Plano: C = εA/d. Crece con la superficie de las placas.",
+     "preguntas": [
+      "2014-131",
+      "2010-117",
+      "2021-038",
+      "2010-125",
+      "2015-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía: U = CV²/2 = Q²/(2C). Con el doble de V, cuatro veces más.",
+     "preguntas": [
+      "2015-096",
+      "2013-119",
+      "2014-130",
+      "2011-127",
+      "2014-122",
+      "2018-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Batería desconectada y placas separadas: Q fija; V y U crecen con d. El trabajo para doblar d es Q²/(2C).",
+     "preguntas": [
+      "2022-053",
+      "2020-070",
+      "2014-107",
+      "2011-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Batería conectada y placas separadas: V fijo; bajan E y Q.",
+     "preguntas": [
+      "2025-059",
+      "2013-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trabajo para pasar de q a 2q: 3qV/2.",
+     "preguntas": [
+      "2011-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Placa metálica de espesor a entre las placas: C = ε₀A/(d − a).",
+     "preguntas": [
+      "2019-081",
+      "2013-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esférico: C = 4πε₀·ab/(b − a). Cilíndrico: C ∝ L/ln(b/a).",
+     "preguntas": [
+      "2012-087",
+      "2019-099",
+      "2014-102",
+      "2014-125",
+      "2013-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dieléctrico: D = ε₀E + P, con P = (1 − 1/ε_r)·D.",
+     "preguntas": [
+      "2012-097",
+      "2019-122",
+      "2010-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campo dentro de una esfera dieléctrica: 3E₀/(κ + 2).",
+     "preguntas": [
+      "2010-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una frontera sin carga libre: E tangencial continuo y D normal continuo.",
+     "preguntas": [
+      "2019-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el líquido de un condensador a V fijo, el nivel sube.",
+     "preguntas": [
+      "2021-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rotura dieléctrica: un aislante conduce con campo muy alto.",
+     "preguntas": [
+      "2015-184",
+      "2014-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Membrana celular: E = V/espesor, y C por unidad de área de unas 0,7 μF/cm².",
+     "preguntas": [
+      "2025-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La susceptibilidad del vacío es 0. A frecuencia infinita, ε_r tiende a 1.",
+     "preguntas": [
+      "2014-132",
+      "2020-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Permitividad compleja: ε*(ω) = ε(−ω).",
+     "preguntas": [
+      "2026-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia de un flash: energía entre tiempo, 3 J en 1 ms son 3000 W.",
+     "preguntas": [
+      "2019-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un cristal ferroeléctrico no tiene centro de simetría.",
+     "preguntas": [
+      "2015-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Polarización superficial del dieléctrico: opuesta a la carga de la placa y menor que ella.",
+     "preguntas": [
+      "2015-088"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Densidad de energía",
+     "puntos": [
+      "u = εE²/2."
+     ]
+    },
+    {
+     "titulo": "Qué se mantiene fijo",
+     "puntos": [
+      "Desconectado: la carga. Conectado: el potencial."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la capacidad de un condensador plano?",
+     "r": "εA/d."
+    },
+    {
+     "p": "¿Qué energía almacena?",
+     "r": "CV²/2."
+    },
+    {
+     "p": "¿Qué no cambia si se separan las placas con la batería desconectada?",
+     "r": "La carga."
+    },
+    {
+     "p": "¿Qué relación une D, E y P?",
+     "r": "D = ε₀E + P."
+    },
+    {
+     "p": "¿Qué componente del campo E es continua en una frontera?",
+     "r": "La tangencial."
+    },
+    {
+     "p": "¿Qué C da una placa metálica de espesor a dentro?",
+     "r": "ε₀A/(d − a)."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-05",
+   "nombre": "Asociación de condensadores y circuitos RC",
+   "resumen": "Serie, paralelo, carga y descarga.",
+   "hechos": [
+    {
+     "texto": "Paralelo: C = C₁ + C₂. Serie: 1/C = 1/C₁ + 1/C₂.",
+     "preguntas": [
+      "2010-141",
+      "2011-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En serie, todos tienen la misma carga. El mayor voltaje cae en el de menor capacidad.",
+     "preguntas": [
+      "2018-101",
+      "2026-059",
+      "2019-113",
+      "2015-111",
+      "2018-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al unir dos cargados con igual signo, se reparte la carga total con igual V.",
+     "preguntas": [
+      "2011-163",
+      "2024-052",
+      "2013-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al conectar un condensador cargado a otro vacío se pierde energía.",
+     "preguntas": [
+      "2013-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diez condensadores cargados en paralelo a 5 V y puestos en serie dan 50 V.",
+     "preguntas": [
+      "2021-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Descarga: V = V₀·e^(−t/RC). De 12 a 3 V en 4 s: 2,88 s de constante.",
+     "preguntas": [
+      "2026-202",
+      "2014-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga: Q = Q₀·(1 − e^(−t/RC)). El 90 % se alcanza en 2,3·RC.",
+     "preguntas": [
+      "2019-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con corriente constante: V = I·t/C. 50 mA y 10 ms en 10 μF: 50 V.",
+     "preguntas": [
+      "2014-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el dominio s, la impedancia de un condensador es 1/(sC).",
+     "preguntas": [
+      "2026-054"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Carga con batería",
+     "puntos": [
+      "De la energía que da la batería, la mitad queda en el condensador y la otra mitad se disipa en R."
+     ]
+    },
+    {
+     "titulo": "Tiempos",
+     "puntos": [
+      "Tras 5·RC el condensador está cargado al 99,3 %."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es igual en condensadores en serie?",
+     "r": "La carga."
+    },
+    {
+     "p": "¿Qué es igual en paralelo?",
+     "r": "El voltaje."
+    },
+    {
+     "p": "¿Cuál es la constante de tiempo?",
+     "r": "RC."
+    },
+    {
+     "p": "¿Cuánto tarda en cargarse al 90 %?",
+     "r": "2,3·RC."
+    },
+    {
+     "p": "¿Cuánta energía de la batería se disipa al cargar?",
+     "r": "La mitad."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-06",
+   "nombre": "Corriente, resistencia y potencia",
+   "resumen": "Ohm, resistividad, asociación de resistencias, potencia y aparatos de medida.",
+   "hechos": [
+    {
+     "texto": "La corriente es la carga que pasa por unidad de tiempo. 0,75 A son 4,7·10¹⁸ electrones por segundo.",
+     "preguntas": [
+      "2026-003",
+      "2018-099",
+      "2018-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "R = ρL/A. Con doble radio, un cuarto; con mitad de radio y doble longitud, 8 veces más.",
+     "preguntas": [
+      "2010-118",
+      "2012-115",
+      "2014-115",
+      "2014-123",
+      "2020-061",
+      "2019-106",
+      "2012-254",
+      "2010-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al estirar un hilo un 0,1 % sin cambiar su volumen, R sube un 0,2 %.",
+     "preguntas": [
+      "2019-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con la temperatura: R = R₀(1 + αT). Se pueden combinar materiales con α opuestos.",
+     "preguntas": [
+      "2024-054",
+      "2011-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corteza esférica conductora: R = ρ·(1/a − 1/b)/(4π). Esfera en un medio: I = 4πσrV.",
+     "preguntas": [
+      "2023-048",
+      "2014-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "J = σE. σ es la conductividad. Velocidad de arrastre: J/(n·e).",
+     "preguntas": [
+      "2019-086",
+      "2011-168",
+      "2010-100",
+      "2012-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Continuidad: div J = −∂ρ/∂t. En régimen estacionario, J puede depender de la posición.",
+     "preguntas": [
+      "2023-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Serie: se suman. Paralelo: menor que la menor. Dos iguales: R_s = 4R_p.",
+     "preguntas": [
+      "2011-152",
+      "2026-060",
+      "2026-058",
+      "2024-049",
+      "2021-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cubo de resistencias, entre vértices opuestos: 5R/6. Red cuadrada infinita, entre nodos vecinos: R/2.",
+     "preguntas": [
+      "2011-141",
+      "2022-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia: V·I = V²/R. A voltaje fijo, disipa más la menor resistencia.",
+     "preguntas": [
+      "2020-066",
+      "2011-158",
+      "2018-098",
+      "2013-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Batería de 12 V y 45 A·h: 1944 kJ.",
+     "preguntas": [
+      "2013-099",
+      "2012-109",
+      "2010-129",
+      "2010-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Voltímetro: gran resistencia y en paralelo. Su resistencia cambia la lectura.",
+     "preguntas": [
+      "2025-062",
+      "2024-064",
+      "2011-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un «shunt» solo reduce la sensibilidad de un amperímetro.",
+     "preguntas": [
+      "2011-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuente de corriente ideal: resistencia interna infinita. Thévenin: fuente de tensión real.",
+     "preguntas": [
+      "2022-199",
+      "2018-114",
+      "2018-113",
+      "2011-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Puente de Wheatstone en equilibrio: iguales los productos de resistencias opuestas, no contiguas.",
+     "preguntas": [
+      "2019-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cortocircuito: defecto por baja impedancia.",
+     "preguntas": [
+      "2021-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Motor: la corriente es (V − fuerza contraelectromotriz)/R. Si se atasca, V/R.",
+     "preguntas": [
+      "2020-075",
+      "2025-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga de los electrones de una moneda: moles × Z × carga de un mol de electrones.",
+     "preguntas": [
+      "2015-089",
+      "2011-145",
+      "2025-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órdenes de magnitud",
+     "puntos": [
+      "Resistividad del cobre: 1,7·10⁻⁸ Ω·m. Velocidad de arrastre: décimas de mm/s."
+     ]
+    },
+    {
+     "titulo": "Potencia máxima",
+     "puntos": [
+      "Una fuente cede la máxima potencia si la carga es igual a su resistencia interna."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo depende R del radio de un hilo?",
+     "r": "Como 1/r²."
+    },
+    {
+     "p": "¿Cómo se conecta un voltímetro?",
+     "r": "En paralelo y con gran resistencia."
+    },
+    {
+     "p": "¿Qué resistencia interna tiene una fuente ideal de corriente?",
+     "r": "Infinita."
+    },
+    {
+     "p": "¿Qué resistencia hay entre vértices opuestos de un cubo?",
+     "r": "5R/6."
+    },
+    {
+     "p": "¿Qué corriente toma un motor atascado?",
+     "r": "V/R."
+    },
+    {
+     "p": "¿Cuándo se cede la máxima potencia?",
+     "r": "Cuando la carga iguala a la resistencia interna."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-07",
+   "nombre": "Movimiento de cargas en campos",
+   "resumen": "Radio de giro, ciclotrón, selector de velocidades y trayectorias.",
+   "hechos": [
+    {
+     "texto": "Radio: r = mv/(qB). Con el mismo radio, v es proporcional a B.",
+     "preguntas": [
+      "2018-111",
+      "2013-235",
+      "2026-204",
+      "2022-155",
+      "2014-121",
+      "2015-108",
+      "2020-068",
+      "2014-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Periodo: T = 2πm/(qB). No depende de la velocidad; es proporcional a la masa.",
+     "preguntas": [
+      "2018-090",
+      "2026-016",
+      "2020-052",
+      "2022-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía máxima del ciclotrón: q²B²R²/(2m).",
+     "preguntas": [
+      "2014-111",
+      "2013-108",
+      "2019-149",
+      "2025-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza magnética es perpendicular a v: no hace trabajo.",
+     "preguntas": [
+      "2022-060",
+      "2019-084",
+      "2011-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "F = q·v × B.",
+     "preguntas": [
+      "2018-084",
+      "2020-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Selector de velocidades: v = E/B, con E y B perpendiculares.",
+     "preguntas": [
+      "2018-109",
+      "2014-133",
+      "2013-118",
+      "2023-061",
+      "2022-057",
+      "2011-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si v no es perpendicular a B, la trayectoria es una hélice.",
+     "preguntas": [
+      "2019-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aceleración en un campo eléctrico: qE/m. Energía ganada: q·V.",
+     "preguntas": [
+      "2011-144",
+      "2020-074",
+      "2012-134",
+      "2026-063",
+      "2023-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Electrón acelerado con V: r = √(2mV/e)/B.",
+     "preguntas": [
+      "2018-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza eléctrica sigue la dirección del campo, se mueva o no la carga.",
+     "preguntas": [
+      "2025-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gota o partícula en equilibrio: qE = mg.",
+     "preguntas": [
+      "2014-127",
+      "2018-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Frecuencia de Larmor: qB/(2m).",
+     "preguntas": [
+      "2010-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga relativista: su campo eléctrico se concentra en el plano perpendicular al movimiento.",
+     "preguntas": [
+      "2011-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espejo magnético: campo no uniforme con simetría axial que refleja partículas.",
+     "preguntas": [
+      "2010-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las partículas en un campo dado por tensores y potenciales siguen la fuerza de Lorentz.",
+     "preguntas": [
+      "2023-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dos frecuencias",
+     "puntos": [
+      "Ciclotrón: qB/m; la de Larmor es la mitad."
+     ]
+    },
+    {
+     "titulo": "Límite del ciclotrón",
+     "puntos": [
+      "Falla cuando la partícula es relativista, porque su frecuencia baja con γ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el radio de giro en un campo magnético?",
+     "r": "mv/(qB)."
+    },
+    {
+     "p": "¿Depende el periodo de la velocidad?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué trabajo hace la fuerza magnética?",
+     "r": "Ninguno."
+    },
+    {
+     "p": "¿Qué velocidad pasa recta por un selector?",
+     "r": "E/B."
+    },
+    {
+     "p": "¿Qué trayectoria hay si v tiene una parte paralela a B?",
+     "r": "Una hélice."
+    },
+    {
+     "p": "¿Por qué falla el ciclotrón a alta energía?",
+     "r": "Porque la partícula se vuelve relativista."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-08",
+   "nombre": "Campo magnético de corrientes",
+   "resumen": "Hilo, espira, solenoide y toroide, y fuerza entre hilos.",
+   "hechos": [
+    {
+     "texto": "Hilo infinito: B = μ₀I/(2πr). A 10 cm de 1 A, 2 μT.",
+     "preguntas": [
+      "2011-151",
+      "2015-106",
+      "2010-103",
+      "2018-092",
+      "2023-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dentro de un cable de corriente uniforme: B = μ₀Ir/(2πR²).",
+     "preguntas": [
+      "2022-062",
+      "2014-099",
+      "2011-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hilos paralelos con corrientes del mismo sentido se atraen; la fuerza es ∝ I₁I₂/d.",
+     "preguntas": [
+      "2022-059",
+      "2012-107",
+      "2020-053",
+      "2011-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Centro de una espira: B = μ₀I/(2R). Con N espiras, N veces más.",
+     "preguntas": [
+      "2013-091",
+      "2011-143",
+      "2011-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuadrado de lado L: B = 2√2·μ₀I/(πL). Hexágono: se suman seis tramos.",
+     "preguntas": [
+      "2015-097",
+      "2013-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lejos, una espira es un dipolo: B ∝ 1/x³.",
+     "preguntas": [
+      "2025-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Solenoide: B = μ₀NI/L, uniforme y axial dentro.",
+     "preguntas": [
+      "2020-071",
+      "2021-054",
+      "2012-106",
+      "2010-132",
+      "2022-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Toroide: B = μ₀NI/(2πr) dentro; 0 fuera.",
+     "preguntas": [
+      "2018-093",
+      "2023-062",
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Momento magnético: m = N·I·A. Par: m·B·sen θ.",
+     "preguntas": [
+      "2022-051",
+      "2014-097",
+      "2023-064",
+      "2020-062",
+      "2013-105",
+      "2014-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bobinas de Helmholtz: dos espiras separadas un radio; campo casi uniforme.",
+     "preguntas": [
+      "2010-136",
+      "2025-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Imanación equivalente de un imán: N·I/L. 200 espiras, 5 A, 30 cm: 3333 A/m.",
+     "preguntas": [
+      "2024-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Biot-Savart: B ∝ I. Ampère: la circulación de B es μ₀ por la corriente abarcada.",
+     "preguntas": [
+      "2014-104",
+      "2023-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Varilla con corriente sobre una mesa: se mueve si I·L·B ≥ μ_e·m·g.",
+     "preguntas": [
+      "2021-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rotor gira porque el campo ejerce un par sobre las espiras.",
+     "preguntas": [
+      "2010-110"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órdenes de magnitud",
+     "puntos": [
+      "Campo de la Tierra: unos 50 μT. Imán de resonancia: 1,5 a 3 T."
+     ]
+    },
+    {
+     "titulo": "Solenoide real",
+     "puntos": [
+      "En el extremo de un solenoide largo, B es la mitad que en el centro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el campo de un hilo infinito?",
+     "r": "μ₀I/(2πr)."
+    },
+    {
+     "p": "¿Cuál es el campo en el centro de una espira?",
+     "r": "μ₀I/(2R)."
+    },
+    {
+     "p": "¿Qué campo hay fuera de un toroide?",
+     "r": "0."
+    },
+    {
+     "p": "¿Se atraen dos hilos con corrientes del mismo sentido?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Qué separación tienen las bobinas de Helmholtz?",
+     "r": "Un radio."
+    },
+    {
+     "p": "¿Cuál es el momento magnético de una bobina?",
+     "r": "N·I·A."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-09",
+   "nombre": "Inducción electromagnética y autoinducción",
+   "resumen": "Faraday, energía magnética y circuitos RL.",
+   "hechos": [
+    {
+     "texto": "Faraday: la fuerza electromotriz es menos la derivada del flujo.",
+     "preguntas": [
+      "2025-061",
+      "2013-094",
+      "2015-110",
+      "2010-126",
+      "2010-122",
+      "2026-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "1 weber por segundo = 1 voltio.",
+     "preguntas": [
+      "2022-045",
+      "2011-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bobina que gira: ε = NBAω·sen ωt. A doble velocidad, doble tensión.",
+     "preguntas": [
+      "2010-112",
+      "2019-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga que circula al sacar una bobina: Q = N·Φ/R.",
+     "preguntas": [
+      "2015-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "V = L·dI/dt. Con corriente continua constante, 0 V.",
+     "preguntas": [
+      "2019-094",
+      "2014-128",
+      "2011-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía: L·I²/2 = N·Φ·I/2 o Φ_total·I/2.",
+     "preguntas": [
+      "2014-109",
+      "2010-131",
+      "2013-097",
+      "2022-049",
+      "2015-084",
+      "2025-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad de energía magnética: B²/(2μ₀).",
+     "preguntas": [
+      "2024-203",
+      "2014-101",
+      "2011-134",
+      "2023-054",
+      "2012-095",
+      "2026-055",
+      "2013-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Autoinducción de un solenoide: μ₀N²A/l. Con doble número de vueltas, 4 veces más.",
+     "preguntas": [
+      "2015-087",
+      "2014-112",
+      "2019-101",
+      "2025-060",
+      "2011-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Toroide de sección cuadrada: L ∝ N²·ln(b/a).",
+     "preguntas": [
+      "2020-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inducción mutua: M ≤ √(L₁L₂). Con 4 y 25 mH, como mucho 10.",
+     "preguntas": [
+      "2024-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Circuito RL: τ = L/R. Tras 2,3τ se ha disipado el 99 % de la energía.",
+     "preguntas": [
+      "2013-106",
+      "2018-094",
+      "2015-103",
+      "2019-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corrientes de Foucault: frenan el movimiento, consumen energía y calientan. Se reducen con núcleos laminados.",
+     "preguntas": [
+      "2026-062",
+      "2010-133",
+      "2013-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hilo y espira rectangular: Φ = (μ₀IL/2π)·ln[(h + w)/h].",
+     "preguntas": [
+      "2011-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Banda magnética de una tarjeta: hay que moverla para inducir una señal.",
+     "preguntas": [
+      "2021-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transformador: V₂/V₁ = N₂/N₁ e I₂/I₁ = N₁/N₂.",
+     "preguntas": [
+      "2013-088",
+      "2015-093",
+      "2020-077",
+      "2010-121",
+      "2014-110",
+      "2012-110",
+      "2011-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Adaptar impedancias: N₁/N₂ = √(Z₁/Z₂). De 8000 a 20 Ω, 20.",
+     "preguntas": [
+      "2021-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lenz",
+     "puntos": [
+      "La corriente inducida se opone al cambio de flujo que la produce."
+     ]
+    },
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "1 T almacena unos 4·10⁵ J/m³, mucho más que un campo eléctrico de rotura en aire (unos 40 J/m³)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice Faraday?",
+     "r": "La fuerza electromotriz es menos la derivada del flujo."
+    },
+    {
+     "p": "¿Qué energía guarda una bobina?",
+     "r": "L·I²/2."
+    },
+    {
+     "p": "¿Cuál es la constante de tiempo RL?",
+     "r": "L/R."
+    },
+    {
+     "p": "¿Cómo depende L del número de espiras?",
+     "r": "Con su cuadrado."
+    },
+    {
+     "p": "¿Cuál es el máximo de la inducción mutua?",
+     "r": "√(L₁L₂)."
+    },
+    {
+     "p": "¿Por qué se laminan los núcleos?",
+     "r": "Para reducir las corrientes de Foucault."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-10",
+   "nombre": "Corriente alterna y resonancia",
+   "resumen": "Impedancias, circuito RLC, factor de calidad y potencia.",
+   "hechos": [
+    {
+     "texto": "Condensador: Z = 1/(ωC). Con doble frecuencia, la mitad. A frecuencia baja es un circuito abierto.",
+     "preguntas": [
+      "2013-114",
+      "2015-092",
+      "2018-100",
+      "2010-116",
+      "2020-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bobina: Z = ωL. A frecuencia alta es un circuito abierto. No disipa energía.",
+     "preguntas": [
+      "2010-113",
+      "2019-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una bobina, la corriente se atrasa 90° respecto al voltaje.",
+     "preguntas": [
+      "2014-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "RLC serie: Z = √(R² + (ωL − 1/ωC)²).",
+     "preguntas": [
+      "2013-104",
+      "2013-102",
+      "2012-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resonancia: ω₀ = 1/√(LC). Corriente y potencia máximas.",
+     "preguntas": [
+      "2020-076",
+      "2021-050",
+      "2015-102",
+      "2023-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con el cuádruple de C, la mitad de frecuencia de resonancia.",
+     "preguntas": [
+      "2024-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Q = ω₀L/R. Aumenta al bajar R. Anchura: Δf = R/(2πL).",
+     "preguntas": [
+      "2013-101",
+      "2024-060",
+      "2020-060",
+      "2014-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Circuito LC: la energía pasa de un elemento a otro. Es máxima en la bobina cuando Q = 0. Periodo 2π√(LC).",
+     "preguntas": [
+      "2010-128",
+      "2015-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "LC sin resistencia: el desfase es +90° o −90°, según qué impedancia domine.",
+     "preguntas": [
+      "2019-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "RL serie: tg φ = ωL/R.",
+     "preguntas": [
+      "2023-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "RC serie: la tensión en R aumenta con la frecuencia.",
+     "preguntas": [
+      "2026-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia media: I²·R con valores eficaces. La máxima instantánea en una resistencia es el doble.",
+     "preguntas": [
+      "2010-137",
+      "2015-099",
+      "2015-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un condensador real tiene un mínimo de impedancia y luego sube por su inductancia parásita.",
+     "preguntas": [
+      "2018-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Función de transferencia: se resuelve con transformadas de Laplace. En resonancia, la respuesta crece con t.",
+     "preguntas": [
+      "2023-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valores eficaces",
+     "puntos": [
+      "V_ef = V_máx/√2."
+     ]
+    },
+    {
+     "titulo": "Filtros",
+     "puntos": [
+      "RC paso bajo: frecuencia de corte 1/(2πRC); cae 20 dB por década."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la frecuencia de resonancia?",
+     "r": "ω₀ = 1/√(LC)."
+    },
+    {
+     "p": "¿Cómo aumenta Q en serie?",
+     "r": "Al bajar R."
+    },
+    {
+     "p": "¿Qué hace un condensador a baja frecuencia?",
+     "r": "Se comporta como un circuito abierto."
+    },
+    {
+     "p": "¿Qué desfase da una bobina?",
+     "r": "La corriente se atrasa 90°."
+    },
+    {
+     "p": "¿Cuánto vale la tensión eficaz?",
+     "r": "V_máx/√2."
+    },
+    {
+     "p": "¿Cuándo es mínima la impedancia de un RLC serie?",
+     "r": "En resonancia."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-11",
+   "nombre": "Ecuaciones de Maxwell, potenciales y relatividad",
+   "resumen": "Gauge, continuidad, corriente de desplazamiento y tensor electromagnético.",
+   "hechos": [
+    {
+     "texto": "El flujo de B por una superficie cerrada es 0: no hay monopolos magnéticos.",
+     "preguntas": [
+      "2010-115",
+      "2026-061",
+      "2015-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En estática, los campos eléctrico y magnético son independientes. Entonces E = −∇φ.",
+     "preguntas": [
+      "2010-099",
+      "2020-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transformación gauge: A' = A + ∇λ, V' = V − ∂λ/∂t.",
+     "preguntas": [
+      "2019-108",
+      "2025-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "B = rot A. Con A = (0, kx, 0), B = (0, 0, k). Para B uniforme en z: (−yB/2, xB/2, 0).",
+     "preguntas": [
+      "2015-081",
+      "2025-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ecuaciones de Maxwell tienen la misma forma en todos los sistemas inerciales.",
+     "preguntas": [
+      "2011-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los campos forman un tensor antisimétrico de segundo orden. F·G = −4E·B/c.",
+     "preguntas": [
+      "2019-107",
+      "2025-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con el gauge de Lorentz, ∂_μA^μ = 0, y la ecuación de ondas de A se obtiene la conservación de la carga.",
+     "preguntas": [
+      "2025-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un buen conductor, la corriente de conducción supera con mucho a la de desplazamiento. Se igualan a ω = σ/ε.",
+     "preguntas": [
+      "2018-108",
+      "2020-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "H tangencial es continua si no hay corrientes superficiales.",
+     "preguntas": [
+      "2015-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un condensador de placas circulares a alta frecuencia tiene un campo como una función de Bessel: puede cambiar de sentido entre el centro y el borde.",
+     "preguntas": [
+      "2014-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unidades en el SI: E en V/m, D en C/m², B en T o Wb/m², H en A/m.",
+     "preguntas": [
+      "2013-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la analogía entre circuitos eléctricos y magnéticos, el flujo hace el papel de la corriente.",
+     "preguntas": [
+      "2023-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las cuatro ecuaciones",
+     "puntos": [
+      "div D = ρ; div B = 0; rot E = −∂B/∂t; rot H = J + ∂D/∂t."
+     ]
+    },
+    {
+     "titulo": "Invariantes",
+     "puntos": [
+      "E·B y E² − c²B² valen lo mismo para todos los observadores inerciales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué implica div B",
+     "r": "0? = Que no hay monopolos magnéticos."
+    },
+    {
+     "p": "¿Cómo cambia V en una transformación gauge?",
+     "r": "V' = V − ∂λ/∂t."
+    },
+    {
+     "p": "¿Qué relación hay entre A y B?",
+     "r": "B = rot A."
+    },
+    {
+     "p": "¿Qué añadió Maxwell a la ley de Ampère?",
+     "r": "La corriente de desplazamiento."
+    },
+    {
+     "p": "¿Qué tipo de tensor es el electromagnético?",
+     "r": "Antisimétrico de segundo orden."
+    },
+    {
+     "p": "¿A qué frecuencia se igualan conducción y desplazamiento?",
+     "r": "A ω = σ/ε."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-12",
+   "nombre": "Ondas electromagnéticas y radiación",
+   "resumen": "Relación E/B, vector de Poynting, dipolo oscilante y carga acelerada.",
+   "hechos": [
+    {
+     "texto": "E = cB. En un medio, E = cB/n. Con 300 V/m, 1 μT.",
+     "preguntas": [
+      "2015-095",
+      "2022-054",
+      "2014-120",
+      "2012-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "E, B y la dirección de avance son perpendiculares: E × B da el sentido de la onda.",
+     "preguntas": [
+      "2021-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Poynting: S = E × B/μ₀, flujo de energía por unidad de área, en W/m².",
+     "preguntas": [
+      "2013-100",
+      "2026-065",
+      "2024-002",
+      "2018-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Intensidad media: cε₀E₀²/2, o cE₀²/(8π) en unidades de Gauss.",
+     "preguntas": [
+      "2010-144",
+      "2025-075",
+      "2012-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía eléctrica y la magnética son iguales en una onda.",
+     "preguntas": [
+      "2011-154",
+      "2022-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión de radiación: I/c si se absorbe.",
+     "preguntas": [
+      "2018-029",
+      "2013-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dipolo oscilante: potencia ∝ p²ω⁴. Al doblar la frecuencia, 16 veces más; si además se dobla el dipolo, 64.",
+     "preguntas": [
+      "2022-046",
+      "2011-147",
+      "2013-095",
+      "2015-086",
+      "2018-177",
+      "2010-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dipolo radia más en el plano perpendicular a su eje.",
+     "preguntas": [
+      "2015-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Larmor: potencia ∝ q²a². En un campo E uniforme, ∝ e⁴.",
+     "preguntas": [
+      "2026-051",
+      "2013-115",
+      "2012-104",
+      "2019-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aceleración paralela a la velocidad: radiación ∝ sen²θ a baja velocidad. De 30° a 60° se triplica. A 0,5c, máximo a 38,2°.",
+     "preguntas": [
+      "2019-137",
+      "2014-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El campo de una carga en movimiento uniforme cae como 1/r²; el de radiación, como 1/r.",
+     "preguntas": [
+      "2021-046",
+      "2019-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Emisora: potencia = intensidad × 4πr². Antena: PIRE = potencia por ganancia. Media onda a 300 MHz: 0,5 m.",
+     "preguntas": [
+      "2012-088",
+      "2014-211",
+      "2010-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reflexión normal en vidrio: 4 %. En el tejido, los rayos X casi no cambian de longitud de onda.",
+     "preguntas": [
+      "2012-098",
+      "2024-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad en un dieléctrico: c/√ε_r.",
+     "preguntas": [
+      "2012-116"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Impedancia",
+     "puntos": [
+      "El vacío tiene una impedancia de 377 Ω."
+     ]
+    },
+    {
+     "titulo": "Espectro",
+     "puntos": [
+      "Radio, microondas, infrarrojo, visible, ultravioleta, rayos X y gamma, de menor a mayor frecuencia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación hay entre E y B en el vacío?",
+     "r": "E = cB."
+    },
+    {
+     "p": "¿Qué mide el vector de Poynting?",
+     "r": "El flujo de energía por unidad de área."
+    },
+    {
+     "p": "¿Cómo depende la potencia de un dipolo de la frecuencia?",
+     "r": "Con su cuarta potencia."
+    },
+    {
+     "p": "¿De qué depende la fórmula de Larmor?",
+     "r": "De q²a²."
+    },
+    {
+     "p": "¿Dónde radia más un dipolo?",
+     "r": "En el plano perpendicular a su eje."
+    },
+    {
+     "p": "¿Cómo cae el campo de radiación?",
+     "r": "Como 1/r."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-13",
+   "nombre": "Líneas de transmisión y guías de onda",
+   "resumen": "Impedancia característica, reflexión, modos TE y TM y atenuación.",
+   "hechos": [
+    {
+     "texto": "Impedancia característica: √(L/C). Sin pérdidas es puramente resistiva.",
+     "preguntas": [
+      "2015-199",
+      "2012-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad en un coaxial sin pérdidas: no depende de la frecuencia ni de la separación entre conductores.",
+     "preguntas": [
+      "2023-047",
+      "2012-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Impedancia del espacio libre: 377 Ω.",
+     "preguntas": [
+      "2012-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coeficiente de reflexión: Γ = (Z₂ − Z₁)/(Z₂ + Z₁). De 75 a 50 Ω se refleja 1/25 de la potencia.",
+     "preguntas": [
+      "2019-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con tensiones máxima y mínima: |Γ| = (V_máx − V_mín)/(V_máx + V_mín). Con 3 y 2 V, 0,2.",
+     "preguntas": [
+      "2025-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unir dos coaxiales sin reflexión: resistencia en paralelo Z₁Z₂/(Z₂ − Z₁) o la diferencia en serie, según el lado.",
+     "preguntas": [
+      "2012-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Guía rectangular: modo dominante TE₁₀. Los modos TM tienen E en la dirección de avance.",
+     "preguntas": [
+      "2014-117",
+      "2026-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frecuencia de corte baja al aumentar a y b.",
+     "preguntas": [
+      "2022-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad de fase por velocidad de grupo = c². Con v_g = c/2, v_f = 2c.",
+     "preguntas": [
+      "2024-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Atenuación en dB: P = P₀·10^(−dB/10). 40 W con 9 dB dan 5 W.",
+     "preguntas": [
+      "2018-106",
+      "2015-083",
+      "2020-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Corte",
+     "puntos": [
+      "TE₁₀: frecuencia de corte c/(2a)."
+     ]
+    },
+    {
+     "titulo": "Línea adaptada",
+     "puntos": [
+      "Si la carga es igual a la impedancia característica, no hay reflexión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué impedancia tiene una línea sin pérdidas?",
+     "r": "√(L/C)."
+    },
+    {
+     "p": "¿Cuál es el modo dominante de una guía rectangular?",
+     "r": "TE₁₀."
+    },
+    {
+     "p": "¿Cuánto vale v_f·v_g?",
+     "r": "c²."
+    },
+    {
+     "p": "¿Cuándo no hay reflexión?",
+     "r": "Cuando la carga iguala a la impedancia característica."
+    },
+    {
+     "p": "¿Qué modos tienen E longitudinal?",
+     "r": "Los TM."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-14",
+   "nombre": "Magnetismo en la materia",
+   "resumen": "Diamagnetismo, paramagnetismo, ferromagnetismo e histéresis.",
+   "hechos": [
+    {
+     "texto": "Imanación: momento magnético por unidad de volumen.",
+     "preguntas": [
+      "2020-067",
+      "2013-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diamagnético: susceptibilidad negativa y muy pequeña. El agua lo es.",
+     "preguntas": [
+      "2010-130",
+      "2012-108",
+      "2021-041",
+      "2026-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paramagnético: susceptibilidad positiva. Ley de Curie: M proporcional a H e inversa a T.",
+     "preguntas": [
+      "2012-099",
+      "2019-118",
+      "2021-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sal paramagnética a baja temperatura: función de Brillouin.",
+     "preguntas": [
+      "2024-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paramagnetismo de Van Vleck: no depende de T.",
+     "preguntas": [
+      "2024-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ferromagnético: B puede ser miles de veces el campo aplicado.",
+     "preguntas": [
+      "2011-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Temperatura de Curie: por encima desaparece la imanación espontánea. En el modelo de Weiss es proporcional al coeficiente del campo molecular.",
+     "preguntas": [
+      "2013-092",
+      "2013-083",
+      "2020-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Histéresis: energía perdida por ciclo = volumen por el área del ciclo B-H.",
+     "preguntas": [
+      "2014-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ferrimagnéticos: dipolos vecinos antiparalelos y de distinto módulo.",
+     "preguntas": [
+      "2019-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La imanación precesa alrededor del campo: dM/dt = γ·M × H.",
+     "preguntas": [
+      "2014-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campo de un imán para igualar energías en un átomo: B = e²/(4πε₀rμ).",
+     "preguntas": [
+      "2020-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En unidades de Gauss, H se mide en oersted.",
+     "preguntas": [
+      "2022-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Relaciones",
+     "puntos": [
+      "B = μ₀(H + M) y M = χH; μ_r = 1 + χ."
+     ]
+    },
+    {
+     "titulo": "Orden magnético",
+     "puntos": [
+      "Antiferromagnético: vecinos antiparalelos e iguales, imanación total nula por debajo de la temperatura de Néel."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué signo tiene la susceptibilidad diamagnética?",
+     "r": "Negativo."
+    },
+    {
+     "p": "¿Qué pasa por encima de la temperatura de Curie?",
+     "r": "Desaparece la imanación espontánea."
+    },
+    {
+     "p": "¿Qué representa el área del ciclo de histéresis?",
+     "r": "La energía perdida por unidad de volumen y ciclo."
+    },
+    {
+     "p": "¿Cómo son los dipolos de un ferrimagnético?",
+     "r": "Antiparalelos y de distinto módulo."
+    },
+    {
+     "p": "¿Qué relación hay entre B, H y M?",
+     "r": "B = μ₀(H + M)."
+    },
+    {
+     "p": "¿En qué unidad se mide H en Gauss?",
+     "r": "En oersted."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-15",
+   "nombre": "Semiconductores y transporte de carga",
+   "resumen": "Dopado, efecto Hall, movilidad y efectos termoeléctricos.",
+   "hechos": [
+    {
+     "texto": "Intrínseco: igual número de electrones y de huecos.",
+     "preguntas": [
+      "2015-190",
+      "2021-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tipo n: la concentración de electrones es la de donadores. Los minoritarios son huecos; en tipo p, electrones.",
+     "preguntas": [
+      "2026-182",
+      "2014-192",
+      "2013-192",
+      "2012-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al duplicar las impurezas, la resistividad se divide por 2.",
+     "preguntas": [
+      "2011-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A 0 K, la banda de conducción está vacía. A temperatura normal, la de valencia tiene vacantes.",
+     "preguntas": [
+      "2013-200",
+      "2022-115",
+      "2021-159",
+      "2019-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de la banda prohibida: entre 0,7 y 1,2 eV en Ge y Si.",
+     "preguntas": [
+      "2026-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el nivel de Fermi la ocupación es del 50 %. Es falso que a temperatura alta esté cerca de una banda: ahí el material es intrínseco.",
+     "preguntas": [
+      "2015-191",
+      "2015-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Hall: R_H = 1/(nq). Con σ da la movilidad: μ = R_H·σ. Lo presentan todos los conductores electrónicos.",
+     "preguntas": [
+      "2022-178",
+      "2023-179",
+      "2024-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "J = n·e·μ·E. σ = n·e·μ.",
+     "preguntas": [
+      "2025-184",
+      "2019-123",
+      "2020-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La masa efectiva depende de la estructura cristalina.",
+     "preguntas": [
+      "2015-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad de los portadores baja al subir la temperatura.",
+     "preguntas": [
+      "2018-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fotogeneración: Δn = tasa × vida media.",
+     "preguntas": [
+      "2019-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Seebeck: un par de metales con uniones a distinta temperatura genera tensión. Es la base del termopar.",
+     "preguntas": [
+      "2013-121",
+      "2026-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Emisión termoiónica (Richardson): J = A·T²·e^(−W/kT). La limita la carga libre en la superficie.",
+     "preguntas": [
+      "2010-109",
+      "2022-113",
+      "2013-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Termistor: R varía de forma exponencial con 1/T. Varistor: depende de la tensión.",
+     "preguntas": [
+      "2019-232",
+      "2012-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Concentración intrínseca: √(N_c·N_v)·e^(−E_g/2kT).",
+     "preguntas": [
+      "2019-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad de electrones en sodio bcc: 2 átomos por celda. El germanio tiene 8 átomos por celda.",
+     "preguntas": [
+      "2015-179",
+      "2019-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grafeno conduce muy bien.",
+     "preguntas": [
+      "2018-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de Madelung no tiene dimensiones.",
+     "preguntas": [
+      "2021-111"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ley de acción de masas",
+     "puntos": [
+      "n·p = n_i². Al dopar con donadores, bajan los huecos."
+     ]
+    },
+    {
+     "titulo": "Dopantes",
+     "puntos": [
+      "Donadores: grupo V, como P y As. Aceptores: grupo III, como B y Ga."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué concentración de electrones tiene un tipo n?",
+     "r": "La de los donadores."
+    },
+    {
+     "p": "¿Qué mide el efecto Hall?",
+     "r": "El signo y la densidad de portadores."
+    },
+    {
+     "p": "¿Cuánto vale n·p?",
+     "r": "n_i²."
+    },
+    {
+     "p": "¿Qué efecto usa un termopar?",
+     "r": "El Seebeck."
+    },
+    {
+     "p": "¿Cómo depende la emisión termoiónica de la función de trabajo?",
+     "r": "Como e^(−W/kT)."
+    },
+    {
+     "p": "¿Qué anchura de banda prohibida tiene el silicio?",
+     "r": "Alrededor de 1,1 eV."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-16",
+   "nombre": "Superconductividad",
+   "resumen": "Pares de Cooper, energía prohibida, efecto isotópico y Josephson.",
+   "hechos": [
+    {
+     "texto": "Los pares de Cooper se comportan como un estado cuántico coherente.",
+     "preguntas": [
+      "2026-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura crítica depende de la masa isotópica media.",
+     "preguntas": [
+      "2019-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía prohibida BCS: 3,5·k·T_c. En mercurio, 1,27·10⁻³ eV.",
+     "preguntas": [
+      "2015-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Josephson: ν = 2eV/h, es decir, 483,6 MHz por μV. Con 0,4836 GHz, 1 μV.",
+     "preguntas": [
+      "2022-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sonda SQUID: detecta un flujo de h/2e; en 1 mm², 2·10⁻⁹ T. La respuesta oficial da el valor en gauss.",
+     "preguntas": [
+      "2012-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía cinética de los portadores: μ₀λ²J²/2. Al minimizar la energía total se obtiene la ecuación de London.",
+     "preguntas": [
+      "2023-125"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rasgos",
+     "puntos": [
+      "Efecto Meissner: el superconductor expulsa el campo magnético.",
+      "Tipo I: un campo crítico. Tipo II: dos campos críticos y vórtices; se usa en los imanes de resonancia."
+     ]
+    },
+    {
+     "titulo": "Límites",
+     "puntos": [
+      "La superconductividad desaparece si se superan T_c, el campo crítico o la corriente crítica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué forman los electrones en un superconductor?",
+     "r": "Pares de Cooper."
+    },
+    {
+     "p": "¿Qué frecuencia da la unión Josephson con 1 μV?",
+     "r": "483,6 MHz."
+    },
+    {
+     "p": "¿Qué es el efecto Meissner?",
+     "r": "La expulsión del campo magnético."
+    },
+    {
+     "p": "¿Cuánto vale la energía prohibida BCS?",
+     "r": "3,5·k·T_c."
+    },
+    {
+     "p": "¿Qué tipo se usa en imanes de resonancia?",
+     "r": "El tipo II."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-17",
+   "nombre": "Diodos y uniones p-n",
+   "resumen": "Polarización, ruptura, Zener, rectificadores y optoelectrónica.",
+   "hechos": [
+    {
+     "texto": "Polarización inversa: el polo positivo al lado n. Circula menos corriente que en directa.",
+     "preguntas": [
+      "2019-208",
+      "2020-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La zona de vaciamiento se extiende más en el lado menos dopado.",
+     "preguntas": [
+      "2011-236",
+      "2010-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corriente: I = I_s·(e^(eV/kT) − 1). Con 0,5 mA y 1 mV, 0,0204 mA.",
+     "preguntas": [
+      "2020-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corriente de saturación depende del área y de la temperatura.",
+     "preguntas": [
+      "2026-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ruptura Zener: uniones muy dopadas y estrechas. Avalancha: choques que liberan pares.",
+     "preguntas": [
+      "2012-195",
+      "2015-188",
+      "2014-202",
+      "2021-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diodo Zener regula la tensión en inversa, en la zona de disrupción: V < 0, I < 0.",
+     "preguntas": [
+      "2019-233",
+      "2013-194",
+      "2026-178",
+      "2021-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regulador Zener: R_máx = (V_mín − V_Z)/(I_carga máxima + I_Z).",
+     "preguntas": [
+      "2013-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia de un diodo: V·I. 1,2 V y 1,75 A, 2,1 W.",
+     "preguntas": [
+      "2013-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "LED: la luz es proporcional a la corriente. Un display de 7 segmentos muestra de 0 a F.",
+     "preguntas": [
+      "2015-211",
+      "2015-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Optoacoplador: LED con fotodiodo o fototransistor en un solo encapsulado. Aísla señales.",
+     "preguntas": [
+      "2015-200",
+      "2013-195",
+      "2024-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Varactor: capacidad variable en polarización inversa, no directa.",
+     "preguntas": [
+      "2014-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rectificador de onda completa: frecuencia doble. Con toma media, la tensión inversa de pico es 2 veces la máxima.",
+     "preguntas": [
+      "2019-120",
+      "2012-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Media onda: conduce de 0° a 180°. El rizado se reduce con un condensador en paralelo.",
+     "preguntas": [
+      "2018-232",
+      "2022-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contacto óhmico por túnel: la corriente crece de forma exponencial con el dopado.",
+     "preguntas": [
+      "2011-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una unión p-n convencional trabaja en régimen extrínseco.",
+     "preguntas": [
+      "2025-185"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tensión umbral",
+     "puntos": [
+      "Silicio, unos 0,7 V; germanio, unos 0,3 V."
+     ]
+    },
+    {
+     "titulo": "Detectores",
+     "puntos": [
+      "Un detector de semiconductor es una unión p-n en inversa: la zona de vaciamiento es su volumen sensible."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se polariza un Zener para regular?",
+     "r": "En inversa."
+    },
+    {
+     "p": "¿Dónde se extiende más la zona de vaciamiento?",
+     "r": "En el lado menos dopado."
+    },
+    {
+     "p": "¿Qué frecuencia sale de un puente rectificador de 50 Hz?",
+     "r": "El doble de la de entrada."
+    },
+    {
+     "p": "¿Qué contiene un optoacoplador?",
+     "r": "Un LED y un fotodetector."
+    },
+    {
+     "p": "¿Cuál es la ecuación del diodo?",
+     "r": "I = I_s·(e^(eV/kT) − 1)."
+    },
+    {
+     "p": "¿Qué tensión umbral tiene el silicio?",
+     "r": "Unos 0,7 V."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-18",
+   "nombre": "Transistores y amplificadores",
+   "resumen": "Zonas de trabajo del BJT, MOSFET, configuraciones y amplificador operacional.",
+   "hechos": [
+    {
+     "texto": "BJT en zona activa: amplifica. Con las dos uniones en directa: saturación.",
+     "preguntas": [
+      "2015-213",
+      "2015-192",
+      "2012-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "β = I_C/I_B. 10 mA entre 40 μA: 250. En saturación, β es menor.",
+     "preguntas": [
+      "2018-223",
+      "2011-245",
+      "2021-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "I_C depende de V_BE de forma exponencial.",
+     "preguntas": [
+      "2014-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Signos: la corriente de base tiene el mismo signo que la de colector y opuesto al de emisor.",
+     "preguntas": [
+      "2012-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Emisor común: señal a la base, salida por el colector.",
+     "preguntas": [
+      "2015-198",
+      "2012-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Colector común (seguidor de emisor): ganancia de tensión cercana a 1, entrada alta y salida baja.",
+     "preguntas": [
+      "2012-209",
+      "2020-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Darlington: β = β₁·β₂.",
+     "preguntas": [
+      "2012-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resistencia dinámica de emisor: 25 mV/I_E.",
+     "preguntas": [
+      "2018-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Divisor de tensión en la base: el punto de trabajo no depende de β.",
+     "preguntas": [
+      "2020-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Base común, npn: ganancia = α·R_salida/R_entrada, cerca de 18 a 20.",
+     "preguntas": [
+      "2011-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "MOSFET de enriquecimiento: conduce si V_GS supera el umbral. Satura si V_DS > V_GS − V_T.",
+     "preguntas": [
+      "2026-180",
+      "2010-221",
+      "2011-235",
+      "2012-197",
+      "2013-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "JFET: unión puerta-fuente en inversa. Los de efecto campo tienen menos ruido que los bipolares.",
+     "preguntas": [
+      "2012-203",
+      "2012-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CMOS: un MOS de canal p y otro de canal n. Admite un amplio rango de tensiones.",
+     "preguntas": [
+      "2013-196",
+      "2014-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Operacional ideal: entrada infinita, salida 0. Su salida no pasa de la alimentación.",
+     "preguntas": [
+      "2020-160",
+      "2024-180",
+      "2018-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No inversor: ganancia 1 + R₂/R₁, siempre mayor que 1.",
+     "preguntas": [
+      "2018-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Producto ganancia por ancho de banda constante: 10⁵ × 5 Hz = 100 × 5 kHz.",
+     "preguntas": [
+      "2026-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transconductancia: corriente de salida entre tensión de entrada.",
+     "preguntas": [
+      "2018-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La realimentación negativa de tensión baja la impedancia de salida. El oscilador usa realimentación positiva.",
+     "preguntas": [
+      "2018-228",
+      "2012-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "−20 dB en tensión: un factor 10. 10 V pasan a 1 V.",
+     "preguntas": [
+      "2014-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Adaptación: se multiplican los divisores de entrada y de salida.",
+     "preguntas": [
+      "2010-106",
+      "2011-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Triodo: ganancia = μR/(R + r_p) = 21,7.",
+     "preguntas": [
+      "2019-100"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "El BJT se controla por corriente; el MOSFET, por tensión."
+     ]
+    },
+    {
+     "titulo": "Inversor con operacional",
+     "puntos": [
+      "Ganancia −R₂/R₁."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué zona amplifica un BJT?",
+     "r": "En la activa."
+    },
+    {
+     "p": "¿Qué ganancia tiene un seguidor de emisor?",
+     "r": "Cercana a 1."
+    },
+    {
+     "p": "¿Qué impedancias tiene un operacional ideal?",
+     "r": "Entrada infinita y salida 0."
+    },
+    {
+     "p": "¿Qué ganancia tiene un par Darlington?",
+     "r": "El producto de las dos."
+    },
+    {
+     "p": "¿Cuándo satura un MOSFET?",
+     "r": "Si V_DS > V_GS − V_T."
+    },
+    {
+     "p": "¿Qué realimentación necesita un oscilador?",
+     "r": "Positiva."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-19",
+   "nombre": "Electrónica digital y lógica",
+   "resumen": "Numeración, puertas, biestables y convertidores.",
+   "hechos": [
+    {
+     "texto": "Binario: 100 es 1100100 y 9 es 01001. Un dígito hexadecimal son 4 bits; FF son 8.",
+     "preguntas": [
+      "2024-196",
+      "2012-210",
+      "2015-212",
+      "2013-202",
+      "2011-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Complemento a dos de 8 bits: 11001000 es −56. Complemento a uno: se invierten los bits.",
+     "preguntas": [
+      "2011-252",
+      "2010-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "00110111 es 37 en BCD y 55 en binario.",
+     "preguntas": [
+      "2011-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Operaciones: 100 + 10 = 110. 1110110 − 1001001 = 0101101, 55 en octal.",
+     "preguntas": [
+      "2014-216",
+      "2024-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "XOR: 1 solo si las entradas son distintas. NOR: negación de A + B.",
+     "preguntas": [
+      "2012-200",
+      "2026-192",
+      "2012-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "{AND, NOT} es un conjunto universal. La yuxtaposición no es un operador lógico.",
+     "preguntas": [
+      "2010-258",
+      "2010-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Absorción: x·(x + y) = x. Simplificaciones: x'y + xy' + xy = x + y.",
+     "preguntas": [
+      "2022-195",
+      "2020-165",
+      "2011-254",
+      "2015-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Funciones de tres variables: se simplifican con álgebra de Boole o con mapas de Karnaugh.",
+     "preguntas": [
+      "2024-198",
+      "2012-213",
+      "2013-212",
+      "2015-215",
+      "2023-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para detectar 1011: A₃·A₂'·A₁·A₀.",
+     "preguntas": [
+      "2012-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Multiplexor: 2^m entradas, m de selección y 1 salida. Codificador: 2ⁿ entradas y n salidas. Decodificador: de 4 a 16.",
+     "preguntas": [
+      "2015-207",
+      "2026-208",
+      "2010-257",
+      "2015-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Biestable: mantiene su estado. RS tras poner S = 1: Q = 1. JK con J = K = 0, no cambia; con J = K = 1, divide la frecuencia por 2.",
+     "preguntas": [
+      "2010-256",
+      "2014-212",
+      "2026-199",
+      "2012-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Convertidor de n bits: resolución 1/2ⁿ. Con 8 bits, 0,39 %. Con 4 bits y 4 V, 0,25 V.",
+     "preguntas": [
+      "2014-209",
+      "2013-201",
+      "2014-218",
+      "2021-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ruido de digitalización: LSB²/12, proporcional al fondo de escala al cuadrado.",
+     "preguntas": [
+      "2018-231",
+      "2012-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ROM: datos permanentes. RAM: acceso rápido. 2048 palabras de 16 bits son 4 KB.",
+     "preguntas": [
+      "2015-196",
+      "2013-193",
+      "2025-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Consumo medio de una puerta: media de los dos estados. 10 mW con 7,5 da 12,5.",
+     "preguntas": [
+      "2011-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IPv4: 32 bits, unas 4,3·10⁹ direcciones.",
+     "preguntas": [
+      "2022-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Procesador que hace 2 instrucciones por ciclo a 200 MHz: 400 MIPS, y la mitad en coma flotante.",
+     "preguntas": [
+      "2010-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "RESET de un circuito lógico: resistencia y condensador.",
+     "preguntas": [
+      "2015-202"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "De Morgan",
+     "puntos": [
+      "(A·B)' = A' + B'; (A + B)' = A'·B'."
+     ]
+    },
+    {
+     "titulo": "Puertas universales",
+     "puntos": [
+      "NAND y NOR, cada una por sí sola, permiten construir cualquier función."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo da 1 una puerta XOR?",
+     "r": "Cuando las entradas son distintas."
+    },
+    {
+     "p": "¿Qué hace un JK con J",
+     "r": "K = 1? = Divide la frecuencia del reloj por 2."
+    },
+    {
+     "p": "¿Qué resolución tiene un convertidor de n bits?",
+     "r": "1/2ⁿ del fondo de escala."
+    },
+    {
+     "p": "¿Cuántas salidas tiene un multiplexor?",
+     "r": "Una."
+    },
+    {
+     "p": "¿Qué puertas son universales por sí solas?",
+     "r": "NAND y NOR."
+    },
+    {
+     "p": "¿Cuánto vale (A·B)'?",
+     "r": "A' + B'."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-20",
+   "nombre": "Señales, ruido y comunicaciones",
+   "resumen": "Ruido, filtros, modulación, muestreo y capacidad de un canal.",
+   "hechos": [
+    {
+     "texto": "Shannon: C = B·log₂(1 + S/N). Si S/N = 1, C = B.",
+     "preguntas": [
+      "2015-204",
+      "2010-252",
+      "2013-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nyquist: la frecuencia de muestreo debe ser al menos el doble de la máxima. Para 1 kHz, 2 kHz.",
+     "preguntas": [
+      "2018-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ruido térmico (Johnson): potencia kTB, lineal con T. Con mitad de T y doble de banda, igual.",
+     "preguntas": [
+      "2014-197",
+      "2023-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ruido 1/f: proporcional al logaritmo del cociente de frecuencias.",
+     "preguntas": [
+      "2014-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ruido de un fotodetector: ∝ √(área·ancho de banda).",
+     "preguntas": [
+      "2013-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amplificadores en cascada: manda el ruido del primero. La figura de ruido se da en dB.",
+     "preguntas": [
+      "2012-208",
+      "2015-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "AM: el ancho de banda es el doble que el del mensaje. Banda comercial, según la respuesta oficial, de 10 kHz a 1 MHz.",
+     "preguntas": [
+      "2010-250",
+      "2010-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia media de una señal AM: (V_c²/2R)·(1 + V_m²/(2V_c²)).",
+     "preguntas": [
+      "2010-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un modulador es un circuito no lineal.",
+     "preguntas": [
+      "2015-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Q = f₀/Δf. Cavidad de 3 GHz con Q = 2000: 1,5 MHz.",
+     "preguntas": [
+      "2015-163",
+      "2019-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un polo dominante es el de frecuencia mucho menor que las demás. Un solo polo cae 20 dB por década.",
+     "preguntas": [
+      "2014-215",
+      "2015-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Butterworth: respuesta lo más plana posible.",
+     "preguntas": [
+      "2022-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conformador semigaussiano: un CR seguido de varios RC.",
+     "preguntas": [
+      "2020-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "0,2 V de pico a pico son 0,1 V de amplitud.",
+     "preguntas": [
+      "2015-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Decibelios",
+     "puntos": [
+      "Potencia: 10·log₁₀(P₂/P₁). Tensión: 20·log₁₀(V₂/V₁)."
+     ]
+    },
+    {
+     "titulo": "Muestreo",
+     "puntos": [
+      "Si se muestrea por debajo de Nyquist aparecen frecuencias falsas (solapamiento)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la fórmula de Shannon?",
+     "r": "C = B·log₂(1 + S/N)."
+    },
+    {
+     "p": "¿Con qué frecuencia mínima se muestrea?",
+     "r": "El doble de la máxima de la señal."
+    },
+    {
+     "p": "¿Cómo depende el ruido térmico de T?",
+     "r": "Linealmente en potencia."
+    },
+    {
+     "p": "¿Qué filtro es más plano?",
+     "r": "El Butterworth."
+    },
+    {
+     "p": "¿Qué ancho de banda tiene una señal AM?",
+     "r": "El doble que el mensaje."
+    },
+    {
+     "p": "¿Qué amplificador fija el ruido de una cadena?",
+     "r": "El primero."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetismo-21",
+   "nombre": "Unidades y dimensiones eléctricas",
+   "resumen": "Unidades derivadas, dimensiones y conversión entre sistemas.",
+   "hechos": [
+    {
+     "texto": "El amperio es la única unidad eléctrica básica del SI.",
+     "preguntas": [
+      "2025-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Faradio: kg⁻¹·m⁻²·s⁴·A². Ohmio: kg·m²·s⁻³·A⁻².",
+     "preguntas": [
+      "2026-002",
+      "2025-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resistividad: Ω·m.",
+     "preguntas": [
+      "2026-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tesla: N·s/(C·m). Dimensiones: M·Q⁻¹·T⁻¹.",
+     "preguntas": [
+      "2013-110",
+      "2018-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Autoinducción: dimensiones M·L²·Q⁻².",
+     "preguntas": [
+      "2025-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Capacidad: C_SI = 4πε₀·C_Gauss.",
+     "preguntas": [
+      "2021-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Júpiter tiene la mayor magnetosfera.",
+     "preguntas": [
+      "2023-199"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Equivalencias",
+     "puntos": [
+      "1 T = 10⁴ G. 1 Wb = 1 T·m². 1 H = 1 V·s/A."
+     ]
+    },
+    {
+     "titulo": "Truco",
+     "puntos": [
+      "Para hallar las dimensiones, usa una fórmula conocida: F = qvB para B, y U = L·I²/2 para L."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué unidad eléctrica es básica en el SI?",
+     "r": "El amperio."
+    },
+    {
+     "p": "¿Cuántos gauss son 1 T?",
+     "r": "10⁴."
+    },
+    {
+     "p": "¿Qué unidad tiene la resistividad?",
+     "r": "Ω·m."
+    },
+    {
+     "p": "¿Qué dimensiones tiene B?",
+     "r": "M·Q⁻¹·T⁻¹."
+    },
+    {
+     "p": "¿Qué planeta tiene la mayor magnetosfera?",
+     "r": "Júpiter."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2020-078": "electromagnetismo-01",
+  "2018-086": "electromagnetismo-01",
+  "2018-116": "electromagnetismo-01",
+  "2021-043": "electromagnetismo-01",
+  "2011-128": "electromagnetismo-01",
+  "2021-055": "electromagnetismo-01",
+  "2013-113": "electromagnetismo-01",
+  "2015-105": "electromagnetismo-01",
+  "2021-051": "electromagnetismo-01",
+  "2011-133": "electromagnetismo-01",
+  "2019-119": "electromagnetismo-01",
+  "2020-080": "electromagnetismo-01",
+  "2025-063": "electromagnetismo-01",
+  "2024-059": "electromagnetismo-01",
+  "2024-050": "electromagnetismo-01",
+  "2012-111": "electromagnetismo-01",
+  "2010-101": "electromagnetismo-01",
+  "2022-061": "electromagnetismo-01",
+  "2015-090": "electromagnetismo-01",
+  "2019-091": "electromagnetismo-01",
+  "2015-137": "electromagnetismo-01",
+  "2018-085": "electromagnetismo-01",
+  "2021-057": "electromagnetismo-01",
+  "2012-100": "electromagnetismo-01",
+  "2024-055": "electromagnetismo-01",
+  "2018-087": "electromagnetismo-01",
+  "2021-037": "electromagnetismo-01",
+  "2020-079": "electromagnetismo-01",
+  "2022-056": "electromagnetismo-02",
+  "2019-082": "electromagnetismo-02",
+  "2021-039": "electromagnetismo-02",
+  "2013-124": "electromagnetismo-02",
+  "2011-138": "electromagnetismo-02",
+  "2024-067": "electromagnetismo-02",
+  "2010-143": "electromagnetismo-02",
+  "2011-131": "electromagnetismo-02",
+  "2018-089": "electromagnetismo-02",
+  "2018-088": "electromagnetismo-02",
+  "2015-101": "electromagnetismo-02",
+  "2024-063": "electromagnetismo-02",
+  "2019-112": "electromagnetismo-02",
+  "2019-096": "electromagnetismo-02",
+  "2019-111": "electromagnetismo-02",
+  "2026-064": "electromagnetismo-02",
+  "2010-102": "electromagnetismo-02",
+  "2011-146": "electromagnetismo-02",
+  "2014-113": "electromagnetismo-02",
+  "2021-052": "electromagnetismo-02",
+  "2026-057": "electromagnetismo-02",
+  "2013-111": "electromagnetismo-02",
+  "2012-102": "electromagnetismo-02",
+  "2018-107": "electromagnetismo-02",
+  "2020-054": "electromagnetismo-02",
+  "2023-060": "electromagnetismo-02",
+  "2018-091": "electromagnetismo-02",
+  "2018-115": "electromagnetismo-02",
+  "2020-063": "electromagnetismo-02",
+  "2019-087": "electromagnetismo-02",
+  "2018-095": "electromagnetismo-02",
+  "2022-209": "electromagnetismo-02",
+  "2010-119": "electromagnetismo-03",
+  "2013-093": "electromagnetismo-03",
+  "2024-062": "electromagnetismo-03",
+  "2024-061": "electromagnetismo-03",
+  "2014-129": "electromagnetismo-03",
+  "2022-052": "electromagnetismo-03",
+  "2019-105": "electromagnetismo-03",
+  "2014-096": "electromagnetismo-03",
+  "2019-088": "electromagnetismo-03",
+  "2021-059": "electromagnetismo-03",
+  "2010-124": "electromagnetismo-03",
+  "2011-156": "electromagnetismo-03",
+  "2025-049": "electromagnetismo-03",
+  "2023-052": "electromagnetismo-03",
+  "2023-053": "electromagnetismo-03",
+  "2023-203": "electromagnetismo-03",
+  "2015-085": "electromagnetismo-03",
+  "2024-058": "electromagnetismo-03",
+  "2014-105": "electromagnetismo-03",
+  "2022-050": "electromagnetismo-03",
+  "2019-089": "electromagnetismo-03",
+  "2014-131": "electromagnetismo-04",
+  "2010-117": "electromagnetismo-04",
+  "2021-038": "electromagnetismo-04",
+  "2010-125": "electromagnetismo-04",
+  "2015-107": "electromagnetismo-04",
+  "2015-096": "electromagnetismo-04",
+  "2013-119": "electromagnetismo-04",
+  "2014-130": "electromagnetismo-04",
+  "2011-127": "electromagnetismo-04",
+  "2014-122": "electromagnetismo-04",
+  "2018-096": "electromagnetismo-04",
+  "2022-053": "electromagnetismo-04",
+  "2020-070": "electromagnetismo-04",
+  "2014-107": "electromagnetismo-04",
+  "2011-137": "electromagnetismo-04",
+  "2025-059": "electromagnetismo-04",
+  "2013-123": "electromagnetismo-04",
+  "2011-162": "electromagnetismo-04",
+  "2019-081": "electromagnetismo-04",
+  "2013-086": "electromagnetismo-04",
+  "2012-087": "electromagnetismo-04",
+  "2019-099": "electromagnetismo-04",
+  "2014-102": "electromagnetismo-04",
+  "2014-125": "electromagnetismo-04",
+  "2013-080": "electromagnetismo-04",
+  "2012-097": "electromagnetismo-04",
+  "2019-122": "electromagnetismo-04",
+  "2010-139": "electromagnetismo-04",
+  "2010-123": "electromagnetismo-04",
+  "2019-104": "electromagnetismo-04",
+  "2021-178": "electromagnetismo-04",
+  "2015-184": "electromagnetismo-04",
+  "2014-114": "electromagnetismo-04",
+  "2025-052": "electromagnetismo-04",
+  "2014-132": "electromagnetismo-04",
+  "2020-183": "electromagnetismo-04",
+  "2026-072": "electromagnetismo-04",
+  "2019-110": "electromagnetismo-04",
+  "2015-186": "electromagnetismo-04",
+  "2015-088": "electromagnetismo-04",
+  "2010-141": "electromagnetismo-05",
+  "2011-132": "electromagnetismo-05",
+  "2018-101": "electromagnetismo-05",
+  "2026-059": "electromagnetismo-05",
+  "2019-113": "electromagnetismo-05",
+  "2015-111": "electromagnetismo-05",
+  "2018-097": "electromagnetismo-05",
+  "2011-163": "electromagnetismo-05",
+  "2024-052": "electromagnetismo-05",
+  "2013-081": "electromagnetismo-05",
+  "2013-090": "electromagnetismo-05",
+  "2021-060": "electromagnetismo-05",
+  "2026-202": "electromagnetismo-05",
+  "2014-103": "electromagnetismo-05",
+  "2019-117": "electromagnetismo-05",
+  "2014-126": "electromagnetismo-05",
+  "2026-054": "electromagnetismo-05",
+  "2026-003": "electromagnetismo-06",
+  "2018-099": "electromagnetismo-06",
+  "2018-105": "electromagnetismo-06",
+  "2010-118": "electromagnetismo-06",
+  "2012-115": "electromagnetismo-06",
+  "2014-115": "electromagnetismo-06",
+  "2014-123": "electromagnetismo-06",
+  "2020-061": "electromagnetismo-06",
+  "2019-106": "electromagnetismo-06",
+  "2012-254": "electromagnetismo-06",
+  "2010-138": "electromagnetismo-06",
+  "2019-083": "electromagnetismo-06",
+  "2024-054": "electromagnetismo-06",
+  "2011-129": "electromagnetismo-06",
+  "2023-048": "electromagnetismo-06",
+  "2014-124": "electromagnetismo-06",
+  "2019-086": "electromagnetismo-06",
+  "2011-168": "electromagnetismo-06",
+  "2010-100": "electromagnetismo-06",
+  "2012-105": "electromagnetismo-06",
+  "2023-059": "electromagnetismo-06",
+  "2011-152": "electromagnetismo-06",
+  "2026-060": "electromagnetismo-06",
+  "2026-058": "electromagnetismo-06",
+  "2024-049": "electromagnetismo-06",
+  "2021-048": "electromagnetismo-06",
+  "2011-141": "electromagnetismo-06",
+  "2022-047": "electromagnetismo-06",
+  "2020-066": "electromagnetismo-06",
+  "2011-158": "electromagnetismo-06",
+  "2018-098": "electromagnetismo-06",
+  "2013-098": "electromagnetismo-06",
+  "2013-099": "electromagnetismo-06",
+  "2012-109": "electromagnetismo-06",
+  "2010-129": "electromagnetismo-06",
+  "2010-134": "electromagnetismo-06",
+  "2025-062": "electromagnetismo-06",
+  "2024-064": "electromagnetismo-06",
+  "2011-160": "electromagnetismo-06",
+  "2011-246": "electromagnetismo-06",
+  "2022-199": "electromagnetismo-06",
+  "2018-114": "electromagnetismo-06",
+  "2018-113": "electromagnetismo-06",
+  "2011-164": "electromagnetismo-06",
+  "2019-095": "electromagnetismo-06",
+  "2021-040": "electromagnetismo-06",
+  "2020-075": "electromagnetismo-06",
+  "2025-066": "electromagnetismo-06",
+  "2015-089": "electromagnetismo-06",
+  "2011-145": "electromagnetismo-06",
+  "2025-065": "electromagnetismo-06",
+  "2018-111": "electromagnetismo-07",
+  "2013-235": "electromagnetismo-07",
+  "2026-204": "electromagnetismo-07",
+  "2022-155": "electromagnetismo-07",
+  "2014-121": "electromagnetismo-07",
+  "2015-108": "electromagnetismo-07",
+  "2020-068": "electromagnetismo-07",
+  "2014-178": "electromagnetismo-07",
+  "2018-090": "electromagnetismo-07",
+  "2026-016": "electromagnetismo-07",
+  "2020-052": "electromagnetismo-07",
+  "2022-048": "electromagnetismo-07",
+  "2014-111": "electromagnetismo-07",
+  "2013-108": "electromagnetismo-07",
+  "2019-149": "electromagnetismo-07",
+  "2025-054": "electromagnetismo-07",
+  "2022-060": "electromagnetismo-07",
+  "2019-084": "electromagnetismo-07",
+  "2011-157": "electromagnetismo-07",
+  "2018-084": "electromagnetismo-07",
+  "2020-073": "electromagnetismo-07",
+  "2018-109": "electromagnetismo-07",
+  "2014-133": "electromagnetismo-07",
+  "2013-118": "electromagnetismo-07",
+  "2023-061": "electromagnetismo-07",
+  "2022-057": "electromagnetismo-07",
+  "2011-139": "electromagnetismo-07",
+  "2019-102": "electromagnetismo-07",
+  "2011-144": "electromagnetismo-07",
+  "2020-074": "electromagnetismo-07",
+  "2012-134": "electromagnetismo-07",
+  "2026-063": "electromagnetismo-07",
+  "2023-066": "electromagnetismo-07",
+  "2018-103": "electromagnetismo-07",
+  "2025-064": "electromagnetismo-07",
+  "2014-127": "electromagnetismo-07",
+  "2018-102": "electromagnetismo-07",
+  "2010-111": "electromagnetismo-07",
+  "2011-167": "electromagnetismo-07",
+  "2010-135": "electromagnetismo-07",
+  "2023-092": "electromagnetismo-07",
+  "2011-151": "electromagnetismo-08",
+  "2015-106": "electromagnetismo-08",
+  "2010-103": "electromagnetismo-08",
+  "2018-092": "electromagnetismo-08",
+  "2023-049": "electromagnetismo-08",
+  "2022-062": "electromagnetismo-08",
+  "2014-099": "electromagnetismo-08",
+  "2011-140": "electromagnetismo-08",
+  "2022-059": "electromagnetismo-08",
+  "2012-107": "electromagnetismo-08",
+  "2020-053": "electromagnetismo-08",
+  "2011-136": "electromagnetismo-08",
+  "2013-091": "electromagnetismo-08",
+  "2011-143": "electromagnetismo-08",
+  "2011-159": "electromagnetismo-08",
+  "2015-097": "electromagnetismo-08",
+  "2013-103": "electromagnetismo-08",
+  "2025-056": "electromagnetismo-08",
+  "2020-071": "electromagnetismo-08",
+  "2021-054": "electromagnetismo-08",
+  "2012-106": "electromagnetismo-08",
+  "2010-132": "electromagnetismo-08",
+  "2022-055": "electromagnetismo-08",
+  "2018-093": "electromagnetismo-08",
+  "2023-062": "electromagnetismo-08",
+  "2021-049": "electromagnetismo-08",
+  "2022-051": "electromagnetismo-08",
+  "2014-097": "electromagnetismo-08",
+  "2023-064": "electromagnetismo-08",
+  "2020-062": "electromagnetismo-08",
+  "2013-105": "electromagnetismo-08",
+  "2014-098": "electromagnetismo-08",
+  "2010-136": "electromagnetismo-08",
+  "2025-057": "electromagnetismo-08",
+  "2024-065": "electromagnetismo-08",
+  "2014-104": "electromagnetismo-08",
+  "2023-063": "electromagnetismo-08",
+  "2021-058": "electromagnetismo-08",
+  "2010-110": "electromagnetismo-08",
+  "2025-061": "electromagnetismo-09",
+  "2013-094": "electromagnetismo-09",
+  "2015-110": "electromagnetismo-09",
+  "2010-126": "electromagnetismo-09",
+  "2010-122": "electromagnetismo-09",
+  "2026-053": "electromagnetismo-09",
+  "2022-045": "electromagnetismo-09",
+  "2011-166": "electromagnetismo-09",
+  "2010-112": "electromagnetismo-09",
+  "2019-093": "electromagnetismo-09",
+  "2015-112": "electromagnetismo-09",
+  "2019-094": "electromagnetismo-09",
+  "2014-128": "electromagnetismo-09",
+  "2011-149": "electromagnetismo-09",
+  "2014-109": "electromagnetismo-09",
+  "2010-131": "electromagnetismo-09",
+  "2013-097": "electromagnetismo-09",
+  "2022-049": "electromagnetismo-09",
+  "2015-084": "electromagnetismo-09",
+  "2025-055": "electromagnetismo-09",
+  "2024-203": "electromagnetismo-09",
+  "2014-101": "electromagnetismo-09",
+  "2011-134": "electromagnetismo-09",
+  "2023-054": "electromagnetismo-09",
+  "2012-095": "electromagnetismo-09",
+  "2026-055": "electromagnetismo-09",
+  "2013-122": "electromagnetismo-09",
+  "2015-087": "electromagnetismo-09",
+  "2014-112": "electromagnetismo-09",
+  "2019-101": "electromagnetismo-09",
+  "2025-060": "electromagnetismo-09",
+  "2011-161": "electromagnetismo-09",
+  "2020-069": "electromagnetismo-09",
+  "2024-057": "electromagnetismo-09",
+  "2013-106": "electromagnetismo-09",
+  "2018-094": "electromagnetismo-09",
+  "2015-103": "electromagnetismo-09",
+  "2019-098": "electromagnetismo-09",
+  "2026-062": "electromagnetismo-09",
+  "2010-133": "electromagnetismo-09",
+  "2013-096": "electromagnetismo-09",
+  "2011-135": "electromagnetismo-09",
+  "2021-047": "electromagnetismo-09",
+  "2013-088": "electromagnetismo-09",
+  "2015-093": "electromagnetismo-09",
+  "2020-077": "electromagnetismo-09",
+  "2010-121": "electromagnetismo-09",
+  "2014-110": "electromagnetismo-09",
+  "2012-110": "electromagnetismo-09",
+  "2011-142": "electromagnetismo-09",
+  "2021-045": "electromagnetismo-09",
+  "2013-114": "electromagnetismo-10",
+  "2015-092": "electromagnetismo-10",
+  "2018-100": "electromagnetismo-10",
+  "2010-116": "electromagnetismo-10",
+  "2020-056": "electromagnetismo-10",
+  "2010-113": "electromagnetismo-10",
+  "2019-116": "electromagnetismo-10",
+  "2014-095": "electromagnetismo-10",
+  "2013-104": "electromagnetismo-10",
+  "2013-102": "electromagnetismo-10",
+  "2012-101": "electromagnetismo-10",
+  "2020-076": "electromagnetismo-10",
+  "2021-050": "electromagnetismo-10",
+  "2015-102": "electromagnetismo-10",
+  "2023-067": "electromagnetismo-10",
+  "2024-066": "electromagnetismo-10",
+  "2013-101": "electromagnetismo-10",
+  "2024-060": "electromagnetismo-10",
+  "2020-060": "electromagnetismo-10",
+  "2014-108": "electromagnetismo-10",
+  "2010-128": "electromagnetismo-10",
+  "2015-082": "electromagnetismo-10",
+  "2019-115": "electromagnetismo-10",
+  "2023-057": "electromagnetismo-10",
+  "2026-056": "electromagnetismo-10",
+  "2010-137": "electromagnetismo-10",
+  "2015-099": "electromagnetismo-10",
+  "2015-094": "electromagnetismo-10",
+  "2018-226": "electromagnetismo-10",
+  "2023-058": "electromagnetismo-10",
+  "2010-115": "electromagnetismo-11",
+  "2026-061": "electromagnetismo-11",
+  "2015-098": "electromagnetismo-11",
+  "2010-099": "electromagnetismo-11",
+  "2020-065": "electromagnetismo-11",
+  "2019-108": "electromagnetismo-11",
+  "2025-050": "electromagnetismo-11",
+  "2015-081": "electromagnetismo-11",
+  "2025-053": "electromagnetismo-11",
+  "2011-169": "electromagnetismo-11",
+  "2019-107": "electromagnetismo-11",
+  "2025-067": "electromagnetismo-11",
+  "2025-102": "electromagnetismo-11",
+  "2018-108": "electromagnetismo-11",
+  "2020-178": "electromagnetismo-11",
+  "2015-091": "electromagnetismo-11",
+  "2014-134": "electromagnetismo-11",
+  "2013-107": "electromagnetismo-11",
+  "2023-055": "electromagnetismo-11",
+  "2015-095": "electromagnetismo-12",
+  "2022-054": "electromagnetismo-12",
+  "2014-120": "electromagnetismo-12",
+  "2012-074": "electromagnetismo-12",
+  "2021-056": "electromagnetismo-12",
+  "2013-100": "electromagnetismo-12",
+  "2026-065": "electromagnetismo-12",
+  "2024-002": "electromagnetismo-12",
+  "2018-110": "electromagnetismo-12",
+  "2010-144": "electromagnetismo-12",
+  "2025-075": "electromagnetismo-12",
+  "2012-096": "electromagnetismo-12",
+  "2011-154": "electromagnetismo-12",
+  "2022-203": "electromagnetismo-12",
+  "2018-029": "electromagnetismo-12",
+  "2013-089": "electromagnetismo-12",
+  "2022-046": "electromagnetismo-12",
+  "2011-147": "electromagnetismo-12",
+  "2013-095": "electromagnetismo-12",
+  "2015-086": "electromagnetismo-12",
+  "2018-177": "electromagnetismo-12",
+  "2010-163": "electromagnetismo-12",
+  "2015-080": "electromagnetismo-12",
+  "2026-051": "electromagnetismo-12",
+  "2013-115": "electromagnetismo-12",
+  "2012-104": "electromagnetismo-12",
+  "2019-090": "electromagnetismo-12",
+  "2019-137": "electromagnetismo-12",
+  "2014-186": "electromagnetismo-12",
+  "2021-046": "electromagnetismo-12",
+  "2019-097": "electromagnetismo-12",
+  "2012-088": "electromagnetismo-12",
+  "2014-211": "electromagnetismo-12",
+  "2010-251": "electromagnetismo-12",
+  "2012-098": "electromagnetismo-12",
+  "2024-167": "electromagnetismo-12",
+  "2012-116": "electromagnetismo-12",
+  "2015-199": "electromagnetismo-13",
+  "2012-091": "electromagnetismo-13",
+  "2023-047": "electromagnetismo-13",
+  "2012-089": "electromagnetismo-13",
+  "2012-090": "electromagnetismo-13",
+  "2019-092": "electromagnetismo-13",
+  "2025-058": "electromagnetismo-13",
+  "2012-093": "electromagnetismo-13",
+  "2014-117": "electromagnetismo-13",
+  "2026-052": "electromagnetismo-13",
+  "2022-058": "electromagnetismo-13",
+  "2024-053": "electromagnetismo-13",
+  "2018-106": "electromagnetismo-13",
+  "2015-083": "electromagnetismo-13",
+  "2020-057": "electromagnetismo-13",
+  "2020-067": "electromagnetismo-14",
+  "2013-082": "electromagnetismo-14",
+  "2010-130": "electromagnetismo-14",
+  "2012-108": "electromagnetismo-14",
+  "2021-041": "electromagnetismo-14",
+  "2026-118": "electromagnetismo-14",
+  "2012-099": "electromagnetismo-14",
+  "2019-118": "electromagnetismo-14",
+  "2021-053": "electromagnetismo-14",
+  "2024-127": "electromagnetismo-14",
+  "2024-128": "electromagnetismo-14",
+  "2011-153": "electromagnetismo-14",
+  "2013-092": "electromagnetismo-14",
+  "2013-083": "electromagnetismo-14",
+  "2020-072": "electromagnetismo-14",
+  "2014-106": "electromagnetismo-14",
+  "2019-085": "electromagnetismo-14",
+  "2014-100": "electromagnetismo-14",
+  "2020-111": "electromagnetismo-14",
+  "2022-002": "electromagnetismo-14",
+  "2015-190": "electromagnetismo-15",
+  "2021-156": "electromagnetismo-15",
+  "2026-182": "electromagnetismo-15",
+  "2014-192": "electromagnetismo-15",
+  "2013-192": "electromagnetismo-15",
+  "2012-202": "electromagnetismo-15",
+  "2011-240": "electromagnetismo-15",
+  "2013-200": "electromagnetismo-15",
+  "2022-115": "electromagnetismo-15",
+  "2021-159": "electromagnetismo-15",
+  "2019-114": "electromagnetismo-15",
+  "2026-179": "electromagnetismo-15",
+  "2015-191": "electromagnetismo-15",
+  "2015-193": "electromagnetismo-15",
+  "2022-178": "electromagnetismo-15",
+  "2023-179": "electromagnetismo-15",
+  "2024-122": "electromagnetismo-15",
+  "2025-184": "electromagnetismo-15",
+  "2019-123": "electromagnetismo-15",
+  "2020-059": "electromagnetismo-15",
+  "2015-194": "electromagnetismo-15",
+  "2018-225": "electromagnetismo-15",
+  "2019-206": "electromagnetismo-15",
+  "2013-121": "electromagnetismo-15",
+  "2026-045": "electromagnetismo-15",
+  "2010-109": "electromagnetismo-15",
+  "2022-113": "electromagnetismo-15",
+  "2013-120": "electromagnetismo-15",
+  "2019-232": "electromagnetismo-15",
+  "2012-113": "electromagnetismo-15",
+  "2019-212": "electromagnetismo-15",
+  "2015-179": "electromagnetismo-15",
+  "2019-205": "electromagnetismo-15",
+  "2018-190": "electromagnetismo-15",
+  "2021-111": "electromagnetismo-15",
+  "2026-116": "electromagnetismo-16",
+  "2019-182": "electromagnetismo-16",
+  "2015-185": "electromagnetismo-16",
+  "2022-116": "electromagnetismo-16",
+  "2012-114": "electromagnetismo-16",
+  "2023-125": "electromagnetismo-16",
+  "2019-208": "electromagnetismo-17",
+  "2020-156": "electromagnetismo-17",
+  "2011-236": "electromagnetismo-17",
+  "2010-222": "electromagnetismo-17",
+  "2020-157": "electromagnetismo-17",
+  "2026-181": "electromagnetismo-17",
+  "2012-195": "electromagnetismo-17",
+  "2015-188": "electromagnetismo-17",
+  "2014-202": "electromagnetismo-17",
+  "2021-160": "electromagnetismo-17",
+  "2019-233": "electromagnetismo-17",
+  "2013-194": "electromagnetismo-17",
+  "2026-178": "electromagnetismo-17",
+  "2021-157": "electromagnetismo-17",
+  "2013-199": "electromagnetismo-17",
+  "2013-198": "electromagnetismo-17",
+  "2015-211": "electromagnetismo-17",
+  "2015-203": "electromagnetismo-17",
+  "2015-200": "electromagnetismo-17",
+  "2013-195": "electromagnetismo-17",
+  "2024-181": "electromagnetismo-17",
+  "2014-219": "electromagnetismo-17",
+  "2019-120": "electromagnetismo-17",
+  "2012-194": "electromagnetismo-17",
+  "2018-232": "electromagnetismo-17",
+  "2022-177": "electromagnetismo-17",
+  "2011-243": "electromagnetismo-17",
+  "2025-185": "electromagnetismo-17",
+  "2015-213": "electromagnetismo-18",
+  "2015-192": "electromagnetismo-18",
+  "2012-198": "electromagnetismo-18",
+  "2018-223": "electromagnetismo-18",
+  "2011-245": "electromagnetismo-18",
+  "2021-042": "electromagnetismo-18",
+  "2014-213": "electromagnetismo-18",
+  "2012-207": "electromagnetismo-18",
+  "2015-198": "electromagnetismo-18",
+  "2012-205": "electromagnetismo-18",
+  "2012-209": "electromagnetismo-18",
+  "2020-161": "electromagnetismo-18",
+  "2012-199": "electromagnetismo-18",
+  "2018-229": "electromagnetismo-18",
+  "2020-158": "electromagnetismo-18",
+  "2011-233": "electromagnetismo-18",
+  "2026-180": "electromagnetismo-18",
+  "2010-221": "electromagnetismo-18",
+  "2011-235": "electromagnetismo-18",
+  "2012-197": "electromagnetismo-18",
+  "2013-189": "electromagnetismo-18",
+  "2012-203": "electromagnetismo-18",
+  "2012-206": "electromagnetismo-18",
+  "2013-196": "electromagnetismo-18",
+  "2014-220": "electromagnetismo-18",
+  "2020-160": "electromagnetismo-18",
+  "2024-180": "electromagnetismo-18",
+  "2018-233": "electromagnetismo-18",
+  "2018-230": "electromagnetismo-18",
+  "2026-198": "electromagnetismo-18",
+  "2018-227": "electromagnetismo-18",
+  "2018-228": "electromagnetismo-18",
+  "2012-204": "electromagnetismo-18",
+  "2014-214": "electromagnetismo-18",
+  "2010-106": "electromagnetismo-18",
+  "2011-244": "electromagnetismo-18",
+  "2019-100": "electromagnetismo-18",
+  "2024-196": "electromagnetismo-19",
+  "2012-210": "electromagnetismo-19",
+  "2015-212": "electromagnetismo-19",
+  "2013-202": "electromagnetismo-19",
+  "2011-255": "electromagnetismo-19",
+  "2011-252": "electromagnetismo-19",
+  "2010-260": "electromagnetismo-19",
+  "2011-253": "electromagnetismo-19",
+  "2014-216": "electromagnetismo-19",
+  "2024-197": "electromagnetismo-19",
+  "2012-200": "electromagnetismo-19",
+  "2026-192": "electromagnetismo-19",
+  "2012-214": "electromagnetismo-19",
+  "2010-258": "electromagnetismo-19",
+  "2010-255": "electromagnetismo-19",
+  "2022-195": "electromagnetismo-19",
+  "2020-165": "electromagnetismo-19",
+  "2011-254": "electromagnetismo-19",
+  "2015-214": "electromagnetismo-19",
+  "2024-198": "electromagnetismo-19",
+  "2012-213": "electromagnetismo-19",
+  "2013-212": "electromagnetismo-19",
+  "2015-215": "electromagnetismo-19",
+  "2023-196": "electromagnetismo-19",
+  "2012-211": "electromagnetismo-19",
+  "2015-207": "electromagnetismo-19",
+  "2026-208": "electromagnetismo-19",
+  "2010-257": "electromagnetismo-19",
+  "2015-206": "electromagnetismo-19",
+  "2010-256": "electromagnetismo-19",
+  "2014-212": "electromagnetismo-19",
+  "2026-199": "electromagnetismo-19",
+  "2012-201": "electromagnetismo-19",
+  "2014-209": "electromagnetismo-19",
+  "2013-201": "electromagnetismo-19",
+  "2014-218": "electromagnetismo-19",
+  "2021-170": "electromagnetismo-19",
+  "2018-231": "electromagnetismo-19",
+  "2012-212": "electromagnetismo-19",
+  "2015-196": "electromagnetismo-19",
+  "2013-193": "electromagnetismo-19",
+  "2025-200": "electromagnetismo-19",
+  "2011-165": "electromagnetismo-19",
+  "2022-196": "electromagnetismo-19",
+  "2010-259": "electromagnetismo-19",
+  "2015-202": "electromagnetismo-19",
+  "2015-204": "electromagnetismo-20",
+  "2010-252": "electromagnetismo-20",
+  "2013-197": "electromagnetismo-20",
+  "2018-235": "electromagnetismo-20",
+  "2014-197": "electromagnetismo-20",
+  "2023-178": "electromagnetismo-20",
+  "2014-210": "electromagnetismo-20",
+  "2013-190": "electromagnetismo-20",
+  "2012-208": "electromagnetismo-20",
+  "2015-201": "electromagnetismo-20",
+  "2010-250": "electromagnetismo-20",
+  "2010-254": "electromagnetismo-20",
+  "2010-114": "electromagnetismo-20",
+  "2015-197": "electromagnetismo-20",
+  "2015-163": "electromagnetismo-20",
+  "2019-234": "electromagnetismo-20",
+  "2014-215": "electromagnetismo-20",
+  "2015-209": "electromagnetismo-20",
+  "2022-200": "electromagnetismo-20",
+  "2020-159": "electromagnetismo-20",
+  "2015-210": "electromagnetismo-20",
+  "2025-006": "electromagnetismo-21",
+  "2026-002": "electromagnetismo-21",
+  "2025-004": "electromagnetismo-21",
+  "2026-004": "electromagnetismo-21",
+  "2013-110": "electromagnetismo-21",
+  "2018-001": "electromagnetismo-21",
+  "2025-001": "electromagnetismo-21",
+  "2021-001": "electromagnetismo-21",
+  "2023-199": "electromagnetismo-21"
+ }
+}

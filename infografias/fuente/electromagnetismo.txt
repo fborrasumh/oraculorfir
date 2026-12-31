@@ -1,0 +1,234 @@
+@electromagnetismo-01|Distribución|Magnitud|Ley|Dato
+a1=Carga puntual; a2=Dipolo; a3=Cuadrupolo
+b1=Fuerza de Coulomb; b2=Momento p = q·L; b3=Potencial
+c1=kq₁q₂/r²; c2=Par p·E·sen θ; c3=Energía −p·E·cos θ; c4=1/r³
+d1=10³⁹ veces la gravitatoria; d2=Máxima a 180°; d3=27,2 V a un radio de Bohr
+a1>b1 ejerce 1; a2>b2 se define por 5; a3>b3 crea un 6; a1>b3 crea un 3
+b1>c1 vale 1; b2>c2 sufre un 7; b2>c3 tiene una 8; b3>c4 en el cuadrupolo cae como 6
+c1>d1 en el hidrógeno es 2; c3>d2 es 8; b3>d3 del protón 3
+T Caída con la distancia|Potencial|Campo
+r Monopolo|1/r|1/r²|12
+r Dipolo|1/r²|1/r³|6,12
+r Cuadrupolo|1/r³|1/r⁴|6,12
+@electromagnetismo-02|Distribución|Superficie de Gauss|Campo|Consecuencia
+a1=Hilo infinito; a2=Plano infinito; a3=Esfera uniforme; a4=Carga en un cubo
+b1=Cilindro; b2=Caja; b3=Esfera; b4=Cubo
+c1=λ/(2πε₀r); c2=σ/(2ε₀); c3=Dentro kQr/R³; c4=Q/(6ε₀) por cara
+d1=No depende de la distancia; d2=Oscilación armónica
+a1>b1 usa como superficie un 17; a2>b2 usa una 17; a3>b3 usa una 17; a4>b4 se reparte en el 2
+b1>c1 da 4; b2>c2 da 5; b3>c3 da 6; b4>c4 da 2
+c2>d1 por eso 5; c3>d2 provoca una 7
+T Campo según la distribución|Depende de r como
+r Hilo|1/r|4
+r Plano|Constante|5
+r Esfera, fuera|1/r²|6
+@electromagnetismo-03|Situación|Propiedad|Fórmula|Resultado
+a1=Conductor aislado; a2=Conductor a tierra; a3=Dos esferas unidas; a4=Gotas que se unen
+b1=E = 0 dentro; b2=Carga inducida; b3=Igual potencial; b4=Carga total constante
+c1=E = σ/ε₀ fuera; c2=−qR/a; c3=Carga proporcional al radio; c4=Potencial por N^(2/3)
+d1=Más carga en puntas; d2=Ocho gotas: energía por 4; d3=Relajación ε/σ
+a1>b1 en equilibrio tiene 1; a2>b2 frente a otra carga 4; a3>b3 alcanzan 7; a4>b4 mantienen 8
+b1>c1 implica 12; b2>c2 en una esfera vale 4; b3>c3 reparte la 7; b4>c4 sube el 8
+c1>d1 es mayor donde hay 13; c4>d2 da 8; b1>d3 se alcanza en 9
+T Corteza con carga −Q y q dentro|Carga
+r Cara interior|−q|2
+r Cara exterior|q − Q|2
+@electromagnetismo-04|Condensador|Condición|Magnitud|Efecto
+a1=Plano; a2=Esférico; a3=Cilíndrico; a4=Con dieléctrico
+b1=Batería desconectada; b2=Batería conectada
+c1=εA/d; c2=4πε₀·ab/(b − a); c3=∝ L/ln(b/a); c4=D = ε₀E + P
+d1=Al separar, sube V; d2=Al separar, bajan E y Q; d3=Energía CV²/2
+a1>b1 aislado de la pila, 20; a1>b2 unido a la pila, 20; a1>c1 tiene capacidad 1; a2>c2 tiene capacidad 7; a3>c3 tiene capacidad 7; a4>c4 cumple 8
+b1>d1 con Q fija 3; b2>d2 con V fijo 4; c1>d3 permite calcular la 2
+T Separar las placas|Se mantiene|Cambia
+r Desconectado|Q|V y energía suben|3
+r Conectado|V|E y Q bajan|4
+@electromagnetismo-05|Conexión|Magnitud común|Fórmula|Resultado
+a1=Serie; a2=Paralelo; a3=Con resistencia
+b1=Igual carga; b2=Igual voltaje; b3=Constante RC
+c1=1/C = 1/C₁ + 1/C₂; c2=C = C₁ + C₂; c3=V₀·e^(−t/RC); c4=1 − e^(−t/RC)
+d1=Más voltaje en el menor C; d2=Se reparte la carga; d3=90 % en 2,3·RC
+a1>b1 comparten 2; a2>b2 comparten 3; a3>b3 evoluciona con 6,7
+b1>c1 conduce a 1; b2>c2 conduce a 1; b3>c3 en la descarga 6; b3>c4 en la carga 7
+b1>d1 por eso cae 2; b2>d2 al unirlos 3; c4>d3 llega al 7
+T Carga y descarga|Expresión
+r Descarga|V₀·e^(−t/RC)|6
+r Carga|Q₀·(1 − e^(−t/RC))|7
+@electromagnetismo-06|Elemento|Ley|Relación|Ejemplo
+a1=Conductor; a2=Resistencias; a3=Batería; a4=Voltímetro
+b1=J = σE; b2=Asociación; b3=Potencia V·I; b4=Resistencia alta
+c1=R = ρL/A; c2=R_s = 4R_p; c3=V²/R; c4=En paralelo
+d1=Doble radio: un cuarto; d2=Cubo: 5R/6; d3=45 A·h: 1944 kJ
+a1>b1 cumple 6; a2>b2 se combinan en 8; a3>b3 entrega 10; a4>b4 necesita 12
+b1>c1 integrada da 2; b2>c2 si son iguales 8; b3>c3 equivale a 10; b4>c4 y se pone 12
+c1>d1 por eso 2; b2>d2 por simetría 9; a3>d3 almacena 11
+T Dos resistencias iguales|Valor
+r Serie|2R|8
+r Paralelo|R/2|8
+@electromagnetismo-07|Campo|Efecto|Fórmula|Aplicación
+a1=Campo eléctrico; a2=Campo magnético; a3=Los dos cruzados
+b1=Acelera; b2=Curva sin hacer trabajo; b3=Pasa recta
+c1=q·V; c2=r = mv/(qB); c3=T = 2πm/(qB); c4=v = E/B
+d1=Ciclotrón: q²B²R²/(2m); d2=Selector de velocidades; d3=Hélice
+a1>b1 a la carga la 8; a2>b2 a la carga la 4; a3>b3 si hay equilibrio 6
+b1>c1 gana 8; b2>c2 con radio 1; b2>c3 con periodo 2; b3>c4 cuando 6
+c3>d1 permite el 2,3; c4>d2 define el 6; c2>d3 con velocidad oblicua 7
+T Frecuencias angulares|Valor
+r Ciclotrón|qB/m|16
+r Larmor|qB/(2m)|12
+@electromagnetismo-08|Fuente|Ley|Campo B|Rasgo
+a1=Hilo; a2=Espira; a3=Solenoide; a4=Toroide
+b1=Ampère; b2=Biot-Savart
+c1=μ₀I/(2πr); c2=μ₀I/(2R) en el centro; c3=μ₀NI/L; c4=μ₀NI/(2πr)
+d1=Se atraen si van en el mismo sentido; d2=Lejos es un dipolo; d3=Uniforme dentro; d4=0 fuera
+a1>b1 se resuelve con 12; a2>b2 se resuelve con 12; a3>b1 se resuelve con 12; a4>b1 se resuelve con 12
+b1>c1 da 1; b2>c2 da 4; b1>c3 da 7; b1>c4 da 8
+c1>d1 entre dos hilos 3; c2>d2 a gran distancia 6; c3>d3 es 7; c4>d4 es 8
+T Campo dentro y fuera|Dentro|Fuera
+r Cable uniforme|μ₀Ir/(2πR²)|μ₀I/(2πr)|1,2
+r Toroide|μ₀NI/(2πr)|0|8
+@electromagnetismo-09|Causa|Ley|Fórmula|Aplicación
+a1=Flujo variable; a2=Corriente variable en una bobina; a3=Metal en un campo variable
+b1=Faraday y Lenz; b2=Autoinducción; b3=Corrientes de Foucault
+c1=Menos la derivada del flujo; c2=V = L·dI/dt; c3=Energía L·I²/2; c4=V₂/V₁ = N₂/N₁
+d1=Generador: NBAω; d2=Transformador; d3=Núcleo laminado; d4=τ = L/R
+a1>b1 cumple 1,17; a2>b2 se opone por 5; a3>b3 crea 12
+b1>c1 da 1; b2>c2 da 5; b2>c3 guarda 6; b1>c4 en dos bobinas 15
+c1>d1 en una bobina que gira 3; c4>d2 es la ley del 15; b3>d3 se evitan con un 12; c2>d4 en un circuito RL 11
+T Transformador|Relación
+r Tensión|N₂/N₁|15
+r Corriente|N₁/N₂|15
+r Impedancia|(N₁/N₂)²|16
+@electromagnetismo-10|Elemento|Impedancia|Frecuencia|Resultado
+a1=Condensador; a2=Bobina; a3=RLC serie
+b1=1/(ωC); b2=ωL; b3=√(R² + (ωL − 1/ωC)²)
+c1=Baja: abierto; c2=Alta: abierto; c3=Resonancia 1/√(LC)
+d1=Corriente máxima; d2=Q = ω₀L/R; d3=Atraso de 90°
+a1>b1 vale 1; a2>b2 vale 2; a3>b3 vale 4
+b1>c1 a frecuencia 1; b2>c2 a frecuencia 2; b3>c3 es mínima en 5
+c3>d1 da 5; c3>d2 es más estrecha si sube 7; a2>d3 la corriente lleva un 3
+T Al doblar la frecuencia|Impedancia
+r Condensador|La mitad|1
+r Bobina|El doble|2
+@electromagnetismo-11|Ecuación|Significado|Potencial o término|Consecuencia
+a1=div B = 0; a2=rot E = −∂B/∂t; a3=rot H = J + ∂D/∂t; a4=div D = ρ
+b1=Sin monopolos; b2=Faraday; b3=Ampère con desplazamiento; b4=Gauss
+c1=B = rot A; c2=E = −∇φ en estática; c3=Corriente de desplazamiento
+d1=Libertad gauge; d2=Se igualan a ω = σ/ε
+a1>b1 significa 1; a2>b2 expresa la ley de 13; a3>b3 es la ley de 13; a4>b4 es la ley de 13
+b1>c1 permite escribir 4; b2>c2 sin variación en el tiempo 2; b3>c3 incluye la 13
+c1>d1 deja la 3; c3>d2 y conducción 8
+b4>c2 junto con 2
+T Transformación gauge|Expresión
+r Potencial vector|A' = A + ∇λ|3
+r Potencial escalar|V' = V − ∂λ/∂t|3
+@electromagnetismo-12|Fuente|Ley|Dependencia|Dato
+a1=Onda plana; a2=Dipolo oscilante; a3=Carga acelerada
+b1=E = cB; b2=Poynting E × B/μ₀; b3=Potencia ∝ p²ω⁴; b4=Larmor ∝ q²a²
+c1=Intensidad cε₀E₀²/2; c2=Máxima en el plano perpendicular; c3=∝ sen²θ
+d1=300 V/m: 1 μT; d2=Frecuencia doble: 16 veces; d3=De 30° a 60° se triplica
+a1>b1 cumple 1; a1>b2 transporta energía según 3; a2>b3 emite 7; a3>b4 emite según 9
+b2>c1 de media vale 4; b3>c2 y es 8; b4>c3 a baja velocidad 10
+b1>d1 por ejemplo 1; b3>d2 con 7; c3>d3 por eso 10
+T Caída del campo de una carga|Con la distancia
+r Movimiento uniforme|1/r²|11
+r Radiación|1/r|11
+@electromagnetismo-13|Medio|Magnitud|Fórmula|Dato
+a1=Línea coaxial; a2=Guía rectangular; a3=Espacio libre
+b1=Impedancia característica; b2=Reflexión; b3=Frecuencia de corte; b4=377 Ω
+c1=√(L/C); c2=(Z₂ − Z₁)/(Z₂ + Z₁); c3=c/(2a) en TE₁₀; c4=v_f·v_g = c²
+d1=Resistiva sin pérdidas; d2=75 a 50 Ω: 1/25; d3=c/2 y 2c
+a1>b1 tiene una 1; a1>b2 si no está adaptada, 4,12; a2>b3 solo transmite sobre su 8,11; a3>b4 tiene 3
+b1>c1 vale 1; b2>c2 vale 4; b3>c3 vale 11; a2>c4 cumple 9
+c1>d1 es 1; c2>d2 da 4; c4>d3 por ejemplo 9
+T Modos de una guía|Campo longitudinal
+r TE|Magnético|7
+r TM|Eléctrico|7
+@electromagnetismo-14|Material|Susceptibilidad|Ley|Ejemplo o uso
+a1=Diamagnético; a2=Paramagnético; a3=Ferromagnético; a4=Ferrimagnético
+b1=Negativa y pequeña; b2=Positiva; b3=Muy grande; b4=Vecinos antiparalelos distintos
+c1=Curie: 1/T; c2=Temperatura de Curie; c3=Histéresis
+d1=Agua; d2=Función de Brillouin; d3=Energía perdida por ciclo
+a1>b1 la tiene 2; a2>b2 la tiene 3; a3>b3 la tiene, por 6; a4>b4 tiene 9
+b2>c1 sigue la ley de 3; b3>c2 desaparece sobre la 7; b3>c3 muestra 8
+b1>d1 como el 2; c1>d2 a baja temperatura pasa a la 4; c3>d3 su área es la 8
+T Orden de los dipolos|Vecinos
+r Ferrimagnético|Antiparalelos, distinto módulo|9
+r Antiferromagnético|Antiparalelos, igual módulo|14
+@electromagnetismo-15|Material o efecto|Portadores|Ley|Aplicación
+a1=Tipo n; a2=Tipo p; a3=Efecto Hall; a4=Cátodo caliente; a5=Dos metales unidos
+b1=Electrones de los donadores; b2=Huecos de los aceptores; b3=Signo y densidad n; b4=Electrones emitidos
+c1=n·p = n_i²; c2=R_H = 1/(nq); c3=A·T²·e^(−W/kT); c4=Seebeck
+d1=Movilidad R_H·σ; d2=Termopar
+a1>b1 tiene como mayoritarios 2,20; a2>b2 tiene como mayoritarios 2,20; a3>b3 permite conocer 7; a4>b4 produce 13; a5>c4 muestran el 12
+b1>c1 cumplen 19; b2>c1 cumplen 19; b3>c2 se obtiene de 7; b4>c3 siguen 13
+c2>d1 con la conductividad da 7; c4>d2 es la base del 12
+T Resistencias especiales|Depende de
+r Termistor|Temperatura|14
+r Varistor|Tensión|14
+@electromagnetismo-16|Base|Fenómeno|Magnitud|Uso
+a1=Pares de Cooper; a2=Red de iones; a3=Campo aplicado
+b1=Estado coherente; b2=Efecto isotópico; b3=Meissner
+c1=3,5·k·T_c; c2=ν = 2eV/h; c3=T_c depende de la masa; c4=Campo crítico
+d1=SQUID; d2=Imanes de tipo II
+a1>b1 forman un 1; a2>b2 influye mediante el 2; a3>b3 es expulsado 7
+b1>c1 se rompe con 3; b1>c2 en una unión Josephson 4; b2>c3 muestra que 2; b3>c4 dura hasta el 8,9
+c2>d1 es la base de la sonda 4,5; c4>d2 es doble en los 8
+T Tipos de superconductor|Campos críticos
+r Tipo I|Uno|8
+r Tipo II|Dos|8
+@electromagnetismo-17|Dispositivo|Polarización|Fenómeno|Uso
+a1=Diodo rectificador; a2=Zener; a3=LED; a4=Varactor; a5=Detector de semiconductor
+b1=Directa; b2=Inversa
+c1=I_s·(e^(eV/kT) − 1); c2=Disrupción; c3=Emite luz; c4=Zona de vaciamiento
+d1=Onda completa: frecuencia doble; d2=Regular la tensión; d3=Optoacoplador; d4=Volumen sensible
+a1>b1 conduce en 1; a2>b2 trabaja en 6; a3>b1 luce en 9; a4>b2 trabaja en 11; a5>b2 trabaja en 17
+b1>c1 sigue 3; b2>c2 llega a la 5; b1>c3 en un LED 9; b2>c4 ensancha la 2,17
+c1>d1 permite 12; c2>d2 sirve para 6; c3>d3 forma parte del 10; c4>d4 es el 17
+T Mecanismos de ruptura|Rasgo
+r Zener|Unión muy dopada y estrecha|5
+r Avalancha|Choques que liberan pares|5
+@electromagnetismo-18|Dispositivo|Configuración o zona|Rasgo|Uso
+a1=BJT; a2=MOSFET; a3=Operacional
+b1=Zona activa; b2=Colector común; b3=V_GS sobre el umbral; b4=No inversor
+c1=β = I_C/I_B; c2=Ganancia cercana a 1; c3=Control por tensión; c4=1 + R₂/R₁
+d1=Amplificar; d2=Seguidor de emisor; d3=CMOS; d4=Ganancia por banda constante
+a1>b1 trabaja en la 1; a1>b2 puede montarse en 6; a2>b3 conduce con 11; a3>b4 puede ser 15
+b1>c1 cumple 2; b2>c2 tiene 6; b3>c3 porque es de 22; b4>c4 gana 15
+c1>d1 sirve para 1; c2>d2 se llama 6; c3>d3 se combina en 13; c4>d4 limitada por 16
+T Operacional|Ganancia
+r No inversor|1 + R₂/R₁|15
+r Inversor|−R₂/R₁|23
+@electromagnetismo-19|Bloque|Función|Regla|Ejemplo
+a1=Puertas; a2=Biestable; a3=Convertidor; a4=Multiplexor
+b1=Álgebra de Boole; b2=Memoria de un bit; b3=Cuantifica una señal; b4=Elige una entrada
+c1=x·(x + y) = x; c2=J = K = 1: frecuencia mitad; c3=Resolución 1/2ⁿ; c4=2^m entradas, m de selección
+d1=Mapas de Karnaugh; d2=8 bits: 0,39 %; d3=Una salida
+a1>b1 se estudian con 7,8; a2>b2 mantiene 11; a3>b3 con pasos de 12; a4>b4 según 10
+b1>c1 cumple 7; b2>c2 en un JK 11; b3>c3 tiene 12; b4>c4 necesita 10
+b1>d1 se simplifica con 8; c3>d2 con 12; c4>d3 y tiene 10
+T Leyes de De Morgan|Equivale a
+r (A·B)'|A' + B'|19
+r (A + B)'|A'·B'|19
+@electromagnetismo-20|Proceso|Límite|Fórmula|Dato
+a1=Transmitir; a2=Muestrear; a3=Amplificar; a4=Filtrar
+b1=Shannon; b2=Nyquist; b3=Ruido térmico; b4=Factor Q
+c1=B·log₂(1 + S/N); c2=El doble de la frecuencia máxima; c3=kTB; c4=f₀/Δf
+d1=S/N = 1: C = B; d2=1 kHz: 2 kHz; d3=Manda el primer amplificador; d4=3 GHz: 1,5 MHz
+a1>b1 tiene el límite de 1; a2>b2 exige cumplir 2; a3>b3 añade 3; a4>b4 se mide con 10
+b1>c1 da 1; b2>c2 pide 2; b3>c3 vale 3; b4>c4 vale 10
+c1>d1 con 1; c2>d2 para 2; b3>d3 en una cadena 6; c4>d4 da 10
+T Decibelios|Fórmula
+r Potencia|10·log₁₀(P₂/P₁)|15
+r Tensión|20·log₁₀(V₂/V₁)|15
+@electromagnetismo-21|Magnitud|Unidad|Dimensiones|Fórmula de apoyo
+a1=Campo B; a2=Capacidad; a3=Autoinducción; a4=Resistencia
+b1=Tesla; b2=Faradio; b3=Henrio; b4=Ohmio
+c1=M·Q⁻¹·T⁻¹; c2=kg⁻¹·m⁻²·s⁴·A²; c3=M·L²·Q⁻²; c4=kg·m²·s⁻³·A⁻²
+d1=F = qvB; d2=U = L·I²/2; d3=1 T = 10⁴ G
+a1>b1 se mide en 4; a2>b2 se mide en 2; a3>b3 se mide en 8; a4>b4 se mide en 2
+b1>c1 equivale a 4; b2>c2 equivale a 2; b3>c3 equivale a 5; b4>c4 equivale a 2
+c1>d1 se deduce de 9; c3>d2 se deduce de 9; b1>d3 se convierte con 8
+T Equivalencias|Valor
+r 1 T|10⁴ G|8
+r 1 Wb|1 T·m²|8
