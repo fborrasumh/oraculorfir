@@ -1,0 +1,2843 @@
+{
+ "asig": "cuantica",
+ "temas": [
+  {
+   "id": "cuantica-01",
+   "nombre": "Fotones: energía, momento y número de fotones",
+   "resumen": "Todo sale de E = hc/λ con hc = 1240 eV·nm. Se pregunta la energía, el número de fotones por segundo o el flujo.",
+   "hechos": [
+    {
+     "texto": "E(eV) = 1240/λ(nm). Con 248 nm son 5 eV; por debajo de 250 nm se superan 5 eV.",
+     "preguntas": [
+      "2011-207",
+      "2010-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Luz visible: entre 1,77 eV (700 nm) y 3,10 eV (400 nm).",
+     "preguntas": [
+      "2026-106",
+      "2021-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fotones por segundo = potencia/(hν). A igual potencia, el ultravioleta tiene el menor flujo.",
+     "preguntas": [
+      "2011-087",
+      "2012-189",
+      "2014-145",
+      "2018-054",
+      "2013-116",
+      "2015-140",
+      "2025-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Momento de un fotón: p = h/λ. Con 500 nm, 1,32·10⁻²⁷ kg·m/s.",
+     "preguntas": [
+      "2011-208",
+      "2014-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Catástrofe ultravioleta: la ley de Rayleigh-Jeans diverge a frecuencia alta.",
+     "preguntas": [
+      "2021-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fotón muy localizado en el espacio es policromático.",
+     "preguntas": [
+      "2011-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La luz láser es monocromática, direccional y coherente. La fosforescencia sigue al cesar la excitación.",
+     "preguntas": [
+      "2026-080",
+      "2021-097"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Zonas del espectro",
+     "puntos": [
+      "1 eV corresponde a 1240 nm, infrarrojo; 13,6 eV, a 91 nm, ultravioleta; 1 MeV, a 1,24 pm, gamma.",
+      "La energía de Hartree, 27,2 eV, cae en el ultravioleta."
+     ]
+    },
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "Un vatio de luz de 620 nm (2 eV) son unos 3·10¹⁸ fotones por segundo.",
+      "Para la energía de un fotón se usa también E = h·ν."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se pasa de nm a eV?",
+     "r": "E = 1240/λ."
+    },
+    {
+     "p": "¿Qué energía tiene la luz visible?",
+     "r": "Entre 1,8 y 3,1 eV."
+    },
+    {
+     "p": "¿Cuál es el momento de un fotón?",
+     "r": "h/λ."
+    },
+    {
+     "p": "¿Qué color transporta menos fotones a igual potencia?",
+     "r": "El de mayor frecuencia."
+    },
+    {
+     "p": "¿Qué ley falla en la catástrofe ultravioleta?",
+     "r": "La de Rayleigh-Jeans."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-02",
+   "nombre": "Efecto fotoeléctrico: función de trabajo y potencial de frenado",
+   "resumen": "Ecuación de Einstein, umbral y rectas de frenado. Más de veinte preguntas con la misma ecuación.",
+   "hechos": [
+    {
+     "texto": "T_max = hν − φ = e·V₀.",
+     "preguntas": [
+      "2021-146",
+      "2023-096",
+      "2018-127",
+      "2026-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Longitud de onda umbral: λ₀ = 1240/φ. Con φ = 2,3 eV, 540 nm.",
+     "preguntas": [
+      "2014-146",
+      "2010-165",
+      "2013-233",
+      "2026-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Función de trabajo: φ = hc/λ − e·V₀. Para la plata, 7,58·10⁻¹⁹ J.",
+     "preguntas": [
+      "2025-083",
+      "2013-156",
+      "2023-101",
+      "2024-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pendiente de V₀ frente a la frecuencia es h/e; la de T_max frente a la frecuencia es h.",
+     "preguntas": [
+      "2025-094",
+      "2015-155",
+      "2010-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía máxima no depende de la intensidad; el número de electrones sí, de forma lineal.",
+     "preguntas": [
+      "2020-139",
+      "2022-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al aumentar la longitud de onda baja el potencial de frenado.",
+     "preguntas": [
+      "2024-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con la mitad de longitud de onda, la energía máxima crece más del doble.",
+     "preguntas": [
+      "2013-133",
+      "2025-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clásicamente se esperaba un retardo de unos 10³ s, que no se observa.",
+     "preguntas": [
+      "2011-231"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué demostró",
+     "puntos": [
+      "La energía de la luz se absorbe en cuantos hν: un fotón, un electrón.",
+      "La emisión es instantánea y solo existe por encima de la frecuencia umbral."
+     ]
+    },
+    {
+     "titulo": "Valores típicos",
+     "puntos": [
+      "Sodio 2,3 eV; potasio 2,2 eV; aluminio 4,2 eV."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la ecuación de Einstein?",
+     "r": "T_max = hν − φ."
+    },
+    {
+     "p": "¿Qué pendiente tiene V₀ frente a la frecuencia?",
+     "r": "h/e."
+    },
+    {
+     "p": "¿Qué cambia con la intensidad?",
+     "r": "El número de electrones, no su energía."
+    },
+    {
+     "p": "¿Cómo se calcula la longitud de onda umbral?",
+     "r": "1240/φ, en nm y eV."
+    },
+    {
+     "p": "¿Qué función de trabajo tiene el sodio?",
+     "r": "Unos 2,3 eV."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-03",
+   "nombre": "Ondas de De Broglie y microscopio electrónico",
+   "resumen": "λ = h/p en electrones, neutrones y objetos grandes.",
+   "hechos": [
+    {
+     "texto": "Electrón no relativista: λ = h/√(2mT). Con 10 eV, 0,39 nm.",
+     "preguntas": [
+      "2012-257",
+      "2014-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Electrón relativista: p·c = √(T² + 2·T·m·c²). Con 1 MeV, 1,2·10⁻¹² m; con 10 MeV, 1,18·10⁻¹³ m.",
+     "preguntas": [
+      "2012-258",
+      "2023-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras acelerar con un voltaje V, λ ∝ 1/√V. Para 0,409 Å hacen falta 899 V.",
+     "preguntas": [
+      "2019-141",
+      "2023-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neutrón o molécula térmica: λ ∝ 1/√T. Al bajar de 927 a 327 °C, λ aumenta en √2.",
+     "preguntas": [
+      "2021-078",
+      "2015-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual velocidad, λ es inversa a la masa.",
+     "preguntas": [
+      "2021-077",
+      "2011-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Δλ/λ = Δp/p. Un cambio del 0,5 % implica p = 200·Δp.",
+     "preguntas": [
+      "2020-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El microscopio electrónico se basa en la hipótesis de De Broglie: su longitud de onda es menor que la de la luz.",
+     "preguntas": [
+      "2013-109",
+      "2011-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para difracción en cristales, con λ de 0,1 a 1 nm, sirven electrones de 1,5 a 150 eV.",
+     "preguntas": [
+      "2018-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrón que gira en un campo magnético tiene p = e·B·r.",
+     "preguntas": [
+      "2024-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la doble rendija, cada electrón pasa en superposición por las dos rendijas.",
+     "preguntas": [
+      "2026-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La longitud de onda Compton es una constante de cada partícula.",
+     "preguntas": [
+      "2013-137",
+      "2012-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aharonov-Bohm: es falso que los fotones muestren este efecto, porque no tienen carga.",
+     "preguntas": [
+      "2022-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas rápidas",
+     "puntos": [
+      "Electrones: λ(nm) = 1,226/√V.",
+      "Neutrón térmico a 300 K: unos 0,15 nm, parecido a la distancia entre átomos."
+     ]
+    },
+    {
+     "titulo": "Efectos de fase",
+     "puntos": [
+      "Efecto Aharonov-Bohm: el potencial vector cambia la fase de una carga aunque no haya campo donde pasa. Los fotones no lo sienten."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la fórmula de De Broglie?",
+     "r": "λ = h/p."
+    },
+    {
+     "p": "¿Cómo depende λ de la tensión?",
+     "r": "Como 1/√V."
+    },
+    {
+     "p": "¿Cuánto vale λ de un electrón de 150 eV?",
+     "r": "Unos 0,1 nm."
+    },
+    {
+     "p": "¿Por qué resuelve más el microscopio electrónico?",
+     "r": "Porque λ es menor que la de la luz."
+    },
+    {
+     "p": "¿Cómo depende λ térmica de la temperatura?",
+     "r": "Como 1/√T."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-04",
+   "nombre": "Principio de incertidumbre",
+   "resumen": "Estimar Δx, Δp, ΔE o la anchura de un estado.",
+   "hechos": [
+    {
+     "texto": "Δx·Δp ≥ ħ/2. Un paquete gaussiano alcanza el mínimo, 1/2 en unidades de ħ.",
+     "preguntas": [
+      "2025-085",
+      "2020-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Problemas de velocidad con un 0,01 % de incertidumbre: Δx = ħ/(2·m·Δv), u otra constante según la opción oficial.",
+     "preguntas": [
+      "2021-072",
+      "2018-178",
+      "2013-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ΔE·Δt ≈ ħ. Una vida de 10⁻⁸ s da entre 3 y 7·10⁻⁸ eV según el convenio.",
+     "preguntas": [
+      "2018-146",
+      "2014-136",
+      "2011-189",
+      "2021-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estado fundamental tiene energía mayor que el mínimo del potencial. En una caja va como 1/L².",
+     "preguntas": [
+      "2020-125",
+      "2026-090",
+      "2024-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrón confinado en 10⁻¹⁰ m tiene una energía cinética de unos 6·10⁻¹⁹ J.",
+     "preguntas": [
+      "2024-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrón libre localizado en 10⁻¹⁰ m se dispersa miles de kilómetros en un segundo.",
+     "preguntas": [
+      "2023-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "G tiene una desviación √(⟨G²⟩ − ⟨G⟩²).",
+     "preguntas": [
+      "2022-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Oscilador macroscópico: el número de cuantos es enorme, del orden de 10²⁹.",
+     "preguntas": [
+      "2014-022",
+      "2023-097"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Convenios",
+     "puntos": [
+      "Según el enunciado se usa ħ/2, ħ o h: elige la opción más cercana en orden de magnitud."
+     ]
+    },
+    {
+     "titulo": "Aplicaciones",
+     "puntos": [
+      "Explica por qué el electrón no cae al núcleo: confinarlo más aumenta su energía cinética.",
+      "Anchura natural de una línea: Γ = ħ/τ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el principio de incertidumbre?",
+     "r": "Δx·Δp ≥ ħ/2."
+    },
+    {
+     "p": "¿Qué estado tiene el producto mínimo?",
+     "r": "El paquete gaussiano."
+    },
+    {
+     "p": "¿Cómo varía la energía de confinamiento con L?",
+     "r": "Como 1/L²."
+    },
+    {
+     "p": "¿Qué relación hay entre anchura y vida?",
+     "r": "Γ = ħ/τ."
+    },
+    {
+     "p": "¿Cuál es la desviación de un observable?",
+     "r": "√(⟨G²⟩ − ⟨G⟩²)."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-05",
+   "nombre": "Operadores, conmutadores y simetrías",
+   "resumen": "Hermiticidad, conmutadores básicos y constantes del movimiento.",
+   "hechos": [
+    {
+     "texto": "Los observables son operadores autoadjuntos: sus autovalores y valores esperados son reales.",
+     "preguntas": [
+      "2019-159",
+      "2011-224",
+      "2024-085",
+      "2011-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El producto A·B de dos hermíticos es hermítico si conmutan.",
+     "preguntas": [
+      "2024-078",
+      "2024-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un hamiltoniano debe ser autoadjunto: a|1⟩⟨2| + b|2⟩⟨1| exige b = a*.",
+     "preguntas": [
+      "2022-076",
+      "2025-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "[x, pⁿ] = n·iħ·p^(n−1). [H, x] = −iħ·p/m.",
+     "preguntas": [
+      "2025-087",
+      "2025-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "[L_i, L_j] = iħ·ε_ijk·L_k; con p, [L_i, p_j] = iħ·ε_ijk·p_k. L² conmuta con L_z.",
+     "preguntas": [
+      "2013-144",
+      "2020-129",
+      "2019-158",
+      "2013-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un potencial central, H conmuta con todas las componentes de L.",
+     "preguntas": [
+      "2026-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Constante del movimiento: no depende del tiempo de forma explícita y [A, H] = 0.",
+     "preguntas": [
+      "2020-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "[AB, C] = A[B, C] + [A, C]B.",
+     "preguntas": [
+      "2024-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un operador con A⁻¹ = A⁺ es unitario. Uno idempotente tiene autovalores 0 o 1.",
+     "preguntas": [
+      "2025-077",
+      "2025-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el espacio de momentos, x = iħ·∂/∂p.",
+     "preguntas": [
+      "2011-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paridad cambia el signo de p, pero no el del espín.",
+     "preguntas": [
+      "2024-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con inversión temporal y un número impar de espines 1/2, cada nivel es al menos doble (Kramers).",
+     "preguntas": [
+      "2026-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la imagen de Heisenberg evolucionan los operadores; en la de Schrödinger, los estados.",
+     "preguntas": [
+      "2023-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La matriz S conmuta con H₀.",
+     "preguntas": [
+      "2022-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ruptura de O(3) a O(2): 2 bosones de Goldstone.",
+     "preguntas": [
+      "2022-078"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conmutador básico",
+     "puntos": [
+      "[x, p] = iħ.",
+      "Si dos observables conmutan, existe una base común de autoestados."
+     ]
+    },
+    {
+     "titulo": "Teorema de Ehrenfest",
+     "puntos": [
+      "d⟨A⟩/dt = (i/ħ)·⟨[H, A]⟩ + ⟨∂A/∂t⟩."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale [x, p]?",
+     "r": "iħ."
+    },
+    {
+     "p": "¿Cuándo es hermítico el producto A·B?",
+     "r": "Cuando A y B conmutan."
+    },
+    {
+     "p": "¿Qué autovalores tiene un proyector?",
+     "r": "0 y 1."
+    },
+    {
+     "p": "¿Qué conserva un potencial central?",
+     "r": "El momento angular."
+    },
+    {
+     "p": "¿Qué condición cumple una constante del movimiento?",
+     "r": "[A, H] = 0 y sin dependencia explícita del tiempo."
+    },
+    {
+     "p": "¿Cuánto vale [L_x, L_y]?",
+     "r": "iħ·L_z."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-06",
+   "nombre": "Estados, medida y matriz densidad",
+   "resumen": "Probabilidades de medida, evolución temporal y estados puros o mezcla.",
+   "hechos": [
+    {
+     "texto": "La probabilidad es el módulo al cuadrado de la proyección: P = |⟨u|ψ⟩|². En posición, |ψ|².",
+     "preguntas": [
+      "2026-089",
+      "2019-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Normalizar: la suma de los módulos al cuadrado es 1.",
+     "preguntas": [
+      "2024-084",
+      "2015-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Valor medio: ⟨A⟩ = Σ P_i·a_i.",
+     "preguntas": [
+      "2026-092",
+      "2021-079",
+      "2019-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un autoestado evoluciona con e^(−iEt/ħ). Las probabilidades de cada energía no cambian con el tiempo.",
+     "preguntas": [
+      "2024-086",
+      "2022-085",
+      "2025-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Matriz densidad: traza 1, autoadjunta y con autovalores no negativos.",
+     "preguntas": [
+      "2023-089",
+      "2023-182",
+      "2025-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estado puro: ρ² = ρ.",
+     "preguntas": [
+      "2023-080",
+      "2024-079",
+      "2026-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entropía: S = −Σ λ·log₂λ, con λ los autovalores de ρ.",
+     "preguntas": [
+      "2021-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de oro de Fermi: probabilidad de transición por unidad de tiempo a un continuo. Describe el efecto fotoeléctrico.",
+     "preguntas": [
+      "2026-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Varias vías de desexcitación: 1/τ = R₁ + R₂.",
+     "preguntas": [
+      "2013-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos niveles con perturbación no diagonal pequeña: la corrección es de segundo orden, v²/(E₁ − E₂).",
+     "preguntas": [
+      "2021-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura equivale a un tiempo imaginario y periódico.",
+     "preguntas": [
+      "2025-151"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regla de oro",
+     "puntos": [
+      "Tasa = (2π/ħ)·|⟨f|V|i⟩|²·ρ(E)."
+     ]
+    },
+    {
+     "titulo": "Mezcla y pureza",
+     "puntos": [
+      "Tr(ρ²) = 1 en un estado puro; menor que 1 en una mezcla.",
+      "Tras medir, el estado queda en el autoestado del valor obtenido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué condición cumple un estado puro?",
+     "r": "ρ² = ρ."
+    },
+    {
+     "p": "¿Cuánto vale la traza de la matriz densidad?",
+     "r": "1."
+    },
+    {
+     "p": "¿Cómo evoluciona un autoestado de H?",
+     "r": "Con la fase e^(−iEt/ħ)."
+    },
+    {
+     "p": "¿Qué dice la regla de oro de Fermi?",
+     "r": "Tasa = (2π/ħ)·|⟨f|V|i⟩|²·ρ(E)."
+    },
+    {
+     "p": "¿Cómo se combinan las tasas de desexcitación?",
+     "r": "Se suman."
+    },
+    {
+     "p": "¿Cuánto vale Tr(ρ²) en una mezcla?",
+     "r": "Menos de 1."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-07",
+   "nombre": "Pozos, barreras y potenciales",
+   "resumen": "Pozo infinito, barrera, teorema del virial y estados ligados.",
+   "hechos": [
+    {
+     "texto": "Pozo infinito de anchura L: E_n = n²·h²/(8·m·L²). Si la anchura es 2a, E = ħ²π²n²/(8·m·a²).",
+     "preguntas": [
+      "2012-177",
+      "2015-173",
+      "2023-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Función de onda: √(2/L)·sen(nπx/L). En un pozo centrado en el origen, los estados pares son cosenos.",
+     "preguntas": [
+      "2021-075",
+      "2023-088",
+      "2024-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Probabilidad en un tramo: se integra |ψ|². Para n = 3, cada tercio tiene 1/3; para n = 1, de 0 a L/3, 0,196.",
+     "preguntas": [
+      "2020-087",
+      "2023-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pozo cúbico: el segundo nivel es el doble del fundamental, porque pasa de 3 a 6 unidades.",
+     "preguntas": [
+      "2012-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cambio repentino del pozo: la función de onda no cambia en ese instante. Cambio lento: sigue en el mismo número de estado.",
+     "preguntas": [
+      "2024-080",
+      "2024-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un pozo finito tiene un número finito de estados ligados, que crece con la profundidad.",
+     "preguntas": [
+      "2011-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un estado de paridad definida, ⟨x⟩ = 0.",
+     "preguntas": [
+      "2023-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Túnel: T ≈ e^(−2κa), con κ = √(2m(V − E))/ħ. Con 1 eV, 4 eV y 2 Å sale 0,084, contando el prefactor.",
+     "preguntas": [
+      "2015-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con E > V₀, la transmisión es 1 si la anchura es múltiplo de λ₂/2.",
+     "preguntas": [
+      "2010-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "También hay reflexión cuántica en una caída de potencial: R = [(k₁ − k₂)/(k₁ + k₂)]² = 0,29.",
+     "preguntas": [
+      "2010-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Teorema del virial: con V ∝ rⁿ, 2⟨T⟩ = n⟨V⟩. Con r⁴, ⟨T⟩ = 2E/3.",
+     "preguntas": [
+      "2023-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los dos límites asintóticos del potencial, el espectro es continuo y no degenerado; por encima de los dos, doble.",
+     "preguntas": [
+      "2023-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencial periódico: bandas de energía y funciones de Bloch, e^(ikx)·u(x).",
+     "preguntas": [
+      "2011-228",
+      "2025-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la función de onda se obtiene el potencial: V − E = (ħ²/2m)·ψ''/ψ. Con e^(−bx⁴), polinomio de grado 6.",
+     "preguntas": [
+      "2022-082"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escala",
+     "puntos": [
+      "Para un electrón, E₁ = 37,6 eV/L², con L en Å."
+     ]
+    },
+    {
+     "titulo": "Forma de los estados",
+     "puntos": [
+      "El estado n tiene n − 1 nodos dentro del pozo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la energía de un pozo infinito?",
+     "r": "n²·h²/(8·m·L²)."
+    },
+    {
+     "p": "¿Qué pasa si el pozo se ensancha de golpe?",
+     "r": "La función de onda no cambia en ese instante."
+    },
+    {
+     "p": "¿Qué dice el virial con V ∝ rⁿ?",
+     "r": "2⟨T⟩ = n⟨V⟩."
+    },
+    {
+     "p": "¿Cuándo es total la transmisión sobre una barrera?",
+     "r": "Cuando la anchura es múltiplo de media longitud de onda."
+    },
+    {
+     "p": "¿Qué forma tiene una función de Bloch?",
+     "r": "e^(ikx) por una función periódica."
+    },
+    {
+     "p": "¿Cuántos nodos interiores tiene el estado n?",
+     "r": "n − 1."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-08",
+   "nombre": "Oscilador armónico y rotores",
+   "resumen": "Niveles equiespaciados, degeneración en dos y tres dimensiones y rotor.",
+   "hechos": [
+    {
+     "texto": "E = (n + 1/2)·ħω. Si E₁ = 60 eV, E₀ = 20 eV; si E₀ = 6 eV, E₁ = 18 eV.",
+     "preguntas": [
+      "2018-173",
+      "2024-091",
+      "2023-083",
+      "2012-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En dos dimensiones, E = (N + 1)·ħω con degeneración N + 1. Con 3ħω, 3 estados.",
+     "preguntas": [
+      "2024-204",
+      "2010-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En tres dimensiones, el segundo nivel tiene degeneración 3.",
+     "preguntas": [
+      "2025-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estado n tiene n nodos.",
+     "preguntas": [
+      "2022-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el estado fundamental, Δx = √(ħ/(2mω)). Con Δx = 10⁻¹⁰ m, ħω = 3,8 eV.",
+     "preguntas": [
+      "2019-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un campo eléctrico constante baja todos los niveles en e²F²/(2k).",
+     "preguntas": [
+      "2012-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "⟨n + 1|X|n⟩ = √((n + 1)/2), en unidades naturales.",
+     "preguntas": [
+      "2023-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rotor simétrico: E = ħ²·l(l + 1)/(2I_x) + (ħ²m²/2)·(1/I_z − 1/I_x).",
+     "preguntas": [
+      "2026-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Operadores escalera",
+     "puntos": [
+      "a⁺|n⟩ = √(n + 1)·|n + 1⟩; a|n⟩ = √n·|n − 1⟩."
+     ]
+    },
+    {
+     "titulo": "Degeneración general",
+     "puntos": [
+      "Oscilador isótropo en tres dimensiones: (N + 1)(N + 2)/2 estados.",
+      "Solo hay transiciones dipolares con Δn = ±1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué energía tiene el estado fundamental?",
+     "r": "ħω/2."
+    },
+    {
+     "p": "¿Qué degeneración hay en dos dimensiones?",
+     "r": "N + 1."
+    },
+    {
+     "p": "¿Qué degeneración hay en tres dimensiones?",
+     "r": "(N + 1)(N + 2)/2."
+    },
+    {
+     "p": "¿Cuántos nodos tiene el estado n?",
+     "r": "n."
+    },
+    {
+     "p": "¿Qué transición dipolar permite el oscilador?",
+     "r": "Δn = ±1."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-09",
+   "nombre": "Momento angular y su composición",
+   "resumen": "Valores posibles de J, armónicos esféricos y ángulos.",
+   "hechos": [
+    {
+     "texto": "J va de |L − S| a L + S de uno en uno.",
+     "preguntas": [
+      "2018-151",
+      "2024-111",
+      "2020-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con espín nuclear, F va de |J − I| a J + I. Deuterio en 2p: 1/2, 3/2 y 5/2.",
+     "preguntas": [
+      "2022-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "L² vale ħ²·l(l + 1) y L_z, m·ħ. El momento angular orbital es siempre entero.",
+     "preguntas": [
+      "2022-083",
+      "2021-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ángulo mínimo con el eje z: cos θ = l/√(l(l + 1)). Con l = 2, 35,3°. Con s = 1/2, 54,7°.",
+     "preguntas": [
+      "2020-109",
+      "2010-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "⟨L_x⟩ = 0 y ⟨L_x²⟩ = ħ²·[l(l + 1) − m²]/2.",
+     "preguntas": [
+      "2020-110",
+      "2025-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paridad de un armónico esférico: (−1)^l.",
+     "preguntas": [
+      "2019-179",
+      "2025-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "L·S = [J(J + 1) − L(L + 1) − S(S + 1)]·ħ²/2.",
+     "preguntas": [
+      "2025-093",
+      "2024-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clebsch-Gordan: es nulo si m₁ + m₂ ≠ M o si J no está permitido.",
+     "preguntas": [
+      "2025-099",
+      "2025-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un núcleo de espín I tiene 2I + 1 orientaciones.",
+     "preguntas": [
+      "2020-112",
+      "2013-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Suma de tres espines 1/2: un cuarteto y dos dobletes, 4 ⊕ 2 ⊕ 2.",
+     "preguntas": [
+      "2024-157",
+      "2026-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dimensión del espacio de N espines s: (2s + 1)^N. Con 8 espines 3/2, 65 536.",
+     "preguntas": [
+      "2023-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con (nd₅/₂)⁴ en acoplamiento j-j: J = 0, 2 y 4.",
+     "preguntas": [
+      "2021-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una dependencia angular cos φ mezcla m = +1 y −1, así que L_z no está definido, pero L_z² sí.",
+     "preguntas": [
+      "2014-148",
+      "2022-088"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Número de estados",
+     "puntos": [
+      "(2L + 1)(2S + 1) es igual a la suma de (2J + 1) para todos los J."
+     ]
+    },
+    {
+     "titulo": "Operadores escalera",
+     "puntos": [
+      "J±|j, m⟩ = ħ·√(j(j + 1) − m(m ± 1))·|j, m ± 1⟩."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Entre qué valores va J?",
+     "r": "Entre |L − S| y L + S."
+    },
+    {
+     "p": "¿Qué paridad tiene un armónico esférico?",
+     "r": "(−1)^l."
+    },
+    {
+     "p": "¿Cómo se calcula L·S?",
+     "r": "[J(J + 1) − L(L + 1) − S(S + 1)]·ħ²/2."
+    },
+    {
+     "p": "¿Cuántas orientaciones tiene un espín I?",
+     "r": "2I + 1."
+    },
+    {
+     "p": "¿Qué da la suma de tres espines 1/2?",
+     "r": "Un cuarteto y dos dobletes."
+    },
+    {
+     "p": "¿Cuál es el módulo de L?",
+     "r": "ħ·√(l(l + 1))."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-10",
+   "nombre": "Espín, matrices de Pauli y ecuaciones relativistas",
+   "resumen": "Medidas del espín 1/2, álgebra de Pauli y Dirac, y ecuación de Klein-Gordon.",
+   "hechos": [
+    {
+     "texto": "El electrón tiene espín 1/2: su espacio de espín es de dimensión 2 y ninguna componente puede valer 0.",
+     "preguntas": [
+      "2012-173",
+      "2020-115",
+      "2012-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Probabilidad de espín arriba respecto a un eje a un ángulo θ: cos²(θ/2). Con 60°, 3/4.",
+     "preguntas": [
+      "2021-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un espinor sin normalizar, la probabilidad es |componente|² entre la suma de cuadrados.",
+     "preguntas": [
+      "2015-165",
+      "2022-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Matrices de Pauli: su cuadrado es la identidad y su traza, 0.",
+     "preguntas": [
+      "2018-168",
+      "2024-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tr[(p·σ)(k·σ)σ] = 2i·(p × k).",
+     "preguntas": [
+      "2023-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Matrices de Dirac: anticonmutan, {γ^μ, γ^ν} = 2g^μν. γ₅ es un pseudoescalar.",
+     "preguntas": [
+      "2019-162",
+      "2022-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La solución de Klein-Gordon no se puede interpretar como función de onda de una partícula.",
+     "preguntas": [
+      "2023-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos espines 1/2, como electrón y positrón, dan S = 0 o S = 1.",
+     "preguntas": [
+      "2026-083",
+      "2026-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La razón giromagnética orbital es la mitad que la de espín.",
+     "preguntas": [
+      "2012-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resonancia de espín electrónico con 3000 gauss: 8,41 GHz.",
+     "preguntas": [
+      "2020-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un átomo con momento magnético m en un campo B tiene energía U = −m·B.",
+     "preguntas": [
+      "2010-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En resonancia magnética nuclear, la anchura de la línea es inversa a T₂.",
+     "preguntas": [
+      "2026-119"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Matrices",
+     "puntos": [
+      "σ_i·σ_j = δ_ij + i·ε_ijk·σ_k."
+     ]
+    },
+    {
+     "titulo": "Estados de dos espines",
+     "puntos": [
+      "Triplete, S = 1: simétrico. Singlete, S = 0: antisimétrico.",
+      "Dirac predice espín 1/2, antipartículas y factor g = 2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale el cuadrado de una matriz de Pauli?",
+     "r": "La identidad."
+    },
+    {
+     "p": "¿Con qué probabilidad se mide espín arriba a un ángulo θ?",
+     "r": "cos²(θ/2)."
+    },
+    {
+     "p": "¿Qué relación cumplen las matrices de Dirac?",
+     "r": "{γ^μ, γ^ν} = 2g^μν."
+    },
+    {
+     "p": "¿Qué simetría tiene el singlete?",
+     "r": "Antisimétrica."
+    },
+    {
+     "p": "¿Qué factor g predice Dirac?",
+     "r": "2."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-11",
+   "nombre": "Partículas idénticas y principio de Pauli",
+   "resumen": "Simetría de la función de onda y recuento de estados permitidos.",
+   "hechos": [
+    {
+     "texto": "Los fermiones tienen función de onda totalmente antisimétrica; los bosones, simétrica.",
+     "preguntas": [
+      "2026-096",
+      "2018-145",
+      "2011-229",
+      "2012-184",
+      "2021-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espín entero o cero: Bose-Einstein. Semientero: Fermi-Dirac.",
+     "preguntas": [
+      "2019-183",
+      "2024-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un átomo neutro es fermiónico si tiene un número impar de neutrones.",
+     "preguntas": [
+      "2019-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Singlete de espín: la parte espacial es simétrica, f(x)g(y) + f(y)g(x).",
+     "preguntas": [
+      "2021-085",
+      "2023-095",
+      "2020-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tres electrones con el mismo espín: la parte espacial es antisimétrica, y una permutación cíclica no la cambia.",
+     "preguntas": [
+      "2022-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un estado S = 1 de dos electrones es simétrico en el espín, no antisimétrico.",
+     "preguntas": [
+      "2012-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función de N electrones se escribe como determinante de Slater.",
+     "preguntas": [
+      "2023-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Todo observable y toda perturbación deben respetar la identidad de las partículas.",
+     "preguntas": [
+      "2022-080",
+      "2011-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos partículas de espín 1 en el mismo orbital: 9 combinaciones de espín, si se ignora la simetría.",
+     "preguntas": [
+      "2012-168"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Recuento",
+     "puntos": [
+      "Número de estados de k electrones en una subcapa: C(2(2l + 1), k).",
+      "p²: C(6,2) = 15. p³: C(6,3) = 20."
+     ]
+    },
+    {
+     "titulo": "Energía de intercambio",
+     "puntos": [
+      "La antisimetría separa a los electrones de igual espín y rebaja su repulsión: es la base de la regla de Hund."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué simetría tienen los fermiones?",
+     "r": "Antisimétrica."
+    },
+    {
+     "p": "¿Cómo es la parte espacial de un singlete?",
+     "r": "Simétrica."
+    },
+    {
+     "p": "¿Qué escribe un determinante de Slater?",
+     "r": "La función antisimétrica de N electrones."
+    },
+    {
+     "p": "¿Cuántos estados tiene p²?",
+     "r": "15."
+    },
+    {
+     "p": "¿Cuándo es bosón un átomo neutro?",
+     "r": "Cuando tiene un número par de neutrones."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-12",
+   "nombre": "Átomo de Bohr y sistemas hidrogenoides",
+   "resumen": "Radios, energías, velocidades y átomos exóticos (muónico, positronio, He⁺).",
+   "hechos": [
+    {
+     "texto": "E_n = −13,6·Z²/n² eV. He⁺ tiene 54,4 eV.",
+     "preguntas": [
+      "2024-113",
+      "2014-173",
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad: v = Z·c/(137·n). En n = 2, 1,1·10⁶ m/s.",
+     "preguntas": [
+      "2012-158",
+      "2015-120",
+      "2024-108",
+      "2023-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Radio: r = 0,529·n²/Z Å. La luz lo atraviesa en 0,35 as.",
+     "preguntas": [
+      "2025-090",
+      "2014-177",
+      "2019-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Frecuencia orbital del estado fundamental: 6,6·10¹⁵ Hz. En He⁺, ω = 1,66·10¹⁷ s⁻¹.",
+     "preguntas": [
+      "2011-192",
+      "2018-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una órbita, E_pot = −2·E_cin. Al subir de órbita, la energía total aumenta y la cinética baja.",
+     "preguntas": [
+      "2015-139",
+      "2021-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la primera órbita, λ de De Broglie = 2π·a₀ = 0,332 nm.",
+     "preguntas": [
+      "2019-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Átomo muónico: radio unas 207 veces menor y energía mayor en la misma proporción, corregida por la masa reducida: unos 2,7 keV.",
+     "preguntas": [
+      "2025-095",
+      "2013-151",
+      "2020-108",
+      "2018-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Positronio: masa reducida m/2, así que las longitudes de onda se duplican.",
+     "preguntas": [
+      "2015-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de Rydberg se corrige con la masa reducida. Así se descubrió el deuterio.",
+     "preguntas": [
+      "2023-143",
+      "2019-127",
+      "2019-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ortopositronio, S = 1: tres fotones y vida larga. Parapositronio: dos fotones.",
+     "preguntas": [
+      "2022-153",
+      "2025-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Átomos de Rydberg: un electrón en n muy alto, poco ligado.",
+     "preguntas": [
+      "2010-175",
+      "2023-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un choque entre átomos de hidrógeno es elástico por debajo de la energía para excitar n = 2, con masa reducida.",
+     "preguntas": [
+      "2020-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unidades atómicas: magnetón de Bohr 1/2; en SI, J/T. La constante de estructura fina no es una unidad.",
+     "preguntas": [
+      "2024-001",
+      "2014-116",
+      "2023-103",
+      "2014-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Radio clásico del electrón: e²/(4πε₀·m·c²) = 2,82 fm.",
+     "preguntas": [
+      "2011-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campo eléctrico capaz de arrancar el electrón en una vuelta: 2·10⁹·Z³ V/cm. Un campo estático ioniza por efecto túnel.",
+     "preguntas": [
+      "2015-113",
+      "2021-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo típico del movimiento electrónico en un átomo es de 10⁻¹⁷ s.",
+     "preguntas": [
+      "2024-114"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escalas con α",
+     "puntos": [
+      "a₀ = ħ/(α·m·c); λ_C/2π = α·a₀; radio clásico = α²·a₀."
+     ]
+    },
+    {
+     "titulo": "Tiempo atómico",
+     "puntos": [
+      "La escala de tiempo del electrón en el átomo es de 10⁻¹⁷ s.",
+      "Con la masa reducida μ, la energía es proporcional a μ y el radio, a 1/μ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué energía tiene el He⁺?",
+     "r": "54,4 eV."
+    },
+    {
+     "p": "¿Qué velocidad tiene el electrón en la primera órbita?",
+     "r": "Z·c/137."
+    },
+    {
+     "p": "¿Cuánto se reduce el radio en el átomo muónico?",
+     "r": "Unas 207 veces."
+    },
+    {
+     "p": "¿Cuántos fotones emite el ortopositronio?",
+     "r": "Tres."
+    },
+    {
+     "p": "¿Qué es un átomo de Rydberg?",
+     "r": "El que tiene un electrón en un n muy alto."
+    },
+    {
+     "p": "¿Cómo cambian las líneas del positronio?",
+     "r": "Su longitud de onda se duplica."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-13",
+   "nombre": "Espectro del hidrógeno y reglas de selección",
+   "resumen": "Series espectrales, ionización y transiciones dipolares permitidas.",
+   "hechos": [
+    {
+     "texto": "1/λ = R·(1/n₁² − 1/n₂²).",
+     "preguntas": [
+      "2025-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lyman acaba en n = 1. Balmer acaba en n = 2 y es la que tiene líneas visibles. Pfund es la menos energética de las citadas.",
+     "preguntas": [
+      "2021-098",
+      "2020-085",
+      "2010-173",
+      "2023-107",
+      "2021-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para ionizar el hidrógeno hacen falta 13,6 eV: λ de 91 nm o menos.",
+     "preguntas": [
+      "2012-078",
+      "2024-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una respuesta oficial da 121 nm como límite de 13,6 eV; el valor correcto es 91 nm.",
+     "preguntas": [
+      "2010-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla dipolar: Δl = ±1, Δm = 0, ±1, y Δs = 0.",
+     "preguntas": [
+      "2018-150",
+      "2013-228",
+      "2010-108",
+      "2020-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desde 4p se puede pasar a 1s, 2s, 3s y 3d. Desde 5p, a 3s.",
+     "preguntas": [
+      "2025-205",
+      "2019-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transición 3P → 3D permitida: ΔS = 0, cambia la paridad.",
+     "preguntas": [
+      "2025-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reglas de selección valen en todo el intervalo de n, según el principio de correspondencia.",
+     "preguntas": [
+      "2012-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía de Hartree corresponde al ultravioleta.",
+     "preguntas": [
+      "2024-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el estado fundamental, el momento dipolar eléctrico medio es 0, porque tiene paridad definida.",
+     "preguntas": [
+      "2024-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Longitudes de onda clave",
+     "puntos": [
+      "Lyman α: 121,6 nm. Balmer α: 656 nm."
+     ]
+    },
+    {
+     "titulo": "Series",
+     "puntos": [
+      "Paschen acaba en n = 3, Brackett en n = 4 y Pfund en n = 5: todas en el infrarrojo.",
+      "El dipolo eléctrico siempre cambia la paridad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué serie tiene líneas visibles?",
+     "r": "La de Balmer."
+    },
+    {
+     "p": "¿Qué regla cumple Δl?",
+     "r": "Δl = ±1."
+    },
+    {
+     "p": "¿Qué λ máxima ioniza el hidrógeno?",
+     "r": "91 nm."
+    },
+    {
+     "p": "¿Cuánto vale Lyman α?",
+     "r": "121,6 nm."
+    },
+    {
+     "p": "¿Puede pasar de 4p a 2p por dipolo eléctrico?",
+     "r": "No, porque Δl sería 0."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-14",
+   "nombre": "Orbitales del hidrógeno y funciones de onda",
+   "resumen": "Nodos, densidad radial, degeneración y potencial central.",
+   "hechos": [
+    {
+     "texto": "Nodos radiales: n − l − 1. El orbital 3d no tiene ninguno.",
+     "preguntas": [
+      "2026-111",
+      "2025-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "R₁ₛ ∝ e^(−r/a₀). El radio más probable del 1s es a₀.",
+     "preguntas": [
+      "2026-110",
+      "2023-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Degeneración del nivel n: 2n². En n = 4, 32 estados.",
+     "preguntas": [
+      "2012-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La degeneración en m es esencial; la degeneración en l, accidental y propia del potencial 1/r.",
+     "preguntas": [
+      "2026-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Probabilidad en una capa delgada: 4πr²·|ψ|²·Δr.",
+     "preguntas": [
+      "2015-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parte angular lleva funciones de Legendre asociadas. En una partícula libre, la parte radial son funciones esféricas de Bessel.",
+     "preguntas": [
+      "2022-075",
+      "2024-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La densidad electrónica oscila con amplitud decreciente al alejarse del núcleo.",
+     "preguntas": [
+      "2014-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un estado excitado con potencial 1/r y solo la energía conocida, no se puede asegurar la probabilidad cerca del origen: depende de l.",
+     "preguntas": [
+      "2013-231"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cerca del núcleo",
+     "puntos": [
+      "Solo los orbitales s tienen densidad no nula en el núcleo."
+     ]
+    },
+    {
+     "titulo": "Valores medios",
+     "puntos": [
+      "En 1s, ⟨r⟩ = 3a₀/2, mayor que el radio más probable.",
+      "Nodos totales: n − 1, de los que l son angulares."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos nodos radiales hay?",
+     "r": "n − l − 1."
+    },
+    {
+     "p": "¿Dónde es más probable el electrón 1s?",
+     "r": "En r = a₀."
+    },
+    {
+     "p": "¿Qué degeneración tiene el nivel n?",
+     "r": "2n²."
+    },
+    {
+     "p": "¿Qué orbitales llegan al núcleo?",
+     "r": "Los s."
+    },
+    {
+     "p": "¿Cuánto vale ⟨r⟩ en 1s?",
+     "r": "3a₀/2."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-15",
+   "nombre": "Estructura fina, hiperfina, Zeeman y Stark",
+   "resumen": "Qué efecto desdobla cada nivel y de qué números cuánticos depende.",
+   "hechos": [
+    {
+     "texto": "La estructura fina se debe al acoplamiento espín-órbita y otras correcciones relativistas.",
+     "preguntas": [
+      "2010-174",
+      "2022-102",
+      "2022-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En hidrógeno, la energía de estructura fina depende de n y j. Cada nivel n se separa en n niveles.",
+     "preguntas": [
+      "2021-100",
+      "2024-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término de Darwin no tiene análogo clásico y solo actúa en orbitales s.",
+     "preguntas": [
+      "2020-084",
+      "2024-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Lamb: separa 2s₁/₂ y 2p₁/₂ por fluctuaciones del vacío.",
+     "preguntas": [
+      "2025-130",
+      "2014-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estructura hiperfina acopla el momento magnético del núcleo y el del electrón. Permite hallar el espín nuclear.",
+     "preguntas": [
+      "2024-105",
+      "2020-089",
+      "2021-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transición hiperfina del hidrógeno da la línea de 21 cm.",
+     "preguntas": [
+      "2014-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Stark: campo eléctrico. No rompe la degeneración en |m|. El nivel n = 3 se separa en 5.",
+     "preguntas": [
+      "2021-076",
+      "2026-105",
+      "2010-179",
+      "2022-094",
+      "2010-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Zeeman: campo magnético débil, ΔE = g·μ_B·B·m. Un nivel con J = 0 no se desdobla.",
+     "preguntas": [
+      "2011-222",
+      "2012-169",
+      "2014-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paschen-Back: campo intenso que rompe el acoplamiento L-S. Un nivel p queda en 5, según m_l + 2m_s.",
+     "preguntas": [
+      "2012-172",
+      "2023-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Landé: E(J) − E(J − 1) es proporcional a J.",
+     "preguntas": [
+      "2014-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Separación 2p de 4,5·10⁻⁵ eV: campo interno de 0,39 T, si ΔE = 2μ_B·B.",
+     "preguntas": [
+      "2011-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corrimiento Zeeman en longitud de onda: Δλ = λ²·μ_B·B/(hc). Sirve para estimar B.",
+     "preguntas": [
+      "2021-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La razón de intensidades del doblete del sodio en absorción o emisión térmica permite estimar T.",
+     "preguntas": [
+      "2022-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un nivel atómico con n = 3 tiene 18 estados. La respuesta oficial da esa cifra como número de subniveles.",
+     "preguntas": [
+      "2012-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los relojes atómicos usan una transición resonante; la opción oficial es la resonancia magnética.",
+     "preguntas": [
+      "2010-120"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órdenes de magnitud",
+     "puntos": [
+      "Bohr: eV. Estructura fina: α² veces menor. Lamb: α³. Hiperfina: α²·m_e/m_p."
+     ]
+    },
+    {
+     "titulo": "Factor de Landé",
+     "puntos": [
+      "g = 1 + [J(J + 1) + S(S + 1) − L(L + 1)]/[2J(J + 1)]."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué depende la estructura fina del hidrógeno?",
+     "r": "De n y j."
+    },
+    {
+     "p": "¿Qué separa el efecto Lamb?",
+     "r": "2s₁/₂ y 2p₁/₂."
+    },
+    {
+     "p": "¿De dónde sale la línea de 21 cm?",
+     "r": "De la estructura hiperfina del hidrógeno."
+    },
+    {
+     "p": "¿Qué campo produce el efecto Stark?",
+     "r": "El eléctrico."
+    },
+    {
+     "p": "¿Qué efecto aparece con campo magnético intenso?",
+     "r": "Paschen-Back."
+    },
+    {
+     "p": "¿En qué orbitales actúa el término de Darwin?",
+     "r": "En los s."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-16",
+   "nombre": "Átomos con varios electrones y rayos X característicos",
+   "resumen": "Configuraciones, términos espectrales, reglas de Hund y ley de Moseley.",
+   "hechos": [
+    {
+     "texto": "Configuraciones: Fe, [Ar] 4s² 3d⁶; Cr, 3d⁵ 4s¹; Rb, [Kr] 5s; Si, [Ne] 3s² 3p²; Zr, 4d² 5s².",
+     "preguntas": [
+      "2024-112",
+      "2025-109",
+      "2023-105",
+      "2021-093",
+      "2020-130",
+      "2015-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capa M de 1s² 2s² 2p⁶ 3s² 3p² tiene 4 electrones.",
+     "preguntas": [
+      "2026-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una configuración como 1s² 2s² 2p³ 3s² no es del estado fundamental.",
+     "preguntas": [
+      "2019-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con np² se obtienen ¹S, ¹D y ³P. Por energía creciente: ³P, ¹D, ¹S.",
+     "preguntas": [
+      "2011-206",
+      "2024-109",
+      "2025-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "p² tiene 15 estados y p³, 20.",
+     "preguntas": [
+      "2012-167",
+      "2022-104",
+      "2025-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estados fundamentales: oxígeno, ³P₂; cloro, ²P₃/₂; Sm³⁺ (4f⁵), J = 5/2.",
+     "preguntas": [
+      "2021-095",
+      "2022-096",
+      "2022-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "d³ con espín máximo: C(5,3) = 10 estados.",
+     "preguntas": [
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término ³D₂ tiene degeneración 2J + 1 = 5.",
+     "preguntas": [
+      "2011-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de ionización no es monótono: es máximo en los gases nobles. Un átomo 2p⁶ es casi inerte.",
+     "preguntas": [
+      "2026-109",
+      "2010-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de Moseley: √ν es lineal con Z; ν ∝ (Z − 1)².",
+     "preguntas": [
+      "2021-105",
+      "2021-180",
+      "2011-179",
+      "2019-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kα: λ₂ = λ₁·[(Z₁ − 1)/(Z₂ − 1)]². De Fe (193 pm) a Cu, 153,8 pm.",
+     "preguntas": [
+      "2013-138",
+      "2019-133",
+      "2023-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una serie K también se estima con 1/λ = R·(Z − 1)²·(1 − 1/n²).",
+     "preguntas": [
+      "2015-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de un electrón Auger: E_K − E_L1 − E_L2.",
+     "preguntas": [
+      "2012-131"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas de Hund",
+     "puntos": [
+      "Primero, S máximo; después, L máximo.",
+      "J = |L − S| si la subcapa está a menos de la mitad; J = L + S si está a más de la mitad."
+     ]
+    },
+    {
+     "titulo": "Orden de llenado",
+     "puntos": [
+      "Se llena por n + l creciente; a igual n + l, primero el n menor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice la primera regla de Hund?",
+     "r": "Espín total máximo."
+    },
+    {
+     "p": "¿Cuándo es J",
+     "r": "L + S? = Cuando la subcapa está a más de la mitad."
+    },
+    {
+     "p": "¿Qué términos da np²?",
+     "r": "³P, ¹D y ¹S."
+    },
+    {
+     "p": "¿Cómo depende ν de Z en Kα?",
+     "r": "Como (Z − 1)²."
+    },
+    {
+     "p": "¿Qué configuración tiene el cromo?",
+     "r": "[Ar] 3d⁵ 4s¹."
+    },
+    {
+     "p": "¿Cuál es el estado fundamental del oxígeno?",
+     "r": "³P₂."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-17",
+   "nombre": "Moléculas, dispersión cuántica y estructura molecular",
+   "resumen": "Rotación y vibración, enlace del H₂, y sección eficaz a baja energía.",
+   "hechos": [
+    {
+     "texto": "Born-Oppenheimer separa el movimiento de los electrones del de los núcleos.",
+     "preguntas": [
+      "2021-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un espectro molecular combina niveles electrónicos, vibracionales y rotacionales.",
+     "preguntas": [
+      "2021-102",
+      "2025-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía rotacional: E = ħ²·J(J + 1)/(2I), con I = μ·r². En O₂, del orden de 10⁻⁴ eV.",
+     "preguntas": [
+      "2015-130",
+      "2022-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la transición J = 0 → 1 del CO, a 1,15·10¹¹ Hz, sale un enlace de 0,113 nm.",
+     "preguntas": [
+      "2011-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En H₂, los dos electrones del enlace forman un singlete y la carga se concentra entre los núcleos.",
+     "preguntas": [
+      "2025-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distancia de equilibrio: se anula la derivada del potencial.",
+     "preguntas": [
+      "2019-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A baja energía, la sección eficaz es proporcional al cuadrado de la longitud de dispersión.",
+     "preguntas": [
+      "2022-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Teorema óptico: Im f(0) = k·σ_tot/(4π).",
+     "preguntas": [
+      "2019-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la aproximación de Born con Yukawa, la amplitud a θ = 0 no depende de p.",
+     "preguntas": [
+      "2022-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La matriz T diverge a la energía de un estado ligado.",
+     "preguntas": [
+      "2022-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de supercuerdas trabaja con 10 dimensiones.",
+     "preguntas": [
+      "2026-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escalas de energía",
+     "puntos": [
+      "Electrónica: eV. Vibracional: 0,1 eV. Rotacional: 10⁻³ a 10⁻⁴ eV."
+     ]
+    },
+    {
+     "titulo": "Reglas de selección",
+     "puntos": [
+      "Rotación pura: ΔJ = ±1 y molécula con momento dipolar permanente."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué separa Born-Oppenheimer?",
+     "r": "El movimiento de electrones y núcleos."
+    },
+    {
+     "p": "¿Qué energía tiene un rotor?",
+     "r": "ħ²·J(J + 1)/(2I)."
+    },
+    {
+     "p": "¿Cómo es el espín del enlace del H₂?",
+     "r": "Singlete."
+    },
+    {
+     "p": "¿Qué dice el teorema óptico?",
+     "r": "Im f(0) = k·σ_tot/(4π)."
+    },
+    {
+     "p": "¿Qué niveles moleculares están más juntos?",
+     "r": "Los rotacionales."
+    }
+   ]
+  },
+  {
+   "id": "cuantica-18",
+   "nombre": "Sólidos: redes cristalinas, bandas y superconductividad",
+   "resumen": "Redes de Bravais, defectos, electrones en metales y pares de Cooper.",
+   "hechos": [
+    {
+     "texto": "La red recíproca de una fcc es una bcc; la de una cúbica simple, otra cúbica simple.",
+     "preguntas": [
+      "2012-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fcc hay 12 vecinos próximos. El diamante solo ocupa √3·π/16 = 34 %.",
+     "preguntas": [
+      "2020-154",
+      "2024-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Átomos en los vértices y en las aristas: AB₃. En las caras y las aristas verticales: red centrada en el cuerpo.",
+     "preguntas": [
+      "2024-126",
+      "2012-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay 230 grupos espaciales. «Biclínico» no es una red de Bravais. El grupo C2 tiene 4 operaciones.",
+     "preguntas": [
+      "2024-125",
+      "2019-217",
+      "2025-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En bcc, las reflexiones con h + k + l impar se anulan: (hh1) no aparece.",
+     "preguntas": [
+      "2024-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una red plana de pentágonos necesita otro motivo, como el rombo.",
+     "preguntas": [
+      "2024-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con número impar de electrones por celda primitiva, el sólido es un metal.",
+     "preguntas": [
+      "2025-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Siempre hay 3 ramas acústicas de fonones; con 4 átomos por celda, 9 ópticas.",
+     "preguntas": [
+      "2022-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conductividad: σ ∝ 1/m*, con m* la masa efectiva.",
+     "preguntas": [
+      "2010-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Silicio y germanio tienen banda prohibida indirecta: hace falta cambiar energía y momento a la vez.",
+     "preguntas": [
+      "2019-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ocupación de Fermi-Dirac: 1/(e^((E − E_F)/kT) + 1). Con 0,1 eV por encima y 300 K, 0,02.",
+     "preguntas": [
+      "2021-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de Madelung: la principal en cristales iónicos. Centro F: vacante de ion negativo con un electrón.",
+     "preguntas": [
+      "2012-190",
+      "2024-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Par de Cooper: energía de 3,5·k·T_c. Con 4,2 K, cerca de 1,1·10⁻³ eV.",
+     "preguntas": [
+      "2015-066",
+      "2023-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto isotópico: M^k·T_c = constante.",
+     "preguntas": [
+      "2018-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unión Josephson: ν = 2eV/h. Con 0,3 μV, 145 MHz.",
+     "preguntas": [
+      "2010-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "10 iones Cr³⁺ ferromagnéticos con S = 3/2: imanación de 30 magnetones.",
+     "preguntas": [
+      "2025-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Empaquetamiento",
+     "puntos": [
+      "Cúbica simple 52 %, bcc 68 %, fcc 74 %."
+     ]
+    },
+    {
+     "titulo": "Redes",
+     "puntos": [
+      "Hay 14 redes de Bravais y 7 sistemas cristalinos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la red recíproca de una fcc?",
+     "r": "Una bcc."
+    },
+    {
+     "p": "¿Cuántos grupos espaciales hay?",
+     "r": "230."
+    },
+    {
+     "p": "¿Cuántas ramas acústicas hay?",
+     "r": "Tres."
+    },
+    {
+     "p": "¿Qué frecuencia da una unión Josephson?",
+     "r": "2eV/h."
+    },
+    {
+     "p": "¿Qué es un centro F?",
+     "r": "Una vacante de ion negativo con un electrón."
+    },
+    {
+     "p": "¿Cuántas redes de Bravais hay?",
+     "r": "14."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2011-207": "cuantica-01",
+  "2010-169": "cuantica-01",
+  "2026-106": "cuantica-01",
+  "2021-061": "cuantica-01",
+  "2011-087": "cuantica-01",
+  "2012-189": "cuantica-01",
+  "2014-145": "cuantica-01",
+  "2018-054": "cuantica-01",
+  "2013-116": "cuantica-01",
+  "2015-140": "cuantica-01",
+  "2025-076": "cuantica-01",
+  "2011-208": "cuantica-01",
+  "2014-147": "cuantica-01",
+  "2021-081": "cuantica-01",
+  "2011-215": "cuantica-01",
+  "2026-080": "cuantica-01",
+  "2021-097": "cuantica-01",
+  "2021-146": "cuantica-02",
+  "2023-096": "cuantica-02",
+  "2018-127": "cuantica-02",
+  "2026-086": "cuantica-02",
+  "2014-146": "cuantica-02",
+  "2010-165": "cuantica-02",
+  "2013-233": "cuantica-02",
+  "2026-205": "cuantica-02",
+  "2025-083": "cuantica-02",
+  "2013-156": "cuantica-02",
+  "2023-101": "cuantica-02",
+  "2024-089": "cuantica-02",
+  "2025-094": "cuantica-02",
+  "2015-155": "cuantica-02",
+  "2010-170": "cuantica-02",
+  "2020-139": "cuantica-02",
+  "2022-166": "cuantica-02",
+  "2024-172": "cuantica-02",
+  "2013-133": "cuantica-02",
+  "2025-091": "cuantica-02",
+  "2011-231": "cuantica-02",
+  "2012-257": "cuantica-03",
+  "2014-159": "cuantica-03",
+  "2012-258": "cuantica-03",
+  "2023-087": "cuantica-03",
+  "2019-141": "cuantica-03",
+  "2023-086": "cuantica-03",
+  "2021-078": "cuantica-03",
+  "2015-170": "cuantica-03",
+  "2021-077": "cuantica-03",
+  "2011-202": "cuantica-03",
+  "2020-081": "cuantica-03",
+  "2013-109": "cuantica-03",
+  "2011-209": "cuantica-03",
+  "2018-192": "cuantica-03",
+  "2024-095": "cuantica-03",
+  "2026-081": "cuantica-03",
+  "2013-137": "cuantica-03",
+  "2012-152": "cuantica-03",
+  "2022-087": "cuantica-03",
+  "2025-085": "cuantica-04",
+  "2020-136": "cuantica-04",
+  "2021-072": "cuantica-04",
+  "2018-178": "cuantica-04",
+  "2013-146": "cuantica-04",
+  "2018-146": "cuantica-04",
+  "2014-136": "cuantica-04",
+  "2011-189": "cuantica-04",
+  "2021-082": "cuantica-04",
+  "2020-125": "cuantica-04",
+  "2026-090": "cuantica-04",
+  "2024-088": "cuantica-04",
+  "2024-097": "cuantica-04",
+  "2023-078": "cuantica-04",
+  "2022-193": "cuantica-04",
+  "2014-022": "cuantica-04",
+  "2023-097": "cuantica-04",
+  "2019-159": "cuantica-05",
+  "2011-224": "cuantica-05",
+  "2024-085": "cuantica-05",
+  "2011-227": "cuantica-05",
+  "2024-078": "cuantica-05",
+  "2024-081": "cuantica-05",
+  "2022-076": "cuantica-05",
+  "2025-098": "cuantica-05",
+  "2025-087": "cuantica-05",
+  "2025-080": "cuantica-05",
+  "2013-144": "cuantica-05",
+  "2020-129": "cuantica-05",
+  "2019-158": "cuantica-05",
+  "2013-143": "cuantica-05",
+  "2026-087": "cuantica-05",
+  "2020-116": "cuantica-05",
+  "2024-093": "cuantica-05",
+  "2025-077": "cuantica-05",
+  "2025-082": "cuantica-05",
+  "2011-217": "cuantica-05",
+  "2024-094": "cuantica-05",
+  "2026-082": "cuantica-05",
+  "2023-091": "cuantica-05",
+  "2022-079": "cuantica-05",
+  "2022-078": "cuantica-05",
+  "2026-089": "cuantica-06",
+  "2019-157": "cuantica-06",
+  "2024-084": "cuantica-06",
+  "2015-164": "cuantica-06",
+  "2026-092": "cuantica-06",
+  "2021-079": "cuantica-06",
+  "2019-156": "cuantica-06",
+  "2024-086": "cuantica-06",
+  "2022-085": "cuantica-06",
+  "2025-084": "cuantica-06",
+  "2023-089": "cuantica-06",
+  "2023-182": "cuantica-06",
+  "2025-089": "cuantica-06",
+  "2023-080": "cuantica-06",
+  "2024-079": "cuantica-06",
+  "2026-088": "cuantica-06",
+  "2021-080": "cuantica-06",
+  "2026-104": "cuantica-06",
+  "2013-234": "cuantica-06",
+  "2021-070": "cuantica-06",
+  "2025-151": "cuantica-06",
+  "2012-177": "cuantica-07",
+  "2015-173": "cuantica-07",
+  "2023-090": "cuantica-07",
+  "2021-075": "cuantica-07",
+  "2023-088": "cuantica-07",
+  "2024-083": "cuantica-07",
+  "2020-087": "cuantica-07",
+  "2023-094": "cuantica-07",
+  "2012-182": "cuantica-07",
+  "2024-080": "cuantica-07",
+  "2024-082": "cuantica-07",
+  "2011-214": "cuantica-07",
+  "2023-079": "cuantica-07",
+  "2015-161": "cuantica-07",
+  "2010-203": "cuantica-07",
+  "2010-159": "cuantica-07",
+  "2023-081": "cuantica-07",
+  "2023-082": "cuantica-07",
+  "2011-228": "cuantica-07",
+  "2025-100": "cuantica-07",
+  "2022-082": "cuantica-07",
+  "2018-173": "cuantica-08",
+  "2024-091": "cuantica-08",
+  "2023-083": "cuantica-08",
+  "2012-171": "cuantica-08",
+  "2024-204": "cuantica-08",
+  "2010-223": "cuantica-08",
+  "2025-086": "cuantica-08",
+  "2022-091": "cuantica-08",
+  "2019-180": "cuantica-08",
+  "2012-166": "cuantica-08",
+  "2023-084": "cuantica-08",
+  "2026-085": "cuantica-08",
+  "2018-151": "cuantica-09",
+  "2024-111": "cuantica-09",
+  "2020-090": "cuantica-09",
+  "2022-084": "cuantica-09",
+  "2022-083": "cuantica-09",
+  "2021-084": "cuantica-09",
+  "2020-109": "cuantica-09",
+  "2010-104": "cuantica-09",
+  "2020-110": "cuantica-09",
+  "2025-092": "cuantica-09",
+  "2019-179": "cuantica-09",
+  "2025-078": "cuantica-09",
+  "2025-093": "cuantica-09",
+  "2024-077": "cuantica-09",
+  "2025-099": "cuantica-09",
+  "2025-081": "cuantica-09",
+  "2020-112": "cuantica-09",
+  "2013-157": "cuantica-09",
+  "2024-157": "cuantica-09",
+  "2026-084": "cuantica-09",
+  "2023-116": "cuantica-09",
+  "2021-099": "cuantica-09",
+  "2014-148": "cuantica-09",
+  "2022-088": "cuantica-09",
+  "2012-173": "cuantica-10",
+  "2020-115": "cuantica-10",
+  "2012-174": "cuantica-10",
+  "2021-083": "cuantica-10",
+  "2015-165": "cuantica-10",
+  "2022-081": "cuantica-10",
+  "2018-168": "cuantica-10",
+  "2024-090": "cuantica-10",
+  "2023-077": "cuantica-10",
+  "2019-162": "cuantica-10",
+  "2022-086": "cuantica-10",
+  "2023-093": "cuantica-10",
+  "2026-083": "cuantica-10",
+  "2026-094": "cuantica-10",
+  "2012-130": "cuantica-10",
+  "2020-058": "cuantica-10",
+  "2010-105": "cuantica-10",
+  "2026-119": "cuantica-10",
+  "2026-096": "cuantica-11",
+  "2018-145": "cuantica-11",
+  "2011-229": "cuantica-11",
+  "2012-184": "cuantica-11",
+  "2021-074": "cuantica-11",
+  "2019-183": "cuantica-11",
+  "2024-121": "cuantica-11",
+  "2019-160": "cuantica-11",
+  "2021-085": "cuantica-11",
+  "2023-095": "cuantica-11",
+  "2020-083": "cuantica-11",
+  "2022-077": "cuantica-11",
+  "2012-180": "cuantica-11",
+  "2023-205": "cuantica-11",
+  "2022-080": "cuantica-11",
+  "2011-216": "cuantica-11",
+  "2012-168": "cuantica-11",
+  "2024-113": "cuantica-12",
+  "2014-173": "cuantica-12",
+  "2021-096": "cuantica-12",
+  "2012-158": "cuantica-12",
+  "2015-120": "cuantica-12",
+  "2024-108": "cuantica-12",
+  "2023-106": "cuantica-12",
+  "2025-090": "cuantica-12",
+  "2014-177": "cuantica-12",
+  "2019-177": "cuantica-12",
+  "2011-192": "cuantica-12",
+  "2018-149": "cuantica-12",
+  "2015-139": "cuantica-12",
+  "2021-071": "cuantica-12",
+  "2019-142": "cuantica-12",
+  "2025-095": "cuantica-12",
+  "2013-151": "cuantica-12",
+  "2020-108": "cuantica-12",
+  "2018-152": "cuantica-12",
+  "2015-158": "cuantica-12",
+  "2023-143": "cuantica-12",
+  "2019-127": "cuantica-12",
+  "2019-155": "cuantica-12",
+  "2022-153": "cuantica-12",
+  "2025-108": "cuantica-12",
+  "2010-175": "cuantica-12",
+  "2023-102": "cuantica-12",
+  "2020-082": "cuantica-12",
+  "2024-001": "cuantica-12",
+  "2014-116": "cuantica-12",
+  "2023-103": "cuantica-12",
+  "2014-149": "cuantica-12",
+  "2011-175": "cuantica-12",
+  "2015-113": "cuantica-12",
+  "2021-101": "cuantica-12",
+  "2024-114": "cuantica-12",
+  "2025-097": "cuantica-13",
+  "2021-098": "cuantica-13",
+  "2020-085": "cuantica-13",
+  "2010-173": "cuantica-13",
+  "2023-107": "cuantica-13",
+  "2021-094": "cuantica-13",
+  "2012-078": "cuantica-13",
+  "2024-110": "cuantica-13",
+  "2010-156": "cuantica-13",
+  "2018-150": "cuantica-13",
+  "2013-228": "cuantica-13",
+  "2010-108": "cuantica-13",
+  "2020-088": "cuantica-13",
+  "2025-205": "cuantica-13",
+  "2019-134": "cuantica-13",
+  "2025-113": "cuantica-13",
+  "2012-164": "cuantica-13",
+  "2024-104": "cuantica-13",
+  "2024-087": "cuantica-13",
+  "2026-111": "cuantica-14",
+  "2025-096": "cuantica-14",
+  "2026-110": "cuantica-14",
+  "2023-111": "cuantica-14",
+  "2012-185": "cuantica-14",
+  "2026-095": "cuantica-14",
+  "2015-159": "cuantica-14",
+  "2022-075": "cuantica-14",
+  "2024-092": "cuantica-14",
+  "2014-170": "cuantica-14",
+  "2013-231": "cuantica-14",
+  "2010-174": "cuantica-15",
+  "2022-102": "cuantica-15",
+  "2022-105": "cuantica-15",
+  "2021-100": "cuantica-15",
+  "2024-107": "cuantica-15",
+  "2020-084": "cuantica-15",
+  "2024-115": "cuantica-15",
+  "2025-130": "cuantica-15",
+  "2014-184": "cuantica-15",
+  "2024-105": "cuantica-15",
+  "2020-089": "cuantica-15",
+  "2021-103": "cuantica-15",
+  "2014-168": "cuantica-15",
+  "2021-076": "cuantica-15",
+  "2026-105": "cuantica-15",
+  "2010-179": "cuantica-15",
+  "2022-094": "cuantica-15",
+  "2010-185": "cuantica-15",
+  "2011-222": "cuantica-15",
+  "2012-169": "cuantica-15",
+  "2014-135": "cuantica-15",
+  "2012-172": "cuantica-15",
+  "2023-104": "cuantica-15",
+  "2014-141": "cuantica-15",
+  "2011-230": "cuantica-15",
+  "2021-092": "cuantica-15",
+  "2022-205": "cuantica-15",
+  "2012-179": "cuantica-15",
+  "2010-120": "cuantica-15",
+  "2024-112": "cuantica-16",
+  "2025-109": "cuantica-16",
+  "2023-105": "cuantica-16",
+  "2021-093": "cuantica-16",
+  "2020-130": "cuantica-16",
+  "2015-169": "cuantica-16",
+  "2026-107": "cuantica-16",
+  "2019-125": "cuantica-16",
+  "2011-206": "cuantica-16",
+  "2024-109": "cuantica-16",
+  "2025-112": "cuantica-16",
+  "2012-167": "cuantica-16",
+  "2022-104": "cuantica-16",
+  "2025-110": "cuantica-16",
+  "2021-095": "cuantica-16",
+  "2022-096": "cuantica-16",
+  "2022-100": "cuantica-16",
+  "2022-095": "cuantica-16",
+  "2011-204": "cuantica-16",
+  "2026-109": "cuantica-16",
+  "2010-157": "cuantica-16",
+  "2021-105": "cuantica-16",
+  "2021-180": "cuantica-16",
+  "2011-179": "cuantica-16",
+  "2019-129": "cuantica-16",
+  "2013-138": "cuantica-16",
+  "2019-133": "cuantica-16",
+  "2023-110": "cuantica-16",
+  "2015-115": "cuantica-16",
+  "2012-131": "cuantica-16",
+  "2021-104": "cuantica-17",
+  "2021-102": "cuantica-17",
+  "2025-111": "cuantica-17",
+  "2015-130": "cuantica-17",
+  "2022-098": "cuantica-17",
+  "2011-226": "cuantica-17",
+  "2025-107": "cuantica-17",
+  "2019-150": "cuantica-17",
+  "2022-097": "cuantica-17",
+  "2019-152": "cuantica-17",
+  "2022-101": "cuantica-17",
+  "2022-103": "cuantica-17",
+  "2026-093": "cuantica-17",
+  "2012-192": "cuantica-18",
+  "2020-154": "cuantica-18",
+  "2024-123": "cuantica-18",
+  "2024-126": "cuantica-18",
+  "2012-193": "cuantica-18",
+  "2024-125": "cuantica-18",
+  "2019-217": "cuantica-18",
+  "2025-119": "cuantica-18",
+  "2024-120": "cuantica-18",
+  "2024-119": "cuantica-18",
+  "2025-120": "cuantica-18",
+  "2022-117": "cuantica-18",
+  "2010-140": "cuantica-18",
+  "2019-213": "cuantica-18",
+  "2021-158": "cuantica-18",
+  "2012-190": "cuantica-18",
+  "2024-124": "cuantica-18",
+  "2015-066": "cuantica-18",
+  "2023-117": "cuantica-18",
+  "2018-189": "cuantica-18",
+  "2010-127": "cuantica-18",
+  "2025-121": "cuantica-18"
+ }
+}

@@ -1,0 +1,203 @@
+@cuantica-01|Dato|Fórmula|Magnitud|Ejemplo
+a1=Longitud de onda λ; a2=Potencia de un haz; a3=Cuerpo negro clásico
+b1=1240/λ; b2=h/λ; b3=P/(hν); b4=Rayleigh-Jeans
+c1=Energía en eV; c2=Momento; c3=Fotones por segundo; c4=Catástrofe ultravioleta
+d1=248 nm: 5 eV; d2=500 nm: 1,32·10⁻²⁷ kg·m/s
+a1>b1 se convierte con 1; a1>b2 se convierte con 4; a2>b3 se divide 3; a3>b4 seguía la 5
+b1>c1 da la 1; b2>c2 da el 4; b3>c3 da los 3; b4>c4 lleva a la 5
+c1>d1 por ejemplo 1; c2>d2 por ejemplo 4
+T Extremos del visible|Energía
+r 400 nm|3,10 eV|2
+r 700 nm|1,77 eV|2
+@cuantica-02|Variable|Qué cambia|Relación|Dato
+a1=Frecuencia; a2=Intensidad; a3=Metal
+b1=Energía máxima; b2=Número de electrones; b3=Función de trabajo φ
+c1=Potencial de frenado V₀; c2=Umbral λ₀ = 1240/φ; c3=Proporción lineal
+d1=Pendiente h/e; d2=Sodio: 2,3 eV
+a1>b1 la aumenta 1; a2>b2 lo aumenta 5; a3>b3 determina la 11
+b1>c1 se mide con el 1; b3>c2 fija el 2; b2>c3 guarda una 5
+c1>d1 frente a la frecuencia tiene 4; c2>d2 por ejemplo 2,11
+b3>c1 resta al calcular 3
+T Pendientes|Frente a la frecuencia
+r Energía máxima|h|4
+r Potencial de frenado|h/e|4
+@cuantica-03|Partícula|Condición|Longitud de onda|Aplicación
+a1=Electrón acelerado; a2=Neutrón térmico; a3=Electrón de MeV
+b1=Voltaje V; b2=Temperatura T; b3=Relativista
+c1=1,226/√V nm; c2=∝ 1/√T; c3=h·c/√(T² + 2·T·m·c²)
+d1=Microscopio electrónico; d2=Difracción en cristales; d3=1,2·10⁻¹² m con 1 MeV
+a1>b1 se acelera con 3; a2>b2 se caracteriza por 4; a3>b3 es 2
+b1>c1 determina 3,13; b2>c2 determina 4; b3>c3 obliga a usar 2
+c1>d1 permite el 7; c1>d2 permite la 8; c2>d2 permite la 14; c3>d3 da 2
+T Longitudes de onda|Valor
+r Electrón de 10 eV|0,39 nm|1
+r Electrón de 1 MeV|1,2·10⁻¹² m|2
+r Neutrón a 300 K|0,15 nm|14
+@cuantica-04|Límite|Relación|Consecuencia|Ejemplo
+a1=Posición y momento; a2=Energía y tiempo; a3=Confinamiento en L
+b1=Δx·Δp ≥ ħ/2; b2=ΔE·Δt ≈ ħ; b3=Energía ∝ 1/L²
+c1=Paquete gaussiano; c2=Anchura natural Γ = ħ/τ; c3=Energía mínima no nula
+d1=Vida de 10⁻⁸ s; d2=El electrón no cae al núcleo
+a1>b1 cumplen 1; a2>b2 cumplen 3; a3>b3 obliga a una 4
+b1>c1 se iguala en el 1; b2>c2 produce la 11; b3>c3 explica la 4
+c2>d1 se estima con una 3; c3>d2 por eso 10; b1>c3 también justifica la 4
+T Confinar cuesta energía|Valor
+r Electrón en 10⁻¹⁰ m|6·10⁻¹⁹ J|5
+r Paquete gaussiano|Producto 1/2 en unidades de ħ|1
+@cuantica-05|Operador|Propiedad|Consecuencia|Ejemplo
+a1=Hermítico; a2=Unitario; a3=Idempotente; a4=Conmuta con H
+b1=Autoadjunto; b2=A⁻¹ = A⁺; b3=P² = P; b4=[A, H] = 0
+c1=Autovalores reales; c2=Autovalores 0 o 1; c3=Constante del movimiento
+d1=Hamiltoniano: b = a*; d2=L en potencial central; d3=Evolución temporal
+a1>b1 es 1; a2>b2 cumple 9; a3>b3 es un 9; a4>b4 cumple 7
+b1>c1 tiene 1; b3>c2 tiene 9; b4>c3 es 7
+c1>d1 exige en el 3; c3>d2 por ejemplo 6; b2>d3 conserva la norma y 9
+T Conmutadores que caen|Resultado
+r [x, p]|iħ|16
+r [x, pⁿ]|n·iħ·p^(n−1)|4
+r [L_i, L_j]|iħ·ε_ijk·L_k|5
+@cuantica-06|Objeto|Regla|Magnitud|Consecuencia
+a1=Estado ψ; a2=Matriz densidad ρ; a3=Transición al continuo
+b1=|⟨u|ψ⟩|²; b2=e^(−iEt/ħ); b3=Traza 1; b4=Regla de oro de Fermi
+c1=Valor medio Σ P_i·a_i; c2=Probabilidades de energía fijas; c3=ρ² = ρ; c4=(2π/ħ)·|V|²·ρ(E)
+d1=Estado puro; d2=Efecto fotoeléctrico
+a1>b1 se mide con 1; a1>b2 evoluciona con 4; a2>b3 siempre 5; a3>b4 se calcula con 8
+b1>c1 permite hallar 3; b2>c2 deja 4; b3>c3 si además 6; b4>c4 da 12
+c3>d1 define el 6; c4>d2 describe el 8
+T Pureza de un estado|Tr(ρ²)
+r Puro|1|13
+r Mezcla|Menor que 1|13
+@cuantica-07|Potencial|Solución|Energía|Consecuencia
+a1=Pozo infinito; a2=Barrera; a3=Periódico; a4=V ∝ rⁿ
+b1=√(2/L)·sen(nπx/L); b2=Efecto túnel; b3=Bloch; b4=Teorema del virial
+c1=n²·h²/(8·m·L²); c2=T ≈ e^(−2κa); c3=Bandas de energía; c4=2⟨T⟩ = n⟨V⟩
+d1=E₁ = 37,6 eV/L²; d2=n − 1 nodos
+a1>b1 tiene como estados 2; a2>b2 permite 8; a3>b3 tiene funciones de 13; a4>b4 cumple 11
+b1>c1 con energía 1; b2>c2 con transmisión 8; b3>c3 da 13; b4>c4 afirma 11
+c1>d1 para un electrón 15; b1>d2 tiene 16
+T Cambio de un pozo|Efecto en el estado
+r Repentino|No cambia en ese instante|5
+r Lento|Mantiene su número|5
+@cuantica-08|Sistema|Energía|Degeneración|Dato
+a1=Una dimensión; a2=Dos dimensiones; a3=Tres dimensiones; a4=Rotor simétrico
+b1=(n + 1/2)·ħω; b2=(N + 1)·ħω; b3=l(l + 1) y m²
+c1=Sin degeneración: n nodos; c2=N + 1; c3=(N + 1)(N + 2)/2
+d1=E₁ = 3·E₀: 6 y 18 eV; d2=3ħω: 3 estados; d3=Segundo nivel: 3
+a1>b1 tiene 1; a2>b2 tiene 2; a4>b3 depende de 8; a3>c3 tiene 10
+b1>c1 cada estado 4; b2>c2 tiene 2
+c1>d1 en el ejemplo 1; c2>d2 con 2; c3>d3 da 3
+T Oscilador isótropo|Degeneración del nivel N
+r Dos dimensiones|N + 1|2
+r Tres dimensiones|(N + 1)(N + 2)/2|10
+@cuantica-09|Momentos|Regla|Resultado|Ejemplo
+a1=L y S; a2=J e I nuclear; a3=Un solo momento l; a4=Tres espines 1/2
+b1=De |L − S| a L + S; b2=De |J − I| a J + I; b3=m de −l a l; b4=4 ⊕ 2 ⊕ 2
+c1=Número cuántico J; c2=Número cuántico F; c3=Ángulo con el eje z; c4=Paridad (−1)^l
+d1=Producto L·S; d2=Deuterio 2p: 1/2, 3/2 y 5/2; d3=l = 2: 35,3°
+a1>b1 se suman 1; a2>b2 se suman 2; a3>b3 se proyecta con 3; a4>b4 se combinan en 10
+b1>c1 da 1; b2>c2 da 2; b3>c3 fija el 4; a3>c4 tiene 6
+c1>d1 determina 7; c2>d2 en el 2; c3>d3 mínimo con 4
+T Ángulo mínimo con z|Ángulo
+r l = 2|35,3°|4
+r s = 1/2|54,7°|4
+@cuantica-10|Objeto|Propiedad|Resultado|Uso
+a1=Espín 1/2; a2=Matrices de Pauli; a3=Ecuación de Dirac; a4=Dos espines 1/2
+b1=Dimensión 2; b2=Cuadrado identidad y traza 0; b3=Anticonmutan; b4=S = 0 o S = 1
+c1=cos²(θ/2); c2=Factor g = 2; c3=Triplete simétrico; c4=Singlete antisimétrico
+d1=60°: 3/4; d2=Resonancia a 8,41 GHz
+a1>b1 tiene 1; a2>b2 cumplen 4; a3>b3 sus matrices 6; a4>b4 dan 8
+a1>c1 se mide con 2; a3>c2 predice 15; b4>c3 si vale 1, 14; b4>c4 si vale 0, 14
+c1>d1 da 2; c2>d2 fija la 10
+T Dos electrones|Espín total|Simetría
+r Triplete|1|Simétrico|14
+r Singlete|0|Antisimétrico|14
+@cuantica-11|Partícula|Simetría total|Espín|Parte espacial
+a1=Fermiones; a2=Bosones
+b1=Antisimétrica; b2=Simétrica
+c1=Singlete; c2=Triplete; c3=Entero o cero
+d1=f(x)g(y) + f(y)g(x); d2=Se separan los electrones; d3=Determinante de Slater
+a1>b1 tienen función 1; a2>b2 tienen función 1; a2>c3 tienen espín 2
+b1>c1 se logra con espín antisimétrico 4; b1>c2 se logra con espín simétrico 6; b1>d3 se escribe como 7
+c1>d1 obliga a que sea simétrica 4; c2>d2 la antisimetría hace que 12
+T Estados de una subcapa p|Número
+r p²|15|11
+r p³|20|11
+@cuantica-12|Sistema|Cambio|Radio|Energía
+a1=Hidrógeno; a2=He⁺; a3=Átomo muónico; a4=Positronio
+b1=Masa del electrón; b2=Z = 2; b3=Masa 207 veces mayor; b4=Masa reducida m/2
+c1=0,529·n²/Z Å; c2=207 veces menor
+d1=−13,6·Z²/n² eV; d2=54,4 eV; d3=2,7 keV; d4=λ duplicada
+a1>b1 usa la 9; a2>b2 tiene 1; a3>b3 tiene 7; a4>b4 tiene 8
+b1>c1 da 3; b3>c2 da un radio 7
+c1>d1 junto con la energía 1; b2>d2 da 1; c2>d3 y una energía de 7; b4>d4 da 8
+T Positronio|Espín|Fotones
+r Orto|1|Tres|10
+r Para|0|Dos|10
+@cuantica-13|Serie o regla|Nivel final|Zona|Dato
+a1=Lyman; a2=Balmer; a3=Paschen y siguientes; a4=Dipolo eléctrico
+b1=n = 1; b2=n = 2; b3=n = 3, 4 y 5; b4=Δl = ±1
+c1=Ultravioleta; c2=Visible; c3=Infrarrojo; c4=Cambia la paridad
+d1=91 nm ioniza; d2=Balmer α: 656 nm; d3=4p a 1s, 2s, 3s y 3d
+a1>b1 acaba en 2; a2>b2 acaba en 2; a3>b3 acaban en 12; a4>b4 exige 5
+b1>c1 emite en el 3; b2>c2 emite en el 2; b3>c3 emiten en el 12; b4>c4 siempre 13
+c1>d1 en el límite 3; c2>d2 como la 11; b4>d3 permite pasar de 6
+T Líneas principales|Longitud de onda
+r Lyman α|121,6 nm|11
+r Balmer α|656 nm|11
+@cuantica-14|Número cuántico|Función|Nodos o estados|Resultado
+a1=n; a2=l; a3=m
+b1=Parte radial; b2=Parte angular
+c1=n − l − 1 nodos radiales; c2=l nodos angulares; c3=2n² estados
+d1=3d: ninguno; d2=1s: máximo en a₀; d3=n = 4: 32 estados
+a1>b1 entra en la 1; a2>b1 entra en la 1; a2>b2 entra en la 11; a3>b2 da la degeneración esencial 4
+b1>c1 tiene 1; b2>c2 tiene 11; a1>c3 agrupa 3
+c1>d1 en el 1; b1>d2 en el 2; c3>d3 con 3
+T Orbital 1s|Valor
+r Radio más probable|a₀|2
+r Radio medio|3a₀/2|10
+@cuantica-15|Causa|Efecto|Depende de|Huella
+a1=Espín-órbita y relatividad; a2=Fluctuaciones del vacío; a3=Momento magnético nuclear; a4=Campo eléctrico; a5=Campo magnético
+b1=Estructura fina; b2=Efecto Lamb; b3=Estructura hiperfina; b4=Stark; b5=Zeeman
+c1=n y j; c2=2s₁/₂ y 2p₁/₂; c3=Espín nuclear; c4=|m|; c5=g·μ_B·B·m
+d1=Línea de 21 cm; d2=n = 3 en 5 niveles; d3=Paschen-Back
+a1>b1 produce 1; a2>b2 producen 4; a3>b3 produce 5; a4>b4 produce 7; a5>b5 produce 8
+b1>c1 depende de 2; b2>c2 separa 4; b3>c3 revela el 5; b4>c4 conserva la degeneración en 7; b5>c5 vale 8
+c3>d1 en hidrógeno da la 6; c4>d2 separa 7; c5>d3 si el campo es intenso 9
+T Campo magnético|Régimen
+r Débil|Zeeman|8
+r Intenso|Paschen-Back|9
+@cuantica-16|Punto de partida|Regla|Término o línea|Ejemplo
+a1=Configuración np²; a2=Subcapa a más de la mitad; a3=Hueco en la capa K
+b1=Regla de Hund: S máximo; b2=J = L + S; b3=Ley de Moseley
+c1=³P, ¹D, ¹S; c2=³P₂; c3=ν ∝ (Z − 1)²
+d1=15 estados; d2=Oxígeno; d3=Fe 193 pm, Cu 153,8 pm
+a1>b1 se ordena con la 14; a2>b2 cumple 15; a3>b3 emite rayos X según la 10
+b1>c1 ordena 4; b2>c2 da 6; b3>c3 afirma que 10
+c1>d1 suman 5; c2>d2 es el del 6; c3>d3 permite pasar de 11
+T Estados fundamentales|Término
+r Oxígeno|³P₂|6
+r Cloro|²P₃/₂|6
+@cuantica-17|Movimiento|Modelo|Energía|Dato
+a1=Electrones; a2=Vibración; a3=Rotación; a4=Dispersión a baja energía
+b1=Born-Oppenheimer; b2=Potencial con mínimo; b3=I = μ·r²; b4=Longitud de dispersión
+c1=eV; c2=0,1 eV; c3=ħ²·J(J + 1)/(2I); c4=σ ∝ a²
+d1=H₂: singlete; d2=CO: 0,113 nm; d3=Teorema óptico
+a1>b1 se separan con 1; a2>b2 oscila alrededor de la 6; a3>b3 depende de 3; a4>b4 se describe con 7
+b1>c1 sus niveles están en 12; b2>c2 tiene unos 12; b3>c3 da 3; b4>c4 da 7
+c1>d1 en el enlace del 5; c3>d2 permite hallar 4; c4>d3 se relaciona con el 8
+T Niveles moleculares|Energía
+r Electrónicos|eV|12
+r Vibracionales|0,1 eV|12
+r Rotacionales|10⁻³ a 10⁻⁴ eV|12
+@cuantica-18|Estructura|Propiedad|Magnitud|Ejemplo
+a1=Red fcc; a2=Red bcc; a3=Bandas; a4=Superconductor
+b1=12 vecinos; b2=Red recíproca una de otra; b3=Masa efectiva; b4=Pares de Cooper
+c1=Empaquetamiento 74 %; c2=h + k + l par; c3=σ ∝ 1/m*; c4=3,5·k·T_c
+d1=Si y Ge: banda indirecta; d2=Josephson: 2eV/h
+a1>b1 tiene 2; a1>b2 y la bcc son 1; a2>b2 y la fcc son 1; a3>b3 definen la 9; a4>b4 conduce con 13
+b1>c1 ocupa el 17; a2>c2 solo difracta con 5; b3>c3 fija 9; b4>c4 se unen con 13
+a3>d1 en el caso de 10; b4>d2 cruzan la unión y dan 15
+T Empaquetamiento|Ocupación
+r Cúbica simple|52 %|17
+r bcc|68 %|17
+r fcc|74 %|17
