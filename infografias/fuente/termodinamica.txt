@@ -1,0 +1,161 @@
+@termodinamica-01|Magnitud|Depende de|Expresión|Dato
+a1=Velocidad más probable; a2=Velocidad cuadrática media; a3=Velocidad del sonido; a4=Energía por molécula
+b1=Temperatura; b2=Masa molecular; b3=Grados de libertad
+c1=√(2kT/m); c2=√(3kT/m); c3=√(γRT/M); c4=kT/2 por grado
+d1=Nitrógeno a 300 K: 420 m/s; d2=H₂, la más rápida; d3=H₂: 5 y H₂O: 6
+a1>b1 crece con 2; a2>b1 crece con 1; a3>b1 crece con 6; a4>b3 crece con 4; a2>b2 baja con 1,3
+a1>c1 vale 2; a2>c2 vale 1; a3>c3 vale 6; b3>c4 cada uno aporta 4
+c1>d1 da 2; b2>d2 por eso es 3; b3>d3 son 5
+T Grados de libertad|Número
+r He|3|5
+r H₂|5|5
+r H₂O|6|5
+@termodinamica-02|Concepto|Depende de|Fórmula|Consecuencia
+a1=Recorrido libre medio; a2=Difusión; a3=Número de Knudsen
+b1=Diámetro d y densidad n; b2=Tiempo t; b3=Tamaño L
+c1=1/(√2·π·d²·n); c2=⟨x²⟩ = 2Dt; c3=λ/L
+d1=Probabilidad 1/e; d2=9 días: 3 veces más; d3=Equilibrio local
+a1>b1 baja con 1; a2>b2 avanza con 5; a3>b3 compara λ con 6
+b1>c1 entran en 1; b2>c2 entra en 4; b3>c3 entra en 6
+c1>d1 superarlo tiene 2; c2>d2 en el 5; c3>d3 si es pequeño hay 6
+T Desplazamiento cuadrático medio|Valor
+r Una dimensión|2Dt|4
+r Dos dimensiones|4Dt|9
+r Tres dimensiones|6Dt|9
+@termodinamica-03|Temperatura del cuerpo|Ley|Magnitud|Ejemplo
+a1=Cuerpo negro; a2=Cuerpo real; a3=Gas de fotones
+b1=Wien; b2=Stefan-Boltzmann; b3=Kirchhoff; b4=Potencial químico nulo
+c1=λ_max ∝ 1/T; c2=Potencia ∝ T⁴; c3=Emisividad = absortividad; c4=Número ∝ T³
+d1=Fondo cósmico: 1 mm; d2=T por 3: 81 veces; d3=Presión u/3
+a1>b1 cumple 1; a1>b2 cumple 3; a2>b3 cumple 5; a3>b4 tiene 8
+b1>c1 dice que 1; b2>c2 dice que 3; b3>c3 dice que 5; b4>c4 y su 8
+c1>d1 con 2,7 K da 1; c2>d2 si 3; a3>d3 ejerce 12
+T Gas de fotones|Potencia de T
+r Número de fotones|T³|8
+r Densidad de energía|T⁴|8
+r Entropía|T³|9
+@termodinamica-04|Gas|Ecuación|Parámetro|Uso
+a1=Ideal; a2=Real; a3=Mezcla
+b1=PV = nRT; b2=(P + an²/V²)(V − nb) = nRT; b3=Suma de presiones parciales
+c1=T en kelvin; c2=a: atracción; c3=b: volumen propio
+d1=Globo; d2=Punto crítico V_c = 3b; d3=Termómetro de gas; d4=Humedad relativa
+a1>b1 cumple 1; a2>b2 cumple 8; a3>b3 cumple 2
+b1>c1 exige 1; b2>c2 incluye 14; b2>c3 incluye 14
+c1>d1 las densidades del 4; c1>d3 se mide con 5; c3>d2 fija el 9; b3>d4 define la 7
+T Punto crítico de Van der Waals|Valor
+r Volumen|3b|9
+r Presión|a/(27b²)|9
+@termodinamica-05|Gas o proceso|Condición|Relación|Resultado
+a1=Gas ideal; a2=Monoatómico; a3=Diatómico; a4=Adiabático
+b1=U depende de T; b2=C_v = 3R/2; b3=C_v = 5R/2; b4=Sin calor
+c1=C_p − C_v = R; c2=ΔU = n·C_v·ΔT; c3=ΔU igual al trabajo
+d1=γ = 7/5; d2=Más calor a presión constante
+a1>b1 en él 2; a2>b2 tiene 5; a3>b3 tiene 4; a4>b4 ocurre 9
+b1>c2 siempre vale 2; b1>c1 lleva a 3; b4>c3 cumple 9
+b3>d1 da 4; c1>d2 implica 3,6
+T Calores molares|C_v|C_p
+r Diatómico|5R/2|7R/2|4
+r Monoatómico|3R/2|5R/2|3,5
+@termodinamica-06|Proceso|Se conserva|Relación|Consecuencia
+a1=Isotermo; a2=Adiabático reversible; a3=Expansión libre; a4=Joule-Thomson
+b1=Temperatura; b2=PV^γ; b3=Entalpía
+c1=W = nRT·ln(V₂/V₁); c2=Pendiente γ veces mayor; c3=Presión como 1/V
+d1=Final más frío; d2=Aumenta la entropía; d3=Licuar gases
+a1>b1 mantiene la 1; a2>b2 mantiene 2; a3>b1 en gas ideal mantiene la 6; a4>b3 mantiene la 8
+b1>c1 trabaja 1; b2>c2 tiene 12; b1>c3 en la expansión libre 6
+c2>d1 por eso acaba 3; c3>d2 y además 6; c1>d3 primero comprime, para 11
+T Exponente politrópico|Proceso
+r 0|Isobara|13
+r 1|Isoterma|13
+r γ|Adiabática|13
+@termodinamica-07|Situación|Regla|Cálculo|Resultado
+a1=Gas ideal; a2=Sistema aislado; a3=Ciclo; a4=Microestados W
+b1=Función de estado; b2=Segundo principio; b3=S = k·ln W
+c1=C_v·ln(T₂/T₁) + R·ln(V₂/V₁); c2=∮dQ/T ≤ 0; c3=ΔS = Q/T
+d1=R·ln 2 al duplicar V; d2=No disminuye; d3=ΔS = 0
+a1>b1 su entropía es 15; a2>b2 obedece al 3; a3>b1 al ser la entropía 5,15; a4>b3 cumple 9
+b1>c1 se calcula con 1; b2>c2 se expresa con 16; b1>c3 a T constante 7
+c1>d1 da 2; b2>d2 la entropía 3; a3>d3 el sistema tiene 5
+T Proceso|ΔS del gas
+r Adiabático reversible|0|6
+r Expansión libre al doble|R·ln 2 por mol|2
+@termodinamica-08|Máquina|Ciclo o función|Eficiencia|Dato
+a1=Motor; a2=Refrigerador; a3=Bomba de calor
+b1=Carnot; b2=Otto; b3=Extrae calor del foco frío; b4=Calienta el foco caliente
+c1=1 − T_f/T_c; c2=1 − r^(1−γ); c3=T_f/(T_c − T_f); c4=T_c/(T_c − T_f)
+d1=Rectángulo en T-S; d2=Puede superar 1; d3=De 6 a 40 °C: 9,2
+a1>b1 ideal sigue el ciclo de 1,6; a1>b2 de gasolina sigue el ciclo 7; a2>b3 sirve porque 3; a3>b4 sirve porque 4
+b1>c1 rinde 1; b2>c2 rinde 12; b3>c3 vale 3; b4>c4 vale 4
+b1>d1 dibuja un 6; c3>d2 es normal, 3; c4>d3 da 4
+T Ciclos|Procesos
+r Otto|Dos isócoras y dos adiabáticas|7
+r Diesel|Dos adiabáticas, isobara e isócora|7
+r Stirling|Dos isotermas y dos isócoras|8
+@termodinamica-09|Potencial|Variables|Diferencial|Mínimo en equilibrio
+a1=Energía interna U; a2=Entalpía H; a3=Helmholtz F; a4=Gibbs G
+b1=S y V; b2=S y P; b3=T y V; b4=T y P
+c1=T·dS − P·dV; c2=T·dS + V·dP; c3=−S·dT − P·dV; c4=V·dP − S·dT
+d1=A T y V constantes; d2=A T y P constantes
+a1>b1 depende de 1; a2>b2 depende de 1; a3>b3 depende de 1; a4>b4 depende de 1
+b1>c1 cambia como 14; b2>c2 cambia como 14; b3>c3 cambia como 14; b4>c4 cambia como 6
+c3>d1 es mínimo 4; c4>d2 no cambia 5
+T Definiciones|Expresión
+r H|U + PV|13
+r F|U − TS|13
+r G|H − TS|13
+@termodinamica-10|Transición|Condición|Ley|Ejemplo
+a1=Primer orden; a2=Segundo orden; a3=Tres fases juntas
+b1=Igual potencial químico; b2=Sin calor latente; b3=Punto triple
+c1=Clausius-Clapeyron; c2=Salto en C_p; c3=c + 2 − f = 0
+d1=Agua a 2 atm: 121 °C; d2=273,16 K; d3=Fusión del agua con pendiente negativa
+a1>b1 ocurre con 2; a2>b2 ocurre 10; a3>b3 coexisten en el 1
+b1>c1 lleva a 3; b2>c2 pero hay 10; b3>c3 tiene 1
+c1>d1 integrada da 4; c1>d3 explica 7; c3>d2 fija en el agua 12
+T Calores latentes|Relación
+r Sublimación|Fusión + vaporización|6
+r Fusión|T·ΔS|8
+@termodinamica-11|Fuente de energía|Balance|Destino|Dato
+a1=Cuerpo caliente; a2=Caída; a3=Resistencia eléctrica
+b1=Σ m·c·ΔT = 0; b2=m·g·h = m·c·ΔT; b3=Potencia por tiempo
+c1=Calentar: m·c·ΔT; c2=Cambiar de fase: m·L
+d1=Agua: 4,18 J/(g·K); d2=427 m por grado; d3=Fusión 334 J/g; d4=Vaporización 2260 J/g
+a1>b1 se mezcla con 1; a2>b2 cumple 3; a3>b3 aporta 4
+b1>c1 sirve para 1,2; b3>c1 sirve para 4; b3>c2 también para 2
+b2>d2 necesita 3; c1>d1 usa 11; c2>d3 usa 11; c2>d4 usa 11
+T Agua|Calor
+r Fusión|334 J/g|11
+r Vaporización|2260 J/g|11
+@termodinamica-12|Mecanismo|Depende de|Ley|Aplicación
+a1=Conducción; a2=Convección; a3=Dilatación
+b1=Conductividad k; b2=Movimiento del aire; b3=Coeficiente α
+c1=k·A·ΔT/L; c2=h·A·ΔT; c3=ΔL = α·L·ΔT; c4=Wiedemann-Franz
+d1=Ventana; d2=Abanico; d3=β = 3α; d4=Hueco que crece
+a1>b1 depende de la 1; a2>b2 necesita 6; a3>b3 se mide con 8
+b1>c1 entra en 1; b1>c4 en metales cumple 7; b2>c2 da 6; b3>c3 da 8
+c1>d1 calcula la pérdida de una pared 1; c2>d2 explica el 6; c3>d3 en volumen 8; c3>d4 también 9
+T Resistencias térmicas|Se suman
+r En serie|Directamente|13
+r En paralelo|Los inversos|13
+@termodinamica-13|Partículas|Estadística|Rasgo a 0 K|Ejemplo
+a1=Fermiones; a2=Bosones; a3=Clásicas
+b1=Fermi-Dirac; b2=Bose-Einstein; b3=Maxwell-Boltzmann
+c1=Presión ∝ (N/V)^(5/3); c2=Presión nula; c3=Superficie de Fermi
+d1=Cobre: 81 700 K; d2=Magnones; d3=2 partículas en 2 niveles: 4
+a1>b1 siguen 5,17; a2>b2 siguen 17; a3>b3 siguen 17
+b1>c1 mantiene 8; b2>c2 tiene 8; b1>c3 llena hasta la 7
+c3>d1 en metales, como 6; b2>d2 describe los 9; b3>d3 cuenta 10
+T Dos partículas en dos niveles|Estados
+r Clásicas|4|10
+r Bosones|3|10
+r Fermiones|1|10
+@termodinamica-14|Sistema|Modelo o ley|Dependencia con T|Matiz
+a1=Red cristalina; a2=Electrones; a3=Superconductor; a4=Material magnético
+b1=Dulong-Petit; b2=Debye; b3=Gas de Fermi; b4=Curie
+c1=3R constante; c2=T³; c3=Lineal en T; c4=e^(−Δ/kT); c5=1/T
+d1=Relación ω = v·k; d2=Temperatura de Curie
+a1>b1 a T alta cumple 1; a1>b2 a T baja cumple 2; a2>b3 aportan la parte 4; a3>c4 cambia el término lineal por 5; a4>b4 si es paramagnético 8
+b1>c1 predice 1; b2>c2 predice 2; b3>c3 da un término 4; b4>c5 da una susceptibilidad 8
+c2>d1 se basa en la 3; c5>d2 vale por encima de la 9
+T Calor específico a baja temperatura|Término
+r Electrones|αT|4
+r Red|βT³|4

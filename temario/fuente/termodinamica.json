@@ -1,0 +1,2348 @@
+{
+ "asig": "termodinamica",
+ "temas": [
+  {
+   "id": "termodinamica-01",
+   "nombre": "Teoría cinética: velocidades moleculares",
+   "resumen": "Velocidad cuadrática media, más probable y media, y energía por grado de libertad.",
+   "hechos": [
+    {
+     "texto": "Velocidad cuadrática media: √(3kT/m) = √(3RT/M) = √(3P/ρ).",
+     "preguntas": [
+      "2010-054",
+      "2022-111",
+      "2026-203",
+      "2013-073",
+      "2025-046",
+      "2013-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad más probable: √(2kT/m). Nitrógeno a 300 K, 420 m/s.",
+     "preguntas": [
+      "2019-080",
+      "2020-043",
+      "2015-065",
+      "2024-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual temperatura, la molécula más ligera es la más rápida: H₂.",
+     "preguntas": [
+      "2023-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada grado de libertad aporta kT/2. La energía de traslación por molécula solo depende de T.",
+     "preguntas": [
+      "2023-113",
+      "2021-033",
+      "2014-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Grados de libertad: He, 3; H₂, 5; H₂O, 6.",
+     "preguntas": [
+      "2023-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad del sonido: √(γRT/M), proporcional a √T. De 0 a 273 °C se multiplica por √2.",
+     "preguntas": [
+      "2026-027",
+      "2022-023",
+      "2019-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El teorema del virial aplicado al gas ideal da PV = NkT.",
+     "preguntas": [
+      "2025-117",
+      "2012-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Movimiento browniano: la respuesta oficial dice que la energía depende del tamaño de la partícula. La teoría da 3kT/2, sin dependencia del tamaño.",
+     "preguntas": [
+      "2014-005"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden de velocidades",
+     "puntos": [
+      "Más probable < media < cuadrática media: √2, √(8/π) y √3, en unidades de √(kT/m)."
+     ]
+    },
+    {
+     "titulo": "Datos",
+     "puntos": [
+      "A 300 K, kT = 0,026 eV y 3kT/2 = 0,039 eV.",
+      "Duplicar la velocidad cuadrática media exige multiplicar T por 4."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la velocidad cuadrática media?",
+     "r": "√(3RT/M)."
+    },
+    {
+     "p": "¿Cuál es la más probable?",
+     "r": "√(2RT/M)."
+    },
+    {
+     "p": "¿Cuánta energía aporta cada grado de libertad?",
+     "r": "kT/2."
+    },
+    {
+     "p": "¿Cuántos grados de libertad tiene el H₂ a temperatura ambiente?",
+     "r": "Cinco."
+    },
+    {
+     "p": "¿Cuánto vale kT a 300 K?",
+     "r": "0,026 eV."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-02",
+   "nombre": "Recorrido libre medio y difusión",
+   "resumen": "Choques entre moléculas, coeficiente de difusión y leyes de transporte.",
+   "hechos": [
+    {
+     "texto": "Recorrido libre medio: λ = 1/(√2·π·d²·n) = kT/(√2·π·d²·P). Con radio r, d = 2r.",
+     "preguntas": [
+      "2018-076",
+      "2011-126",
+      "2012-046",
+      "2026-114",
+      "2015-063",
+      "2012-064",
+      "2014-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Probabilidad de recorrer más que λ sin chocar: 1/e.",
+     "preguntas": [
+      "2018-083",
+      "2025-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A presión constante, el tiempo entre choques crece como √T, porque λ ∝ T y v ∝ √T. La respuesta oficial da 1/√T.",
+     "preguntas": [
+      "2013-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Difusión: ⟨x²⟩ = 2Dt. D se mide en m²/s.",
+     "preguntas": [
+      "2013-055",
+      "2015-026",
+      "2010-041",
+      "2011-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia crece como √t: en 9 días se recorre 3 veces lo de un día.",
+     "preguntas": [
+      "2014-076",
+      "2021-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Número de Knudsen: λ/L. Si es mucho menor que 1, hay equilibrio local.",
+     "preguntas": [
+      "2024-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad de moléculas a 10⁻⁷ bar: unas 2,7·10¹² por cm³.",
+     "preguntas": [
+      "2012-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ley de Fick",
+     "puntos": [
+      "El flujo de partículas es J = −D·∂n/∂x."
+     ]
+    },
+    {
+     "titulo": "Tres dimensiones",
+     "puntos": [
+      "⟨r²⟩ = 6Dt en tres dimensiones y 4Dt en dos.",
+      "Einstein: D = kT/(6πηr) para una esfera en un líquido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el recorrido libre medio?",
+     "r": "1/(√2·π·d²·n)."
+    },
+    {
+     "p": "¿Con qué probabilidad supera una molécula su recorrido libre medio?",
+     "r": "1/e."
+    },
+    {
+     "p": "¿Cómo crece la distancia de difusión?",
+     "r": "Como √t."
+    },
+    {
+     "p": "¿Qué unidades tiene D?",
+     "r": "m²/s."
+    },
+    {
+     "p": "¿Qué dice la ley de Fick?",
+     "r": "J = −D·∂n/∂x."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-03",
+   "nombre": "Radiación del cuerpo negro",
+   "resumen": "Wien, Stefan-Boltzmann, Planck y gas de fotones.",
+   "hechos": [
+    {
+     "texto": "Wien: λ_max·T = 2,898·10⁻³ m·K. Fondo cósmico, 2,7 K: cerca de 1 mm.",
+     "preguntas": [
+      "2010-087",
+      "2012-256",
+      "2019-126",
+      "2014-077",
+      "2010-095",
+      "2014-066",
+      "2026-047",
+      "2019-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frecuencia del máximo crece linealmente con T.",
+     "preguntas": [
+      "2015-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stefan-Boltzmann: P = ε·σ·A·T⁴. Si T se triplica, la potencia se multiplica por 81.",
+     "preguntas": [
+      "2010-077",
+      "2020-042",
+      "2014-086",
+      "2026-048",
+      "2012-057",
+      "2023-115",
+      "2021-030",
+      "2013-077",
+      "2026-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la potencia se cuadruplica, T crece en √2 y λ_max baja en √2.",
+     "preguntas": [
+      "2023-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kirchhoff: emisividad igual a absortividad.",
+     "preguntas": [
+      "2022-044",
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Integrar la ley de Planck da Stefan-Boltzmann. La densidad espectral es proporcional a 1/c³.",
+     "preguntas": [
+      "2024-056",
+      "2024-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Temperatura del Sol a partir del flujo en la Tierra: unos 5000-6000 K.",
+     "preguntas": [
+      "2013-075",
+      "2026-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gas de fotones: potencial químico nulo, número ∝ T³ y energía ∝ T⁴.",
+     "preguntas": [
+      "2024-116",
+      "2022-106",
+      "2026-113",
+      "2019-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entropía de la radiación: S = 4aT³V/3. En una expansión isoentrópica, rT es constante: al doblar el radio, la densidad de energía baja 16 veces.",
+     "preguntas": [
+      "2014-085",
+      "2010-062",
+      "2011-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre dos placas: calor ∝ T₁⁴ − T₂⁴. Con ΔT pequeño, es proporcional a ΔT.",
+     "preguntas": [
+      "2011-095",
+      "2018-079",
+      "2011-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fondo cósmico está a unos 3 K y no tiene origen local.",
+     "preguntas": [
+      "2022-197",
+      "2019-198"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Presión de la radiación",
+     "puntos": [
+      "P = u/3, con u la densidad de energía."
+     ]
+    },
+    {
+     "titulo": "Datos",
+     "puntos": [
+      "σ = 5,67·10⁻⁸ W/(m²·K⁴). Un cuerpo negro a 300 K emite 459 W/m².",
+      "El cuerpo humano emite sobre todo cerca de 9,4 μm, en el infrarrojo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice la ley de Wien?",
+     "r": "λ_max·T = 2,898·10⁻³ m·K."
+    },
+    {
+     "p": "¿Cómo depende la potencia radiada de T?",
+     "r": "Con T⁴."
+    },
+    {
+     "p": "¿Qué potencial químico tienen los fotones?",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Cómo se relacionan emisividad y absortividad?",
+     "r": "Son iguales."
+    },
+    {
+     "p": "¿Dónde emite más el fondo cósmico?",
+     "r": "En microondas, cerca de 1 mm."
+    },
+    {
+     "p": "¿Qué presión ejerce la radiación?",
+     "r": "Un tercio de su densidad de energía."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-04",
+   "nombre": "Gases ideales: ecuación de estado",
+   "resumen": "Cálculos con PV = nRT, mezclas, globos y termómetros.",
+   "hechos": [
+    {
+     "texto": "PV = nRT, con T en kelvin.",
+     "preguntas": [
+      "2018-064",
+      "2015-078",
+      "2014-088",
+      "2010-055",
+      "2026-201",
+      "2018-075",
+      "2014-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mezcla de gases: la presión total es la suma de las parciales.",
+     "preguntas": [
+      "2021-035",
+      "2010-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Avogadro: a igual presión, volumen y temperatura, igual número de moles. Falta la temperatura en el enunciado falso.",
+     "preguntas": [
+      "2012-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Globo: carga = (ρ_fuera − ρ_dentro)·V.",
+     "preguntas": [
+      "2015-046",
+      "2018-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Termómetro de gas a volumen constante: T es lineal con P. Entre 760 y 1160 mmHg, 1000 mmHg son 60 °C.",
+     "preguntas": [
+      "2015-069",
+      "2024-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Burbuja isoterma: P₁V₁ = P₂V₂. Desde 15 m, 2 mm³ pasan a 4,9.",
+     "preguntas": [
+      "2012-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Humedad relativa = presión de vapor/presión saturante. De 10 a 25 °C, el 50 % pasa al 24,2 %.",
+     "preguntas": [
+      "2010-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Van der Waals: (P + an²/V²)(V − nb) = nRT. A baja presión tiende al gas ideal.",
+     "preguntas": [
+      "2012-063",
+      "2019-078",
+      "2011-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Punto crítico de Van der Waals: V_c = 3b, T_c = 8a/(27Rb), P_c = a/(27b²).",
+     "preguntas": [
+      "2014-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con solo el volumen propio b, (∂S/∂P)_T = −nR/P.",
+     "preguntas": [
+      "2020-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "T(°F) = (9/5)·T(°C) + 32.",
+     "preguntas": [
+      "2011-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitrógeno es líquido entre 63,3 y 77,4 K a presión atmosférica.",
+     "preguntas": [
+      "2025-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Constantes",
+     "puntos": [
+      "R = 8,314 J/(mol·K) = 0,082 atm·l/(mol·K)."
+     ]
+    },
+    {
+     "titulo": "Términos de Van der Waals",
+     "puntos": [
+      "a representa la atracción entre moléculas; b, su volumen propio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué representa b en Van der Waals?",
+     "r": "El volumen propio de las moléculas."
+    },
+    {
+     "p": "¿Cuándo es ideal un gas real?",
+     "r": "A baja presión."
+    },
+    {
+     "p": "¿Cuál es el volumen crítico de Van der Waals?",
+     "r": "3b."
+    },
+    {
+     "p": "¿Cómo se pasa de °C a °F?",
+     "r": "Por 9/5 y se suman 32."
+    },
+    {
+     "p": "¿Cómo se calcula la carga de un globo?",
+     "r": "Diferencia de densidades por volumen."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-05",
+   "nombre": "Primer principio y calores específicos",
+   "resumen": "Balance de energía, C_p, C_v y procesos a volumen o a presión constante.",
+   "hechos": [
+    {
+     "texto": "ΔU = Q + W: suma algebraica de las energías intercambiadas.",
+     "preguntas": [
+      "2019-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un gas ideal, U solo depende de T: ΔU = n·C_v·ΔT, aunque el proceso sea isobárico.",
+     "preguntas": [
+      "2023-037",
+      "2015-077",
+      "2020-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "C_p − C_v = R en un gas ideal. Con c_v = 740 J/(kg·K) y M = 28, c_p es 1,04·10³.",
+     "preguntas": [
+      "2014-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gas diatómico: C_v = 5R/2, C_p = 7R/2, γ = 7/5. Es falso que C_p sea 5R/2.",
+     "preguntas": [
+      "2024-041",
+      "2013-070",
+      "2014-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Monoatómico: C_v = 3R/2 = 12,5 J/(mol·K). Con 7 grados de libertad, 7/3 veces más. Su γ no cambia con T.",
+     "preguntas": [
+      "2012-045",
+      "2015-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor es mayor a presión constante que a volumen constante.",
+     "preguntas": [
+      "2010-070",
+      "2023-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Isócoro: ΔH = ΔU + V·ΔP. Con 150 J, 0,3 l y 1 atm más: 180,4 J.",
+     "preguntas": [
+      "2010-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vaporización: ΔU = L − P·ΔV. Un mol de agua: 37,6 kJ.",
+     "preguntas": [
+      "2013-065",
+      "2012-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un proceso adiabático, ΔU depende solo del trabajo. Si el sistema trabaja, U disminuye.",
+     "preguntas": [
+      "2010-069",
+      "2011-123",
+      "2011-108",
+      "2024-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un sistema no puede ser a la vez adiabático e isócoro y cambiar de estado de forma reversible, porque dU = 0.",
+     "preguntas": [
+      "2013-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Van der Waals, u = cT − a/V.",
+     "preguntas": [
+      "2014-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía interna de un líquido depende de T y V.",
+     "preguntas": [
+      "2011-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía interna específica es intensiva. También lo son el índice de refracción y la tensión superficial; la longitud es extensiva.",
+     "preguntas": [
+      "2026-042",
+      "2024-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "C_p − C_v = T·V·β²/κ_T en cualquier sustancia.",
+     "preguntas": [
+      "2011-110",
+      "2026-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción con ΔH positivo: endotérmica.",
+     "preguntas": [
+      "2023-036"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Signos",
+     "puntos": [
+      "W es positivo cuando se hace sobre el sistema: W = −∫P·dV."
+     ]
+    },
+    {
+     "titulo": "Mayer general",
+     "puntos": [
+      "El agua a 4 °C tiene β = 0; allí C_p = C_v."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué depende la energía interna de un gas ideal?",
+     "r": "Solo de la temperatura."
+    },
+    {
+     "p": "¿Qué dice la relación de Mayer?",
+     "r": "C_p − C_v = R."
+    },
+    {
+     "p": "¿Cuánto vale γ en un gas diatómico?",
+     "r": "7/5."
+    },
+    {
+     "p": "¿Qué signo tiene ΔH en una reacción endotérmica?",
+     "r": "Positivo."
+    },
+    {
+     "p": "¿Qué relación hay entre ΔH y ΔU en un proceso isócoro?",
+     "r": "ΔH = ΔU + V·ΔP."
+    },
+    {
+     "p": "¿Dónde coinciden C_p y C_v en el agua?",
+     "r": "A 4 °C."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-06",
+   "nombre": "Procesos isotermos, adiabáticos y politrópicos",
+   "resumen": "Trabajo, temperatura final y comparación de curvas.",
+   "hechos": [
+    {
+     "texto": "Isotermo: W = nRT·ln(V₂/V₁), igual al calor absorbido.",
+     "preguntas": [
+      "2022-033",
+      "2014-087",
+      "2010-075",
+      "2013-067",
+      "2015-073",
+      "2010-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Adiabático reversible: PV^γ, TV^(γ−1) y T^γ/P^(γ−1) son constantes.",
+     "preguntas": [
+      "2012-050",
+      "2014-090",
+      "2015-068",
+      "2010-066",
+      "2011-115",
+      "2013-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una expansión adiabática reversible acaba a menor presión y temperatura que la isoterma hasta el mismo volumen.",
+     "preguntas": [
+      "2025-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Politrópico: PVⁿ constante. W = (P₂V₂ − P₁V₁)/(1 − n).",
+     "preguntas": [
+      "2019-068",
+      "2015-071",
+      "2025-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un proceso adiabático puede ser reversible o irreversible.",
+     "preguntas": [
+      "2025-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Expansión contra el vacío: T no cambia, la presión se reduce como 1/V y la entropía aumenta.",
+     "preguntas": [
+      "2013-062",
+      "2012-052",
+      "2022-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Expansión adiabática irreversible contra presión constante: el gas trabaja menos y acaba con otro volumen.",
+     "preguntas": [
+      "2018-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Joule-Thomson: la entalpía no cambia. En un gas ideal tampoco cambia la temperatura.",
+     "preguntas": [
+      "2022-032",
+      "2024-047",
+      "2020-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coeficiente (∂U/∂V)_T de Van der Waals: a/V².",
+     "preguntas": [
+      "2014-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "γ se mide con la vibración de una bola en un tubo: γ = 4π²·m·V/(A²·P·T²).",
+     "preguntas": [
+      "2012-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para licuar un gas: compresión isoterma y después expansión adiabática.",
+     "preguntas": [
+      "2013-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pendientes en el diagrama PV",
+     "puntos": [
+      "La pendiente de la adiabática es γ veces la de la isoterma."
+     ]
+    },
+    {
+     "titulo": "Casos de la politrópica",
+     "puntos": [
+      "n = 0 isobara; n = 1 isoterma; n = γ adiabática; n infinito isócora."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el trabajo isotermo?",
+     "r": "nRT·ln(V₂/V₁)."
+    },
+    {
+     "p": "¿Qué es constante en una adiabática reversible?",
+     "r": "PV^γ."
+    },
+    {
+     "p": "¿Qué se conserva en Joule-Thomson?",
+     "r": "La entalpía."
+    },
+    {
+     "p": "¿Cambia T en la expansión libre de un gas ideal?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué curva es más empinada en PV?",
+     "r": "La adiabática."
+    },
+    {
+     "p": "¿Qué exponente politrópico tiene la isoterma?",
+     "r": "1."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-07",
+   "nombre": "Entropía y segundo principio",
+   "resumen": "Cálculo de ΔS en gases, mezclas y cambios de fase, y enunciados del segundo principio.",
+   "hechos": [
+    {
+     "texto": "Gas ideal: ΔS = n·C_v·ln(T₂/T₁) + n·R·ln(V₂/V₁).",
+     "preguntas": [
+      "2023-038",
+      "2024-037",
+      "2014-072",
+      "2018-062",
+      "2021-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Duplicar el volumen a T constante: ΔS = R·ln 2 = 5,76 J/(mol·K), también en la expansión libre.",
+     "preguntas": [
+      "2011-101",
+      "2021-034",
+      "2018-070",
+      "2014-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un sistema aislado, la energía se conserva y la entropía no puede disminuir.",
+     "preguntas": [
+      "2019-069",
+      "2026-034",
+      "2026-041",
+      "2026-037",
+      "2015-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El segundo principio impide un rendimiento del 100 %.",
+     "preguntas": [
+      "2020-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un ciclo, la entropía del sistema no cambia.",
+     "preguntas": [
+      "2011-098",
+      "2011-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Adiabático reversible: ΔS = 0.",
+     "preguntas": [
+      "2011-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calor a temperatura constante: ΔS = Q/T. Una resistencia de 100 Ω con 10 A durante 300 s a 300 K: 10⁴ J/K.",
+     "preguntas": [
+      "2013-079",
+      "2018-067",
+      "2019-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Teorema de Gibbs: la entropía de una mezcla de gases ideales es la suma de las parciales. Al mezclar, la entropía aumenta.",
+     "preguntas": [
+      "2011-117",
+      "2010-073",
+      "2023-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Boltzmann: S = k·ln W. Si W crece de forma exponencial con la energía, S es lineal.",
+     "preguntas": [
+      "2014-078",
+      "2018-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mezclar agua a distintas temperaturas: ΔS = Σ m·c·ln(T_f/T_i).",
+     "preguntas": [
+      "2011-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mezcla de hielo y agua: la entropía específica es la media ponderada, con salto L/T.",
+     "preguntas": [
+      "2024-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tercer principio: cerca de 0 K las capacidades caloríficas tienden a 0 y ΔS no depende de los parámetros.",
+     "preguntas": [
+      "2011-097",
+      "2011-114",
+      "2010-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cero absoluto es la temperatura en la que una isoterma es también adiabática.",
+     "preguntas": [
+      "2013-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De (∂V/∂T)_P se obtiene ΔS al comprimir: ΔS = −∫(∂V/∂T)_P·dP. En un imán, (∂S/∂H)_T = (∂M/∂T)_H.",
+     "preguntas": [
+      "2019-065",
+      "2025-042"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reversible e irreversible",
+     "puntos": [
+      "La entropía es función de estado: se calcula por un camino reversible entre los mismos estados."
+     ]
+    },
+    {
+     "titulo": "Desigualdad de Clausius",
+     "puntos": [
+      "∮dQ/T ≤ 0; vale 0 si el ciclo es reversible."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto cambia la entropía al duplicar el volumen a T constante?",
+     "r": "R·ln 2 por mol."
+    },
+    {
+     "p": "¿Qué le pasa a la entropía de un sistema aislado?",
+     "r": "No puede disminuir."
+    },
+    {
+     "p": "¿Cuál es la fórmula de Boltzmann?",
+     "r": "S = k·ln W."
+    },
+    {
+     "p": "¿Cuánto cambia la entropía del sistema en un ciclo?",
+     "r": "Nada."
+    },
+    {
+     "p": "¿Qué dice el tercer principio de las capacidades caloríficas?",
+     "r": "Tienden a 0 al acercarse a 0 K."
+    },
+    {
+     "p": "¿Cuánto vale ∮dQ/T en un ciclo reversible?",
+     "r": "0."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-08",
+   "nombre": "Máquinas térmicas y refrigeradores",
+   "resumen": "Rendimiento de Carnot, eficiencia de refrigeradores y bombas de calor, y ciclos.",
+   "hechos": [
+    {
+     "texto": "Rendimiento: η = W/Q_c = 1 − T_f/T_c en Carnot.",
+     "preguntas": [
+      "2014-069",
+      "2012-055",
+      "2011-121",
+      "2026-206",
+      "2019-079",
+      "2018-071",
+      "2010-057",
+      "2022-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rendimiento de Carnot no depende de la sustancia: gas ideal y real dan lo mismo.",
+     "preguntas": [
+      "2010-067",
+      "2012-053",
+      "2019-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Refrigerador: eficiencia = Q_f/W = T_f/(T_c − T_f). Puede superar 1.",
+     "preguntas": [
+      "2010-068",
+      "2020-039",
+      "2023-044",
+      "2010-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bomba de calor: T_c/(T_c − T_f). De 6 a 40 °C, 9,2.",
+     "preguntas": [
+      "2019-077",
+      "2015-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cambiar un foco: se recalcula con las nuevas temperaturas. De 30 a 50 % con el foco frío a 0 °C, +156 K en el caliente.",
+     "preguntas": [
+      "2010-063",
+      "2013-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carnot: dos isotermas y dos adiabáticas; en el diagrama T-S es un rectángulo. No tiene isobaras.",
+     "preguntas": [
+      "2013-069",
+      "2018-072",
+      "2019-063",
+      "2025-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Otto: dos isócoras y dos adiabáticas. Diesel: dos adiabáticas, una isobara y una isócora.",
+     "preguntas": [
+      "2023-040",
+      "2019-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stirling: dos isotermas y dos isócoras; cuatro procesos reversibles.",
+     "preguntas": [
+      "2025-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con varios focos, ΣQ/T = 0 si es reversible.",
+     "preguntas": [
+      "2014-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trabajo mínimo para congelar agua: se suma el de enfriar, m·c·[T_c·ln(T_i/T_f) − ΔT], y el de solidificar, m·L·(T_c/T_f − 1).",
+     "preguntas": [
+      "2026-049",
+      "2012-059",
+      "2011-116",
+      "2022-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una fuente de trabajo reversible tiene tiempos de relajación cortos.",
+     "preguntas": [
+      "2020-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rendimiento de Otto",
+     "puntos": [
+      "η = 1 − r^(1−γ), con r la relación de compresión."
+     ]
+    },
+    {
+     "titulo": "Relación entre eficiencias",
+     "puntos": [
+      "Eficiencia de la bomba de calor = eficiencia del refrigerador + 1.",
+      "Ninguna máquina supera a la de Carnot entre los mismos focos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el rendimiento de Carnot?",
+     "r": "1 − T_f/T_c."
+    },
+    {
+     "p": "¿Qué forma tiene Carnot en el diagrama T-S?",
+     "r": "Un rectángulo."
+    },
+    {
+     "p": "¿Puede la eficiencia de un refrigerador superar 1?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Qué procesos tiene el ciclo Otto?",
+     "r": "Dos isócoras y dos adiabáticas."
+    },
+    {
+     "p": "¿Qué relación hay entre bomba de calor y refrigerador?",
+     "r": "La eficiencia de la bomba es la del refrigerador más 1."
+    },
+    {
+     "p": "¿Qué ciclo tiene una isobara?",
+     "r": "El Diesel."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-09",
+   "nombre": "Potenciales termodinámicos",
+   "resumen": "Variables naturales, relaciones de Maxwell, coeficientes y condiciones de equilibrio.",
+   "hechos": [
+    {
+     "texto": "Variables naturales: U(S,V), H(S,P), F(T,V), G(T,P).",
+     "preguntas": [
+      "2022-035",
+      "2010-074",
+      "2014-082",
+      "2024-043",
+      "2020-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Relaciones de Maxwell: por ejemplo, (∂T/∂V)_S = −(∂P/∂S)_V.",
+     "preguntas": [
+      "2024-038",
+      "2014-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "(∂S/∂G)_P = −C_p/(T·S).",
+     "preguntas": [
+      "2022-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A T y V constantes, un proceso irreversible disminuye F. En contacto con un foco, el equilibrio minimiza F.",
+     "preguntas": [
+      "2011-094",
+      "2026-038",
+      "2011-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A T y P constantes, en equilibrio G no cambia.",
+     "preguntas": [
+      "2012-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "dG = V·dP − S·dT. En un líquido incomprimible, ΔG = V·ΔP; en un gas ideal isotermo, ΔG = nRT·ln(P₂/P₁).",
+     "preguntas": [
+      "2014-073",
+      "2012-065",
+      "2018-068",
+      "2021-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Compresibilidad isoterma: κ = −(1/V)·(∂V/∂P)_T. En la adiabática, κ_S = 1/(ρ·v²).",
+     "preguntas": [
+      "2024-042",
+      "2018-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Equilibrio entre sistemas: igual T si la pared es diaterma; igual potencial químico si pasan partículas.",
+     "preguntas": [
+      "2024-202",
+      "2020-051",
+      "2026-112",
+      "2011-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De dV se obtiene la ecuación de estado por integración.",
+     "preguntas": [
+      "2022-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De una expresión de U(S,V) o u(T) se deduce γ con C_v = du/dT.",
+     "preguntas": [
+      "2015-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión osmótica: π·V = nRT. Trabajo de desalinizar: π·V.",
+     "preguntas": [
+      "2010-043",
+      "2010-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Constante de equilibrio: se calcula con las presiones parciales.",
+     "preguntas": [
+      "2025-202"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definiciones",
+     "puntos": [
+      "H = U + PV; F = U − TS; G = H − TS."
+     ]
+    },
+    {
+     "titulo": "Diferenciales",
+     "puntos": [
+      "dU = T·dS − P·dV; dH = T·dS + V·dP; dF = −S·dT − P·dV."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué variables naturales tiene G?",
+     "r": "T y P."
+    },
+    {
+     "p": "¿Qué potencial es mínimo a T y V constantes?",
+     "r": "F, el de Helmholtz."
+    },
+    {
+     "p": "¿Qué potencial es mínimo a T y P constantes?",
+     "r": "G, el de Gibbs."
+    },
+    {
+     "p": "¿Cuánto vale dG?",
+     "r": "V·dP − S·dT."
+    },
+    {
+     "p": "¿Qué se iguala si pasan partículas?",
+     "r": "El potencial químico."
+    },
+    {
+     "p": "¿Cómo se define F?",
+     "r": "U − TS."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-10",
+   "nombre": "Cambios de fase",
+   "resumen": "Diagrama PT, Clausius-Clapeyron, regla de las fases y calores latentes.",
+   "hechos": [
+    {
+     "texto": "Regla de Gibbs: grados de libertad = c + 2 − f. En el punto triple del agua, 0.",
+     "preguntas": [
+      "2023-202",
+      "2026-039",
+      "2026-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el equilibrio entre fases se igualan los potenciales químicos.",
+     "preguntas": [
+      "2025-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clausius-Clapeyron: dP/dT = L/(T·ΔV). Da la pendiente de una transición de primer orden.",
+     "preguntas": [
+      "2025-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ln(P₂/P₁) = −(L/R)·(1/T₂ − 1/T₁). El agua hierve a 121 °C con 2 atm.",
+     "preguntas": [
+      "2024-048",
+      "2023-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una transición de primer orden, la derivada primera de G es discontinua.",
+     "preguntas": [
+      "2011-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calor de sublimación = fusión + vaporización.",
+     "preguntas": [
+      "2012-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las curvas de vaporización y sublimación tienen pendiente positiva; la de fusión puede ser negativa, como en el agua.",
+     "preguntas": [
+      "2014-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calor latente de fusión = T·ΔS.",
+     "preguntas": [
+      "2020-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tendencia a evaporarse se mide, según la respuesta oficial, con la tensión superficial; lo habitual es usar la presión de vapor.",
+     "preguntas": [
+      "2024-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Segundo orden",
+     "puntos": [
+      "En una transición de segundo orden cambian de golpe C_p, β y κ, y no hay calor latente."
+     ]
+    },
+    {
+     "titulo": "Punto crítico",
+     "puntos": [
+      "En el punto crítico desaparece la diferencia entre líquido y gas.",
+      "Puntos del agua: triple a 273,16 K y 611 Pa; crítico a 647 K."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice la regla de las fases?",
+     "r": "c + 2 − f."
+    },
+    {
+     "p": "¿Cuántos grados de libertad tiene un punto triple?",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Qué se iguala en el equilibrio entre fases?",
+     "r": "El potencial químico."
+    },
+    {
+     "p": "¿Qué curva del agua tiene pendiente negativa?",
+     "r": "La de fusión."
+    },
+    {
+     "p": "¿A qué temperatura hierve el agua a 2 atm?",
+     "r": "A 121 °C."
+    },
+    {
+     "p": "¿Hay calor latente en segundo orden?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-11",
+   "nombre": "Calorimetría y balances de energía",
+   "resumen": "Mezclas, cambios de fase y conversión de trabajo en calor.",
+   "hechos": [
+    {
+     "texto": "Mezcla: Σ m·c·ΔT = 0. Un bloque de hierro en mucha agua apenas la calienta.",
+     "preguntas": [
+      "2018-065",
+      "2026-043",
+      "2013-076",
+      "2023-043",
+      "2022-038",
+      "2014-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Q = m·c·ΔT y Q = m·L. De hielo a −10 °C a vapor a 110 °C, 0,25 kg: 0,77 MJ.",
+     "preguntas": [
+      "2020-041",
+      "2019-072",
+      "2018-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Caída de altura h: m·g·h = m·c·ΔT. Para 1 °C hacen falta 427 m, u 852 m si solo se aprovecha la mitad.",
+     "preguntas": [
+      "2026-040",
+      "2014-071",
+      "2018-069",
+      "2012-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tiempo de calentamiento = energía/potencia.",
+     "preguntas": [
+      "2012-062",
+      "2024-035",
+      "2022-042",
+      "2011-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía cinética que pasa a calor en una bala: se compara con m·c·ΔT.",
+     "preguntas": [
+      "2019-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rendimiento muscular: trabajo útil entre energía consumida, cerca del 10 % en el escalador.",
+     "preguntas": [
+      "2019-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual calor, ΔT es inversamente proporcional a m·c. En equilibrio, todos los cuerpos tienen igual T.",
+     "preguntas": [
+      "2023-046",
+      "2023-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calor específico del agua es mínimo a 35 °C.",
+     "preguntas": [
+      "2012-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía eléctrica de un rayo: Q·V. Con el 1 % se evapora savia.",
+     "preguntas": [
+      "2011-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vecinos con calefacción: el calor pasa a la habitación que no la tiene.",
+     "preguntas": [
+      "2021-177"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos del agua",
+     "puntos": [
+      "c = 4,18 J/(g·K); hielo, 2,1. Fusión 334 J/g (80 cal/g). Vaporización 2260 J/g (540 cal/g)."
+     ]
+    },
+    {
+     "titulo": "Conversión",
+     "puntos": [
+      "1 cal = 4,18 J. 1 kWh = 3,6 MJ. 1 CV = 735 W."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto calor funde 1 g de hielo?",
+     "r": "334 J."
+    },
+    {
+     "p": "¿Cuánto calor evapora 1 g de agua a 100 °C?",
+     "r": "2260 J."
+    },
+    {
+     "p": "¿Qué altura calienta el agua 1 °C al caer?",
+     "r": "427 m."
+    },
+    {
+     "p": "¿Cuántos julios son 1 kWh?",
+     "r": "3,6 MJ."
+    },
+    {
+     "p": "¿Cuándo es mínimo el calor específico del agua?",
+     "r": "A 35 °C."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-12",
+   "nombre": "Transmisión de calor y dilatación",
+   "resumen": "Conducción, convección, radiación en personas y dilatación térmica.",
+   "hechos": [
+    {
+     "texto": "Conducción: P = k·A·ΔT/L. La conductividad se mide en W/(m·K).",
+     "preguntas": [
+      "2011-112",
+      "2019-070",
+      "2019-061",
+      "2022-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos cilindros con igual flujo: k·A es igual. Con doble diámetro, conductividad 4 veces menor.",
+     "preguntas": [
+      "2010-072",
+      "2022-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un tubo, el flujo radial es proporcional a T₁ − T₂ y a 1/ln(r₂/r₁).",
+     "preguntas": [
+      "2011-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ecuación del calor: ∂T/∂t es proporcional al laplaciano de T.",
+     "preguntas": [
+      "2013-066",
+      "2023-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fourier vectorial: q = −k·∇T.",
+     "preguntas": [
+      "2018-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Convección: P = h·A·ΔT. El abanico renueva la capa de aire caliente.",
+     "preguntas": [
+      "2015-074",
+      "2011-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Wiedemann-Franz: el cociente entre conductividad térmica y eléctrica es proporcional a T.",
+     "preguntas": [
+      "2025-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dilatación lineal: α = ΔL/(L·ΔT). La de volumen es β = 3α.",
+     "preguntas": [
+      "2022-202",
+      "2026-046",
+      "2020-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hueco de una esfera se dilata como si estuviera lleno.",
+     "preguntas": [
+      "2018-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Líquido en un recipiente: ΔV = V·β·ΔT. A volumen constante, ΔP = β·ΔT/κ.",
+     "preguntas": [
+      "2015-024",
+      "2010-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Expansión adiabática de un líquido: ΔT = T·β·ΔP/(ρ·c_p). El mercurio se enfría 0,26 °C.",
+     "preguntas": [
+      "2018-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Seebeck y Peltier: α = π/T.",
+     "preguntas": [
+      "2011-125"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Resistencia térmica",
+     "puntos": [
+      "R = L/(k·A). En serie se suman; en paralelo se suman los inversos."
+     ]
+    },
+    {
+     "titulo": "Estado estacionario",
+     "puntos": [
+      "En una varilla con extremos a temperatura fija, T acaba siendo lineal con x."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la ley de conducción?",
+     "r": "P = k·A·ΔT/L."
+    },
+    {
+     "p": "¿Qué relación hay entre β y α?",
+     "r": "β = 3α."
+    },
+    {
+     "p": "¿Qué le pasa a un hueco al calentar?",
+     "r": "Se dilata."
+    },
+    {
+     "p": "¿Qué dice Wiedemann-Franz?",
+     "r": "El cociente de conductividades térmica y eléctrica es proporcional a T."
+    },
+    {
+     "p": "¿Cómo se combinan resistencias térmicas en serie?",
+     "r": "Se suman."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-13",
+   "nombre": "Física estadística: colectividades y estadísticas cuánticas",
+   "resumen": "Función de partición, ocupación, gas de Fermi y condensación.",
+   "hechos": [
+    {
+     "texto": "Colectividades: canónica, T fija; macrocanónica, intercambia energía y partículas.",
+     "preguntas": [
+      "2022-108",
+      "2010-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "⟨E⟩ = −∂(ln Z)/∂β. Las fluctuaciones de energía crecen con C_v.",
+     "preguntas": [
+      "2024-117",
+      "2025-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos estados: ocupación con el factor de Boltzmann y la degeneración.",
+     "preguntas": [
+      "2025-116",
+      "2013-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espín en un campo: Z = 2·cosh(μB/kT). Oscilador: suma de e^(−(n + 1/2)ħω/kT).",
+     "preguntas": [
+      "2012-103",
+      "2019-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fermi-Dirac: en E = E_F, la ocupación es 1/2. A 3kT por encima, 4,74 %.",
+     "preguntas": [
+      "2012-191",
+      "2022-107",
+      "2019-203",
+      "2024-208",
+      "2018-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de Fermi en metales: unos 5 eV, o decenas de miles de kelvin. Cobre: 81 700 K.",
+     "preguntas": [
+      "2022-114",
+      "2010-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A 0 K, la superficie de Fermi separa estados ocupados y vacíos. La velocidad de Fermi es proporcional a h.",
+     "preguntas": [
+      "2025-123",
+      "2021-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión a 0 K: fermiones, ∝ (N/V)^(5/3); bosones, nula.",
+     "preguntas": [
+      "2013-060",
+      "2018-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los magnones son bosones. La condensación de Bose-Einstein ocurre en el espacio de momentos.",
+     "preguntas": [
+      "2023-123",
+      "2023-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contar estados de 2 partículas en 2 niveles: clásicas 4, bosones 3, fermiones 1.",
+     "preguntas": [
+      "2012-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Todas las moléculas en una mitad: 2^(−N). Reparto exacto a la mitad: √(2/(πN)).",
+     "preguntas": [
+      "2019-225",
+      "2023-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vacantes de Schottky: (N + n)!/(n!·N!).",
+     "preguntas": [
+      "2020-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un macroestado se define con pocas variables macroscópicas, no con muchas microscópicas.",
+     "preguntas": [
+      "2021-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stirling: ln(10⁸!) = 1,74·10⁹.",
+     "preguntas": [
+      "2011-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Líquido a 0 K: se minimiza la energía por partícula. Con a·n² + b·n³, la densidad es −a/(2b).",
+     "preguntas": [
+      "2022-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entropía de Kolmogorov: pérdida de información por unidad de tiempo.",
+     "preguntas": [
+      "2020-046"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tres estadísticas",
+     "puntos": [
+      "Ocupación media: 1/(e^((E − μ)/kT) + a), con a = 1 en Fermi-Dirac, −1 en Bose-Einstein y 0 en Maxwell-Boltzmann."
+     ]
+    },
+    {
+     "titulo": "Gas de Fermi",
+     "puntos": [
+      "Energía media a 0 K: 3E_F/5."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la ocupación en el nivel de Fermi?",
+     "r": "1/2."
+    },
+    {
+     "p": "¿Qué colectividad intercambia partículas?",
+     "r": "La macrocanónica."
+    },
+    {
+     "p": "¿Qué presión tiene un gas de bosones a 0 K?",
+     "r": "Nula."
+    },
+    {
+     "p": "¿Cuánto vale la energía media de un gas de Fermi a 0 K?",
+     "r": "3E_F/5."
+    },
+    {
+     "p": "¿Cómo se obtiene ⟨E⟩ de Z?",
+     "r": "−∂(ln Z)/∂β."
+    },
+    {
+     "p": "¿Cuántos estados tienen 2 fermiones en 2 niveles?",
+     "r": "Uno."
+    }
+   ]
+  },
+  {
+   "id": "termodinamica-14",
+   "nombre": "Sólidos: calor específico y magnetismo",
+   "resumen": "Dulong-Petit, Debye, contribución electrónica y leyes de Curie.",
+   "hechos": [
+    {
+     "texto": "Dulong-Petit: C_v = 3R a temperatura alta.",
+     "preguntas": [
+      "2026-121",
+      "2019-062",
+      "2014-091",
+      "2014-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Debye a baja temperatura: C_v ∝ T³.",
+     "preguntas": [
+      "2023-124",
+      "2010-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Modelo de Debye: relación lineal ω = v·k. Temperatura de Debye: h·ν_D/k.",
+     "preguntas": [
+      "2023-118",
+      "2022-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un metal frío, C = αT + βT³: electrones y red. Muy cerca de 0 K gana la parte lineal.",
+     "preguntas": [
+      "2025-118",
+      "2019-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un superconductor, el término lineal se cambia por uno exponencial, e^(−Δ/kT).",
+     "preguntas": [
+      "2023-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto isotópico: √M·T_c = constante. La longitud de coherencia es del orden de ħ·v_F/(k·T_c).",
+     "preguntas": [
+      "2011-232",
+      "2012-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Romper un par de Cooper del mercurio exige fotones de microondas.",
+     "preguntas": [
+      "2013-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paramagnetismo, ley de Curie: susceptibilidad ∝ 1/T, y M = C·H/T.",
+     "preguntas": [
+      "2023-119",
+      "2015-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al superar la temperatura de Curie, un ferromagnético pasa a paramagnético. Cerca de T_c, χ ∝ (T − T_c)^(−γ).",
+     "preguntas": [
+      "2026-115",
+      "2021-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Red recíproca de una cúbica simple: lado 2π/a. Empaquetamiento bcc: 0,68.",
+     "preguntas": [
+      "2025-122",
+      "2021-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vértices, centro y caras de un cubo: compuesto ABC₃.",
+     "preguntas": [
+      "2023-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Red de Bravais: conjunto infinito de puntos obtenidos por traslaciones. La intensidad de las reflexiones da la posición de los átomos.",
+     "preguntas": [
+      "2026-120",
+      "2025-124"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Einstein y Debye",
+     "puntos": [
+      "Einstein supone una sola frecuencia y cae de forma exponencial; falla a temperatura muy baja."
+     ]
+    },
+    {
+     "titulo": "Magnetismo",
+     "puntos": [
+      "Diamagnetismo: susceptibilidad negativa y casi independiente de T."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale C_v según Dulong-Petit?",
+     "r": "3R."
+    },
+    {
+     "p": "¿Cómo depende C_v de T en Debye a baja temperatura?",
+     "r": "Como T³."
+    },
+    {
+     "p": "¿Qué parte del calor específico de un metal es lineal?",
+     "r": "La electrónica."
+    },
+    {
+     "p": "¿Qué dice la ley de Curie?",
+     "r": "La susceptibilidad es proporcional a 1/T."
+    },
+    {
+     "p": "¿Qué ocurre por encima de la temperatura de Curie?",
+     "r": "El ferromagnético pasa a paramagnético."
+    },
+    {
+     "p": "¿Qué lado tiene la red recíproca de una cúbica simple?",
+     "r": "2π/a."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2010-054": "termodinamica-01",
+  "2022-111": "termodinamica-01",
+  "2026-203": "termodinamica-01",
+  "2013-073": "termodinamica-01",
+  "2025-046": "termodinamica-01",
+  "2013-059": "termodinamica-01",
+  "2019-080": "termodinamica-01",
+  "2020-043": "termodinamica-01",
+  "2015-065": "termodinamica-01",
+  "2024-118": "termodinamica-01",
+  "2023-109": "termodinamica-01",
+  "2023-113": "termodinamica-01",
+  "2021-033": "termodinamica-01",
+  "2014-093": "termodinamica-01",
+  "2023-034": "termodinamica-01",
+  "2026-027": "termodinamica-01",
+  "2022-023": "termodinamica-01",
+  "2019-076": "termodinamica-01",
+  "2025-117": "termodinamica-01",
+  "2012-252": "termodinamica-01",
+  "2014-005": "termodinamica-01",
+  "2018-076": "termodinamica-02",
+  "2011-126": "termodinamica-02",
+  "2012-046": "termodinamica-02",
+  "2026-114": "termodinamica-02",
+  "2015-063": "termodinamica-02",
+  "2012-064": "termodinamica-02",
+  "2014-074": "termodinamica-02",
+  "2018-083": "termodinamica-02",
+  "2025-115": "termodinamica-02",
+  "2013-071": "termodinamica-02",
+  "2013-055": "termodinamica-02",
+  "2015-026": "termodinamica-02",
+  "2010-041": "termodinamica-02",
+  "2011-065": "termodinamica-02",
+  "2014-076": "termodinamica-02",
+  "2021-032": "termodinamica-02",
+  "2024-025": "termodinamica-02",
+  "2012-058": "termodinamica-02",
+  "2010-087": "termodinamica-03",
+  "2012-256": "termodinamica-03",
+  "2019-126": "termodinamica-03",
+  "2014-077": "termodinamica-03",
+  "2010-095": "termodinamica-03",
+  "2014-066": "termodinamica-03",
+  "2026-047": "termodinamica-03",
+  "2019-194": "termodinamica-03",
+  "2015-162": "termodinamica-03",
+  "2010-077": "termodinamica-03",
+  "2020-042": "termodinamica-03",
+  "2014-086": "termodinamica-03",
+  "2026-048": "termodinamica-03",
+  "2012-057": "termodinamica-03",
+  "2023-115": "termodinamica-03",
+  "2021-030": "termodinamica-03",
+  "2013-077": "termodinamica-03",
+  "2026-007": "termodinamica-03",
+  "2023-033": "termodinamica-03",
+  "2022-044": "termodinamica-03",
+  "2024-046": "termodinamica-03",
+  "2024-056": "termodinamica-03",
+  "2024-096": "termodinamica-03",
+  "2013-075": "termodinamica-03",
+  "2026-050": "termodinamica-03",
+  "2024-116": "termodinamica-03",
+  "2022-106": "termodinamica-03",
+  "2026-113": "termodinamica-03",
+  "2019-073": "termodinamica-03",
+  "2014-085": "termodinamica-03",
+  "2010-062": "termodinamica-03",
+  "2011-113": "termodinamica-03",
+  "2011-095": "termodinamica-03",
+  "2018-079": "termodinamica-03",
+  "2011-105": "termodinamica-03",
+  "2022-197": "termodinamica-03",
+  "2019-198": "termodinamica-03",
+  "2018-064": "termodinamica-04",
+  "2015-078": "termodinamica-04",
+  "2014-088": "termodinamica-04",
+  "2010-055": "termodinamica-04",
+  "2026-201": "termodinamica-04",
+  "2018-075": "termodinamica-04",
+  "2014-089": "termodinamica-04",
+  "2021-035": "termodinamica-04",
+  "2010-044": "termodinamica-04",
+  "2012-066": "termodinamica-04",
+  "2015-046": "termodinamica-04",
+  "2018-061": "termodinamica-04",
+  "2015-069": "termodinamica-04",
+  "2024-040": "termodinamica-04",
+  "2012-060": "termodinamica-04",
+  "2010-034": "termodinamica-04",
+  "2012-063": "termodinamica-04",
+  "2019-078": "termodinamica-04",
+  "2011-111": "termodinamica-04",
+  "2014-070": "termodinamica-04",
+  "2020-050": "termodinamica-04",
+  "2011-120": "termodinamica-04",
+  "2025-043": "termodinamica-04",
+  "2019-064": "termodinamica-05",
+  "2023-037": "termodinamica-05",
+  "2015-077": "termodinamica-05",
+  "2020-038": "termodinamica-05",
+  "2014-068": "termodinamica-05",
+  "2024-041": "termodinamica-05",
+  "2013-070": "termodinamica-05",
+  "2014-067": "termodinamica-05",
+  "2012-045": "termodinamica-05",
+  "2015-070": "termodinamica-05",
+  "2010-070": "termodinamica-05",
+  "2023-045": "termodinamica-05",
+  "2010-059": "termodinamica-05",
+  "2013-065": "termodinamica-05",
+  "2012-056": "termodinamica-05",
+  "2010-069": "termodinamica-05",
+  "2011-123": "termodinamica-05",
+  "2011-108": "termodinamica-05",
+  "2024-039": "termodinamica-05",
+  "2013-056": "termodinamica-05",
+  "2014-084": "termodinamica-05",
+  "2011-124": "termodinamica-05",
+  "2026-042": "termodinamica-05",
+  "2024-005": "termodinamica-05",
+  "2011-110": "termodinamica-05",
+  "2026-044": "termodinamica-05",
+  "2023-036": "termodinamica-05",
+  "2022-033": "termodinamica-06",
+  "2014-087": "termodinamica-06",
+  "2010-075": "termodinamica-06",
+  "2013-067": "termodinamica-06",
+  "2015-073": "termodinamica-06",
+  "2010-065": "termodinamica-06",
+  "2012-050": "termodinamica-06",
+  "2014-090": "termodinamica-06",
+  "2015-068": "termodinamica-06",
+  "2010-066": "termodinamica-06",
+  "2011-115": "termodinamica-06",
+  "2013-078": "termodinamica-06",
+  "2025-039": "termodinamica-06",
+  "2019-068": "termodinamica-06",
+  "2015-071": "termodinamica-06",
+  "2025-040": "termodinamica-06",
+  "2025-048": "termodinamica-06",
+  "2013-062": "termodinamica-06",
+  "2012-052": "termodinamica-06",
+  "2022-036": "termodinamica-06",
+  "2018-074": "termodinamica-06",
+  "2022-032": "termodinamica-06",
+  "2024-047": "termodinamica-06",
+  "2020-049": "termodinamica-06",
+  "2014-083": "termodinamica-06",
+  "2012-049": "termodinamica-06",
+  "2013-057": "termodinamica-06",
+  "2023-038": "termodinamica-07",
+  "2024-037": "termodinamica-07",
+  "2014-072": "termodinamica-07",
+  "2018-062": "termodinamica-07",
+  "2021-036": "termodinamica-07",
+  "2011-101": "termodinamica-07",
+  "2021-034": "termodinamica-07",
+  "2018-070": "termodinamica-07",
+  "2014-080": "termodinamica-07",
+  "2019-069": "termodinamica-07",
+  "2026-034": "termodinamica-07",
+  "2026-041": "termodinamica-07",
+  "2026-037": "termodinamica-07",
+  "2015-075": "termodinamica-07",
+  "2020-047": "termodinamica-07",
+  "2011-098": "termodinamica-07",
+  "2011-100": "termodinamica-07",
+  "2011-103": "termodinamica-07",
+  "2013-079": "termodinamica-07",
+  "2018-067": "termodinamica-07",
+  "2019-067": "termodinamica-07",
+  "2011-117": "termodinamica-07",
+  "2010-073": "termodinamica-07",
+  "2023-039": "termodinamica-07",
+  "2014-078": "termodinamica-07",
+  "2018-082": "termodinamica-07",
+  "2011-099": "termodinamica-07",
+  "2024-045": "termodinamica-07",
+  "2011-097": "termodinamica-07",
+  "2011-114": "termodinamica-07",
+  "2010-064": "termodinamica-07",
+  "2013-061": "termodinamica-07",
+  "2019-065": "termodinamica-07",
+  "2025-042": "termodinamica-07",
+  "2014-069": "termodinamica-08",
+  "2012-055": "termodinamica-08",
+  "2011-121": "termodinamica-08",
+  "2026-206": "termodinamica-08",
+  "2019-079": "termodinamica-08",
+  "2018-071": "termodinamica-08",
+  "2010-057": "termodinamica-08",
+  "2022-041": "termodinamica-08",
+  "2010-067": "termodinamica-08",
+  "2012-053": "termodinamica-08",
+  "2019-075": "termodinamica-08",
+  "2010-068": "termodinamica-08",
+  "2020-039": "termodinamica-08",
+  "2023-044": "termodinamica-08",
+  "2010-058": "termodinamica-08",
+  "2019-077": "termodinamica-08",
+  "2015-067": "termodinamica-08",
+  "2010-063": "termodinamica-08",
+  "2013-063": "termodinamica-08",
+  "2013-069": "termodinamica-08",
+  "2018-072": "termodinamica-08",
+  "2019-063": "termodinamica-08",
+  "2025-044": "termodinamica-08",
+  "2023-040": "termodinamica-08",
+  "2019-074": "termodinamica-08",
+  "2025-041": "termodinamica-08",
+  "2014-081": "termodinamica-08",
+  "2026-049": "termodinamica-08",
+  "2012-059": "termodinamica-08",
+  "2011-116": "termodinamica-08",
+  "2022-034": "termodinamica-08",
+  "2020-045": "termodinamica-08",
+  "2022-035": "termodinamica-09",
+  "2010-074": "termodinamica-09",
+  "2014-082": "termodinamica-09",
+  "2024-043": "termodinamica-09",
+  "2020-037": "termodinamica-09",
+  "2024-038": "termodinamica-09",
+  "2014-092": "termodinamica-09",
+  "2022-040": "termodinamica-09",
+  "2011-094": "termodinamica-09",
+  "2026-038": "termodinamica-09",
+  "2011-107": "termodinamica-09",
+  "2012-061": "termodinamica-09",
+  "2014-073": "termodinamica-09",
+  "2012-065": "termodinamica-09",
+  "2018-068": "termodinamica-09",
+  "2021-031": "termodinamica-09",
+  "2024-042": "termodinamica-09",
+  "2018-063": "termodinamica-09",
+  "2024-202": "termodinamica-09",
+  "2020-051": "termodinamica-09",
+  "2026-112": "termodinamica-09",
+  "2011-096": "termodinamica-09",
+  "2022-043": "termodinamica-09",
+  "2015-064": "termodinamica-09",
+  "2010-043": "termodinamica-09",
+  "2010-046": "termodinamica-09",
+  "2025-202": "termodinamica-09",
+  "2023-202": "termodinamica-10",
+  "2026-039": "termodinamica-10",
+  "2026-035": "termodinamica-10",
+  "2025-047": "termodinamica-10",
+  "2025-045": "termodinamica-10",
+  "2024-048": "termodinamica-10",
+  "2023-041": "termodinamica-10",
+  "2011-102": "termodinamica-10",
+  "2012-051": "termodinamica-10",
+  "2014-064": "termodinamica-10",
+  "2020-044": "termodinamica-10",
+  "2024-014": "termodinamica-10",
+  "2018-065": "termodinamica-11",
+  "2026-043": "termodinamica-11",
+  "2013-076": "termodinamica-11",
+  "2023-043": "termodinamica-11",
+  "2022-038": "termodinamica-11",
+  "2014-075": "termodinamica-11",
+  "2020-041": "termodinamica-11",
+  "2019-072": "termodinamica-11",
+  "2018-066": "termodinamica-11",
+  "2026-040": "termodinamica-11",
+  "2014-071": "termodinamica-11",
+  "2018-069": "termodinamica-11",
+  "2012-067": "termodinamica-11",
+  "2012-062": "termodinamica-11",
+  "2024-035": "termodinamica-11",
+  "2022-042": "termodinamica-11",
+  "2011-104": "termodinamica-11",
+  "2019-011": "termodinamica-11",
+  "2019-025": "termodinamica-11",
+  "2023-046": "termodinamica-11",
+  "2023-042": "termodinamica-11",
+  "2012-048": "termodinamica-11",
+  "2011-130": "termodinamica-11",
+  "2021-177": "termodinamica-11",
+  "2011-112": "termodinamica-12",
+  "2019-070": "termodinamica-12",
+  "2019-061": "termodinamica-12",
+  "2022-039": "termodinamica-12",
+  "2010-072": "termodinamica-12",
+  "2022-037": "termodinamica-12",
+  "2011-119": "termodinamica-12",
+  "2013-066": "termodinamica-12",
+  "2023-035": "termodinamica-12",
+  "2018-078": "termodinamica-12",
+  "2015-074": "termodinamica-12",
+  "2011-109": "termodinamica-12",
+  "2025-125": "termodinamica-12",
+  "2022-202": "termodinamica-12",
+  "2026-046": "termodinamica-12",
+  "2020-040": "termodinamica-12",
+  "2018-077": "termodinamica-12",
+  "2015-024": "termodinamica-12",
+  "2010-076": "termodinamica-12",
+  "2018-073": "termodinamica-12",
+  "2011-125": "termodinamica-12",
+  "2022-108": "termodinamica-13",
+  "2010-224": "termodinamica-13",
+  "2024-117": "termodinamica-13",
+  "2025-038": "termodinamica-13",
+  "2025-116": "termodinamica-13",
+  "2013-074": "termodinamica-13",
+  "2012-103": "termodinamica-13",
+  "2019-218": "termodinamica-13",
+  "2012-191": "termodinamica-13",
+  "2022-107": "termodinamica-13",
+  "2019-203": "termodinamica-13",
+  "2024-208": "termodinamica-13",
+  "2018-081": "termodinamica-13",
+  "2022-114": "termodinamica-13",
+  "2010-056": "termodinamica-13",
+  "2025-123": "termodinamica-13",
+  "2021-109": "termodinamica-13",
+  "2013-060": "termodinamica-13",
+  "2018-179": "termodinamica-13",
+  "2023-123": "termodinamica-13",
+  "2023-112": "termodinamica-13",
+  "2012-178": "termodinamica-13",
+  "2019-225": "termodinamica-13",
+  "2023-114": "termodinamica-13",
+  "2020-048": "termodinamica-13",
+  "2021-106": "termodinamica-13",
+  "2011-248": "termodinamica-13",
+  "2022-110": "termodinamica-13",
+  "2020-046": "termodinamica-13",
+  "2026-121": "termodinamica-14",
+  "2019-062": "termodinamica-14",
+  "2014-091": "termodinamica-14",
+  "2014-196": "termodinamica-14",
+  "2023-124": "termodinamica-14",
+  "2010-060": "termodinamica-14",
+  "2023-118": "termodinamica-14",
+  "2022-109": "termodinamica-14",
+  "2025-118": "termodinamica-14",
+  "2019-219": "termodinamica-14",
+  "2023-121": "termodinamica-14",
+  "2011-232": "termodinamica-14",
+  "2012-170": "termodinamica-14",
+  "2013-152": "termodinamica-14",
+  "2023-119": "termodinamica-14",
+  "2015-072": "termodinamica-14",
+  "2026-115": "termodinamica-14",
+  "2021-107": "termodinamica-14",
+  "2025-122": "termodinamica-14",
+  "2021-108": "termodinamica-14",
+  "2023-120": "termodinamica-14",
+  "2026-120": "termodinamica-14",
+  "2025-124": "termodinamica-14"
+ }
+}
