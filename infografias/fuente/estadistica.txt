@@ -24,7 +24,7 @@ r Partículas alfa|3|P(menos de tres) = 42,3 %|3
 a1=k éxitos en n intentos; a2=Al menos un éxito; a3=Ordenar con repetidos; a4=Elegir sin orden
 b1=Binomial; b2=Suceso contrario; b3=Permutaciones; b4=Combinaciones
 c1=C(n,k)·p^k·(1 − p)^(n − k); c2=1 − (1 − p)ⁿ; c3=n!/(a!·b!·…)
-d1=4 monedas, 2 caras: 3/8; d2=1680 palabras; d3=Grupos equilibrados: 0,4
+d1=Cuatro monedas: 3/8; d2=1680 palabras; d3=Grupos equilibrados: 0,4
 a1>b1 se resuelve con la 1; a2>b2 se resuelve con el 10; a3>b3 usa 6; a4>b4 usa 11
 b1>c1 aplica 1; b2>c2 aplica 10; b3>c3 aplica 6
 c1>d1 da 2; c3>d2 da 6; b4>d3 da 7

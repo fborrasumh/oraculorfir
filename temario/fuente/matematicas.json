@@ -1,0 +1,1602 @@
+{
+ "asig": "matematicas",
+ "temas": [
+  {
+   "id": "matematicas-01",
+   "nombre": "Transformadas de Fourier y de Laplace",
+   "resumen": "Pares de transformadas que hay que saber de memoria y propiedades de la convolución.",
+   "hechos": [
+    {
+     "texto": "Laplace de e^(at): 1/(s − a). De t^(n−1)·e^(at)/Γ(n): 1/(s − a)ⁿ.",
+     "preguntas": [
+      "2013-208",
+      "2018-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Laplace de sen(at)/a: 1/(s² + a²). De cosh(t): s/(s² − 1).",
+     "preguntas": [
+      "2023-191",
+      "2026-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El producto de dos transformadas de Laplace corresponde a la convolución de las funciones.",
+     "preguntas": [
+      "2013-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Convolución: h(α) = ∫f(β)·g(α − β)dβ.",
+     "preguntas": [
+      "2013-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fourier de c·e^(−a|x|): 2·c·a/(ω² + a²), una lorentziana.",
+     "preguntas": [
+      "2018-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transformada de Fourier de una constante es proporcional a δ(ω).",
+     "preguntas": [
+      "2022-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Escalado: F{f(ax)}(ω) = F(ω/a)/|a|. Olvidar el valor absoluto es el error habitual.",
+     "preguntas": [
+      "2019-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serie de Fourier de una función continua a trozos, con derivada también a trozos, converge en todos los puntos.",
+     "preguntas": [
+      "2022-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una serie de Fourier, la potencia media es la suma de los cuadrados de las amplitudes entre 2 (Parseval).",
+     "preguntas": [
+      "2022-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función Beta de Euler dio origen a la teoría de cuerdas.",
+     "preguntas": [
+      "2010-245"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pares básicos",
+     "puntos": [
+      "Laplace: 1 ↔ 1/s; t ↔ 1/s²; cos(at) ↔ s/(s² + a²).",
+      "La transformada de Fourier de una gaussiana es otra gaussiana, de anchura inversa."
+     ]
+    },
+    {
+     "titulo": "Discontinuidades",
+     "puntos": [
+      "En un salto, la serie de Fourier converge al valor medio de los dos límites laterales.",
+      "Una función par solo tiene cosenos y una impar, solo senos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la transformada de Laplace de e^(at)?",
+     "r": "1/(s − a)."
+    },
+    {
+     "p": "¿Cuál es la transformada de Fourier de una constante?",
+     "r": "Una delta de Dirac."
+    },
+    {
+     "p": "¿Qué operación corresponde al producto de transformadas?",
+     "r": "La convolución."
+    },
+    {
+     "p": "¿A qué converge la serie de Fourier en un salto?",
+     "r": "A la media de los límites laterales."
+    },
+    {
+     "p": "¿Cuál es la transformada de Laplace de t?",
+     "r": "1/s²."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-02",
+   "nombre": "Matrices, autovalores y determinantes",
+   "resumen": "Traza, determinante, inversa a partir de una ecuación y propiedades de las matrices hermíticas.",
+   "hechos": [
+    {
+     "texto": "Una matriz n×n con todos sus elementos iguales a c tiene un autovalor n·c y los demás nulos.",
+     "preguntas": [
+      "2019-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La suma de los autovalores es la traza y su producto, el determinante.",
+     "preguntas": [
+      "2021-162",
+      "2018-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los autovalores son las raíces del polinomio característico.",
+     "preguntas": [
+      "2023-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si A cumple una ecuación polinómica, se despeja A⁻¹. De A² − 2A − I = 0 sale A⁻¹ = A − 2I.",
+     "preguntas": [
+      "2022-190",
+      "2025-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tener n autovalores distintos es condición suficiente para ser diagonalizable.",
+     "preguntas": [
+      "2012-240",
+      "2020-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Permutar dos filas cambia el signo del determinante. Además, det(A⁻¹) = 1/det(A).",
+     "preguntas": [
+      "2010-238",
+      "2026-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "(A·B)ᵀ = Bᵀ·Aᵀ. Una matriz hermítica cumple A = A⁺, no A = A⁻¹.",
+     "preguntas": [
+      "2015-228",
+      "2019-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "e^(A+B) = e^A·e^B solo si [A,B] = 0. Además, C·e^B·C⁻¹ = e^(CBC⁻¹).",
+     "preguntas": [
+      "2024-190",
+      "2012-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La potencia n de la matriz 3×3 de unos tiene todos sus elementos iguales a 3^(n−1).",
+     "preguntas": [
+      "2023-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos matrices son congruentes si representan la misma forma bilineal en bases distintas.",
+     "preguntas": [
+      "2010-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un bloque de Jordan tiene el autovalor en la diagonal y unos encima.",
+     "preguntas": [
+      "2023-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rango es el número de filas linealmente independientes.",
+     "preguntas": [
+      "2015-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coordenadas en otra base: se resuelve u = x·v₁ + y·v₂.",
+     "preguntas": [
+      "2026-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Matrices especiales",
+     "puntos": [
+      "Hermítica: autovalores reales. Unitaria: autovalores de módulo 1.",
+      "Ortogonal: Aᵀ = A⁻¹ y determinante ±1."
+     ]
+    },
+    {
+     "titulo": "Semejanza y congruencia",
+     "puntos": [
+      "Semejantes: B = P⁻¹·A·P, con los mismos autovalores. Congruentes: B = Pᵀ·A·P."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué es igual la suma de los autovalores?",
+     "r": "A la traza."
+    },
+    {
+     "p": "¿Qué pasa con el determinante al permutar dos filas?",
+     "r": "Cambia de signo."
+    },
+    {
+     "p": "¿Cuándo vale e^(A+B)",
+     "r": "e^A·e^B? = Cuando A y B conmutan."
+    },
+    {
+     "p": "¿Qué autovalores tiene una matriz hermítica?",
+     "r": "Reales."
+    },
+    {
+     "p": "¿Cuál es la traspuesta de un producto?",
+     "r": "Bᵀ·Aᵀ."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-03",
+   "nombre": "Variable compleja y residuos",
+   "resumen": "Integrales de contorno, funciones analíticas y potencias de números complejos.",
+   "hechos": [
+    {
+     "texto": "Teorema de los residuos: ∮f(z)dz = 2πi·(suma de residuos dentro del contorno).",
+     "preguntas": [
+      "2024-210",
+      "2015-223",
+      "2013-218",
+      "2018-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la función es analítica dentro del contorno, la integral es 0.",
+     "preguntas": [
+      "2014-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La integral de 1/z² alrededor del origen es 0, porque su residuo es 0.",
+     "preguntas": [
+      "2025-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Residuo en un polo simple: g(z₀)/h'(z₀) para g/h.",
+     "preguntas": [
+      "2013-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Liouville: una función entera y acotada es constante.",
+     "preguntas": [
+      "2025-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ceros de una función analítica no constante son puntos aislados.",
+     "preguntas": [
+      "2018-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las partes real e imaginaria de una función analítica cumplen la ecuación de Laplace.",
+     "preguntas": [
+      "2020-172",
+      "2012-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De Moivre: (cos θ + i·sen θ)ⁿ = cos nθ + i·sen nθ. De ahí, cos 3θ = cos³θ − 3·cos θ·sen²θ.",
+     "preguntas": [
+      "2012-233",
+      "2014-233",
+      "2025-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ln z = ln|z| + i·(θ + 2πk). Por ejemplo, ln(−e) = 1 + iπ.",
+     "preguntas": [
+      "2018-200",
+      "2019-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "iⁱ = e^(−π/2) es real. Además, cos(i) = cosh(1) = 1,543.",
+     "preguntas": [
+      "2024-193",
+      "2013-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "e^(−iπ) + 1 = 0, así que tanh(0) = 0.",
+     "preguntas": [
+      "2010-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las raíces de x⁴ = 1 son 1, i, −1 y −i. Las de z⁴ + 2z² + 1 = 0 son ±i, dobles.",
+     "preguntas": [
+      "2015-234",
+      "2018-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El conjugado de 1 + i está en el cuadrante inferior derecho.",
+     "preguntas": [
+      "2015-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "cosec(ix) = −i·cosech(x). En senh(z₁ + z₂) los dos términos se suman.",
+     "preguntas": [
+      "2011-260",
+      "2023-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Integral de cos x/(x² + 1) en toda la recta: π/e.",
+     "preguntas": [
+      "2024-182"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Condiciones de Cauchy-Riemann",
+     "puntos": [
+      "∂u/∂x = ∂v/∂y y ∂u/∂y = −∂v/∂x.",
+      "La integral de 1/z alrededor del origen vale 2πi."
+     ]
+    },
+    {
+     "titulo": "Funciones hiperbólicas",
+     "puntos": [
+      "cos(ix) = cosh x; sen(ix) = i·senh x.",
+      "cosh²x − senh²x = 1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice el teorema de los residuos?",
+     "r": "La integral es 2πi por la suma de residuos interiores."
+    },
+    {
+     "p": "¿Cuánto vale ∮dz/z² alrededor del origen?",
+     "r": "0."
+    },
+    {
+     "p": "¿Qué afirma Liouville?",
+     "r": "Que una función entera y acotada es constante."
+    },
+    {
+     "p": "¿Es real iⁱ?",
+     "r": "Sí, vale e^(−π/2)."
+    },
+    {
+     "p": "¿Cuánto vale cos(ix)?",
+     "r": "cosh x."
+    },
+    {
+     "p": "¿Qué ecuación cumplen las partes de una función analítica?",
+     "r": "La de Laplace."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-04",
+   "nombre": "Límites, derivadas, series y aproximaciones",
+   "resumen": "Convergencia, sumas conocidas, desarrollos de Taylor y fórmula de Stirling.",
+   "hechos": [
+    {
+     "texto": "Serie geométrica: a/(1 − x) si |x| < 1. Con 3 y razón 1/4 la suma es 4.",
+     "preguntas": [
+      "2023-193",
+      "2024-188",
+      "2026-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Derivando la geométrica: 1 + 2x + 3x² + … = 1/(1 − x)².",
+     "preguntas": [
+      "2015-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "(1 + x)ⁿ = 1 + n·x + n(n − 1)x²/2 + …",
+     "preguntas": [
+      "2024-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "x + x³/3 + x⁵/5 + … = ln[(1 + x)/(1 − x)]/2.",
+     "preguntas": [
+      "2013-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serie de (−π²)ⁿ/(2n)! es cos π = −1.",
+     "preguntas": [
+      "2020-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La armónica alternada es condicionalmente convergente.",
+     "preguntas": [
+      "2026-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serie de (−1)ⁿ no converge: es oscilatoria.",
+     "preguntas": [
+      "2013-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Criterio de la razón o de la raíz: converge si el límite es menor que 1.",
+     "preguntas": [
+      "2022-183",
+      "2018-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factorial crece más que la exponencial: 3ⁿ/n! tiende a 0.",
+     "preguntas": [
+      "2021-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stirling: n! ≈ √(2πn)·nⁿ·e^(−n), o ln n! ≈ n·ln n − n.",
+     "preguntas": [
+      "2022-192",
+      "2015-230",
+      "2013-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Error de truncar una serie: se compara con el valor exacto. Para 1/(1 + x) en 0,1 hasta orden 3 es del 0,01 %.",
+     "preguntas": [
+      "2012-224",
+      "2010-232",
+      "2011-257"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cerca de 0, e^(−x)/(1 − x²) ≈ 1 − x.",
+     "preguntas": [
+      "2015-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "lim x^(1/(1−x)) cuando x tiende a 1 es 1/e = 0,37. El límite de sen x/x en 0 es 1.",
+     "preguntas": [
+      "2018-197",
+      "2025-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función x·ln x no está definida en 0, aunque su límite sea 0.",
+     "preguntas": [
+      "2014-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una función homogénea de grado p cumple F(λx) = λ^p·F(x).",
+     "preguntas": [
+      "2023-184"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Desarrollos que hay que saber",
+     "puntos": [
+      "e^x = 1 + x + x²/2 + …; sen x = x − x³/6 + …; cos x = 1 − x²/2 + …",
+      "ln(1 + x) = x − x²/2 + x³/3 − …, con |x| < 1."
+     ]
+    },
+    {
+     "titulo": "Convergencia",
+     "puntos": [
+      "Absoluta: converge la serie de valores absolutos. Condicional: converge la serie, pero no la de valores absolutos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto suma una serie geométrica?",
+     "r": "a/(1 − x) si |x| < 1."
+    },
+    {
+     "p": "¿Cuál es la fórmula de Stirling para ln n!?",
+     "r": "n·ln n − n."
+    },
+    {
+     "p": "¿Qué tipo de convergencia tiene la armónica alternada?",
+     "r": "Condicional."
+    },
+    {
+     "p": "¿Qué suma 1 + 2x + 3x² + …?",
+     "r": "1/(1 − x)²."
+    },
+    {
+     "p": "¿Cuánto vale el límite de sen x/x en 0?",
+     "r": "1."
+    },
+    {
+     "p": "¿Quién crece más, n! o 3ⁿ?",
+     "r": "n!."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-05",
+   "nombre": "Integrales definidas, simetría y función gamma",
+   "resumen": "Integrales que se resuelven por simetría o cambio de variable, y valores de la función gamma.",
+   "hechos": [
+    {
+     "texto": "Γ(x + 1) = x·Γ(x). Con Γ(1/2) = √π salen Γ(5/2) = 3√π/4 y Γ(7/2) = 15√π/8.",
+     "preguntas": [
+      "2015-224",
+      "2018-195",
+      "2014-231",
+      "2012-235",
+      "2010-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Γ(x)·Γ(1 − x) = π/sen(πx).",
+     "preguntas": [
+      "2013-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Volumen de una hiperesfera: 2π^(n/2)·rⁿ/[n·Γ(n/2)]. En 10 dimensiones: π⁵R¹⁰/120.",
+     "preguntas": [
+      "2010-231",
+      "2018-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La integral de una función impar en un intervalo simétrico es 0.",
+     "preguntas": [
+      "2025-195",
+      "2021-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El producto de dos funciones impares es par.",
+     "preguntas": [
+      "2012-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "∫ln x dx entre 0 y 1 vale −1. Entre 1 y a vale 1 si a = e.",
+     "preguntas": [
+      "2024-192",
+      "2022-189",
+      "2013-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "∫dx/(1 + 9x²) = arctg(3x)/3 + C.",
+     "preguntas": [
+      "2010-236"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "√x·√(√x)·… se convierte en una sola potencia sumando exponentes.",
+     "preguntas": [
+      "2025-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "∫₀^∞ dx/(x⁶ + 1) = π/3.",
+     "preguntas": [
+      "2015-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "∫x·senh(ax)dx se resuelve por partes: x·cosh(ax)/a − senh(ax)/a².",
+     "preguntas": [
+      "2014-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Integral doble: se integra primero en la variable con límites variables. En 0 ≤ y ≤ x ≤ 1, ∬x = 1/3.",
+     "preguntas": [
+      "2020-175",
+      "2024-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Leibniz: al derivar respecto a x una integral con límites variables se suman los términos de los límites.",
+     "preguntas": [
+      "2014-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Volumen de revolución: V = π∫f²dx. Para √x entre 0 y 4: 25,1.",
+     "preguntas": [
+      "2018-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La integral de arctg x entre 0 e infinito diverge.",
+     "preguntas": [
+      "2024-195"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Gamma",
+     "puntos": [
+      "Para un entero, Γ(n) = (n − 1)!.",
+      "∫₀^∞ e^(−x²)dx = √π/2."
+     ]
+    },
+    {
+     "titulo": "Recursos",
+     "puntos": [
+      "∫₀^∞ xⁿ·e^(−ax)dx = n!/a^(n+1).",
+      "Antes de integrar, mira si el integrando es impar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale Γ(1/2)?",
+     "r": "√π."
+    },
+    {
+     "p": "¿Cuánto vale Γ(n) para n entero?",
+     "r": "(n − 1)!."
+    },
+    {
+     "p": "¿Cuánto vale la integral de una función impar entre −a y a?",
+     "r": "0."
+    },
+    {
+     "p": "¿Cuánto vale ∫ln x dx entre 0 y 1?",
+     "r": "−1."
+    },
+    {
+     "p": "¿Cuánto vale ∫₀^∞ xⁿ·e^(−ax)dx?",
+     "r": "n!/a^(n+1)."
+    },
+    {
+     "p": "¿Qué paridad tiene el producto de dos funciones impares?",
+     "r": "Par."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-06",
+   "nombre": "Cálculo vectorial, tensores y espacios vectoriales",
+   "resumen": "Operadores diferenciales, coordenadas, extremos y propiedades de espacios de Hilbert y de los grupos.",
+   "hechos": [
+    {
+     "texto": "div(rot A) = 0 siempre.",
+     "preguntas": [
+      "2014-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El laplaciano de x·y²·z³ es 2xz³ + 6xy²z.",
+     "preguntas": [
+      "2015-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gradiente indica la dirección de máximo crecimiento. Para x² − y² en (0,1) es −j.",
+     "preguntas": [
+      "2018-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plano tangente a F = c: ∇F·(r − r₀) = 0.",
+     "preguntas": [
+      "2018-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Extremos con ligadura: multiplicadores de Lagrange. El máximo de x + y con x² + y² = 2 es 2.",
+     "preguntas": [
+      "2022-187",
+      "2023-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Punto de silla: punto crítico que no es máximo ni mínimo.",
+     "preguntas": [
+      "2022-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Jacobiano de cartesianas a polares: ∂(r,θ)/∂(x,y) = 1/r.",
+     "preguntas": [
+      "2021-167",
+      "2020-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gradiente del ángulo polar tiene circulación 2π si la curva rodea el origen.",
+     "preguntas": [
+      "2024-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "div(r·r^(n−1)) = 0 solo si n = −2, fuera del origen.",
+     "preguntas": [
+      "2013-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "u = r²·cos 2θ es armónica: cumple Laplace en polares.",
+     "preguntas": [
+      "2018-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Área del triángulo: la mitad del módulo del producto vectorial de dos lados. La del paralelogramo, el módulo entero.",
+     "preguntas": [
+      "2022-186",
+      "2012-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Isometría: conserva la norma. En un producto escalar complejo, el primer o el segundo factor se conjuga.",
+     "preguntas": [
+      "2012-242",
+      "2024-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hölder: si f está en Lᵖ, g en L^q y 1/p + 1/q = 1, el producto está en L¹.",
+     "preguntas": [
+      "2024-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un operador normal conmuta con su adjunto.",
+     "preguntas": [
+      "2020-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un grupo exige operación asociativa, neutro e inverso. Las permutaciones pares forman un grupo.",
+     "preguntas": [
+      "2012-234",
+      "2023-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "SO(3) es localmente isomorfo a SU(2). Con rotaciones no se consigue una inversión de los ejes.",
+     "preguntas": [
+      "2020-164",
+      "2023-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La derivada covariante de un tensor covariante o contravariante añade un índice covariante.",
+     "preguntas": [
+      "2013-213",
+      "2019-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curvatura total de un elipsoide es 4π.",
+     "preguntas": [
+      "2021-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Identidades",
+     "puntos": [
+      "rot(grad φ) = 0.",
+      "Teorema de la divergencia: el flujo por una superficie cerrada es la integral de la divergencia en el volumen."
+     ]
+    },
+    {
+     "titulo": "Coordenadas",
+     "puntos": [
+      "Elementos de volumen: r·dr·dθ·dz en cilíndricas y r²·sen θ·dr·dθ·dφ en esféricas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale div(rot A)?",
+     "r": "0."
+    },
+    {
+     "p": "¿Qué indica el gradiente?",
+     "r": "La dirección de máximo crecimiento."
+    },
+    {
+     "p": "¿Con qué se hallan extremos con ligadura?",
+     "r": "Con multiplicadores de Lagrange."
+    },
+    {
+     "p": "¿A qué grupo es localmente isomorfo SO(3)?",
+     "r": "A SU(2)."
+    },
+    {
+     "p": "¿Qué es un operador normal?",
+     "r": "El que conmuta con su adjunto."
+    },
+    {
+     "p": "¿Cuál es el elemento de volumen en esféricas?",
+     "r": "r²·sen θ·dr·dθ·dφ."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-07",
+   "nombre": "Ecuaciones diferenciales y funciones especiales",
+   "resumen": "Ecuaciones lineales, unicidad de soluciones y polinomios ortogonales.",
+   "hechos": [
+    {
+     "texto": "Coeficientes constantes: se resuelve el polinomio característico. Con raíces −1 ± i√2 la solución es e^(−x)(c₁·cos √2x + c₂·sen √2x).",
+     "preguntas": [
+      "2023-195",
+      "2015-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las trayectorias ortogonales a y' = f cumplen y' = −1/f.",
+     "preguntas": [
+      "2022-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ecuación exacta M·dx + N·dy: ∂M/∂y = ∂N/∂x. En el ejemplo, k = 10.",
+     "preguntas": [
+      "2010-239"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una combinación lineal de soluciones de una ecuación lineal homogénea también es solución.",
+     "preguntas": [
+      "2012-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con condiciones de Cauchy no se plantea la unicidad de la ecuación de Poisson; sí con Dirichlet o Neumann.",
+     "preguntas": [
+      "2023-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de difusión es de primer orden en el tiempo y de segundo en la posición.",
+     "preguntas": [
+      "2024-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bessel de orden entero: J₋ₙ = (−1)ⁿ·Jₙ.",
+     "preguntas": [
+      "2012-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parte angular de la ecuación de Laplace son funciones de Legendre asociadas.",
+     "preguntas": [
+      "2013-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Legendre: P₂(x) = (3x² − 1)/2, así que P₂(1) = 1. Chebyshev: T₁(x) = x.",
+     "preguntas": [
+      "2010-233",
+      "2012-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los polinomios de Laguerre son ortogonales con peso e^(−x).",
+     "preguntas": [
+      "2014-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estabilidad de un sistema: se linealiza en cada punto de equilibrio y se miran los autovalores.",
+     "preguntas": [
+      "2023-180"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Polinomios ortogonales",
+     "puntos": [
+      "Hermite: peso e^(−x²), en el oscilador armónico cuántico.",
+      "Legendre: peso 1 en [−1, 1]. Todos cumplen Pₙ(1) = 1."
+     ]
+    },
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Laplace y Poisson son elípticas; la difusión, parabólica; la de ondas, hiperbólica.",
+      "Una raíz doble r da la solución (c₁ + c₂·x)·e^(rx)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué condición cumple una ecuación exacta?",
+     "r": "∂M/∂y = ∂N/∂x."
+    },
+    {
+     "p": "¿Qué peso tienen los polinomios de Laguerre?",
+     "r": "e^(−x)."
+    },
+    {
+     "p": "¿Cuánto vale Pₙ(1)?",
+     "r": "1."
+    },
+    {
+     "p": "¿Qué tipo de ecuación es la de difusión?",
+     "r": "Parabólica."
+    },
+    {
+     "p": "¿Qué condiciones de contorno dan unicidad en Poisson?",
+     "r": "Dirichlet o Neumann."
+    },
+    {
+     "p": "¿Qué solución da una raíz doble?",
+     "r": "(c₁ + c₂·x)·e^(rx)."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-08",
+   "nombre": "Geometría y álgebra elemental",
+   "resumen": "Cónicas, cuádricas, rectas y problemas de razón de cambio.",
+   "hechos": [
+    {
+     "texto": "Circunferencia: se completan cuadrados. x² + y² + 8x − 6y + 21 = 0 tiene centro (−4, 3) y radio 2.",
+     "preguntas": [
+      "2021-169",
+      "2023-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "x²/a² − y²/b² = 1 es una hipérbola centrada en el origen.",
+     "preguntas": [
+      "2022-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Elipse: distancia entre focos 2√(a² − b²) y excentricidad e = √(a² − b²)/a.",
+     "preguntas": [
+      "2010-234",
+      "2013-207",
+      "2018-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "(x/a)² − (y/b)² − (z/c)² = 1 es un hiperboloide de dos hojas.",
+     "preguntas": [
+      "2010-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una cuádrica reglada tiene, según la respuesta oficial, todos sus puntos hiperbólicos.",
+     "preguntas": [
+      "2010-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Recta por dos puntos: punto + t·(diferencia de los puntos).",
+     "preguntas": [
+      "2012-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un polígono de n lados tiene n(n − 3)/2 diagonales: el octógono, 20.",
+     "preguntas": [
+      "2018-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El centroide de un triángulo está a un tercio de la altura desde la base.",
+     "preguntas": [
+      "2024-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Razón de cambio: dS/dt = (dS/dV)·(dV/dt).",
+     "preguntas": [
+      "2025-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La derivada segunda de x^y respecto a x es y(y − 1)x^(y−2): en (1,1) vale 0.",
+     "preguntas": [
+      "2013-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Simplificación de potencias: se pasan todas a la misma base.",
+     "preguntas": [
+      "2013-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuádricas",
+     "puntos": [
+      "Hiperboloide de una hoja: un solo signo menos. De dos hojas: dos signos menos.",
+      "El hiperboloide de una hoja y el paraboloide hiperbólico son superficies regladas."
+     ]
+    },
+    {
+     "titulo": "Cónicas por excentricidad",
+     "puntos": [
+      "Circunferencia e = 0; elipse e < 1; parábola e = 1; hipérbola e > 1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la excentricidad de una elipse?",
+     "r": "√(a² − b²)/a."
+    },
+    {
+     "p": "¿Cuántas diagonales tiene un polígono de n lados?",
+     "r": "n(n − 3)/2."
+    },
+    {
+     "p": "¿Dónde está el centroide de un triángulo?",
+     "r": "A un tercio de la altura desde la base."
+    },
+    {
+     "p": "¿Cuántos signos menos tiene el hiperboloide de dos hojas?",
+     "r": "Dos."
+    },
+    {
+     "p": "¿Qué excentricidad tiene una parábola?",
+     "r": "1."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-09",
+   "nombre": "Combinatoria",
+   "resumen": "Permutaciones, combinaciones y repartos.",
+   "hechos": [
+    {
+     "texto": "Permutaciones con repetición: ACELERADOR, 453 600; CAPACIDAD, 15 120.",
+     "preguntas": [
+      "2015-227",
+      "2018-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si solo se mueven algunas letras, se permutan solo esas. En RADIOFISICO, las vocales dan 60.",
+     "preguntas": [
+      "2020-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Combinaciones: 4 de 10 son 210.",
+     "preguntas": [
+      "2011-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Repartir 10 objetos en cajas de 2, 2 y 6: 10!/(2!·2!·6!) = 1260.",
+     "preguntas": [
+      "2011-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Casos separados: 5 hombres y 4 mujeres con ellas en lugares pares son 5!·4! = 2880.",
+     "preguntas": [
+      "2021-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Señales con 4 astas: se suman los casos según el número de banderas.",
+     "preguntas": [
+      "2021-185"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "Variaciones: n!/(n − k)!. Combinaciones: n!/[k!·(n − k)!].",
+      "Con repetición y orden hay nᵏ posibilidades."
+     ]
+    },
+    {
+     "titulo": "Método",
+     "puntos": [
+      "Pregunta primero si importa el orden y después si se puede repetir.",
+      "Si hay condiciones, coloca primero los elementos con restricción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas combinaciones de 10 en 4 hay?",
+     "r": "210."
+    },
+    {
+     "p": "¿Qué fórmula tienen las permutaciones con repetición?",
+     "r": "n! entre los factoriales de las repeticiones."
+    },
+    {
+     "p": "¿Qué se decide primero en un problema de contar?",
+     "r": "Si importa el orden."
+    },
+    {
+     "p": "¿Cuántas ordenaciones hay con repetición y orden?",
+     "r": "nᵏ."
+    },
+    {
+     "p": "¿Cuántas formas hay de colocar 5 hombres y 4 mujeres alternos?",
+     "r": "2880."
+    }
+   ]
+  },
+  {
+   "id": "matematicas-10",
+   "nombre": "Métodos numéricos, informática y análisis dimensional",
+   "resumen": "Raíces, integración numérica, bases de numeración, redes y dimensiones.",
+   "hechos": [
+    {
+     "texto": "Newton-Raphson busca raíces de ecuaciones no lineales y falla si la derivada se anula en una iteración.",
+     "preguntas": [
+      "2023-181",
+      "2025-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Simpson: ∫f ≈ (b − a)/6·[f(a) + 4f((a + b)/2) + f(b)].",
+     "preguntas": [
+      "2021-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un spline cúbico por n puntos necesita 4(n − 1) parámetros.",
+     "preguntas": [
+      "2023-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Binario a hexadecimal: grupos de 4 bits. 11000001 es C1, 193 en decimal; 1101 es D; E es 1110.",
+     "preguntas": [
+      "2018-220",
+      "2021-171",
+      "2020-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Decimal 1000 es 1750 en octal; octal 1111 es 249 en hexadecimal; 640000 es 9C400.",
+     "preguntas": [
+      "2011-247",
+      "2026-209",
+      "2015-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con dos dígitos, la base b llega hasta b² − 1. Para 143 hace falta base 12.",
+     "preguntas": [
+      "2026-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Modelo OSI desde abajo: física, enlace de datos, red, transporte.",
+     "preguntas": [
+      "2018-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una VPN es una red privada virtual sobre una red pública.",
+     "preguntas": [
+      "2018-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La indexación no es una característica de la programación orientada a objetos.",
+     "preguntas": [
+      "2018-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Longitud de Planck: √(ħG/c³) = √(Gh/2πc³).",
+     "preguntas": [
+      "2020-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Análisis dimensional: el radio M·G/c² tiene exponentes 1 y 2.",
+     "preguntas": [
+      "2023-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los argumentos de las exponenciales y los términos que se suman deben tener las mismas dimensiones.",
+     "preguntas": [
+      "2022-003"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Errores numéricos",
+     "puntos": [
+      "Error global: trapecio h², Simpson h⁴.",
+      "Newton-Raphson converge de forma cuadrática cerca de la raíz: x₁ = x₀ − f/f'."
+     ]
+    },
+    {
+     "titulo": "Objetos",
+     "puntos": [
+      "Rasgos de la programación orientada a objetos: encapsulación, herencia y polimorfismo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fórmula usa Newton-Raphson?",
+     "r": "x₁ = x₀ − f/f'."
+    },
+    {
+     "p": "¿Cuándo falla Newton-Raphson?",
+     "r": "Si la derivada se anula."
+    },
+    {
+     "p": "¿Cuántos bits forman un dígito hexadecimal?",
+     "r": "Cuatro."
+    },
+    {
+     "p": "¿Cuál es la longitud de Planck?",
+     "r": "√(ħG/c³)."
+    },
+    {
+     "p": "¿Qué capa OSI está sobre la física?",
+     "r": "La de enlace de datos."
+    },
+    {
+     "p": "¿Qué error global tiene Simpson?",
+     "r": "h⁴."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2013-208": "matematicas-01",
+  "2018-198": "matematicas-01",
+  "2023-191": "matematicas-01",
+  "2026-191": "matematicas-01",
+  "2013-217": "matematicas-01",
+  "2013-225": "matematicas-01",
+  "2018-199": "matematicas-01",
+  "2022-181": "matematicas-01",
+  "2019-227": "matematicas-01",
+  "2022-185": "matematicas-01",
+  "2022-184": "matematicas-01",
+  "2010-245": "matematicas-01",
+  "2019-229": "matematicas-02",
+  "2021-162": "matematicas-02",
+  "2018-216": "matematicas-02",
+  "2023-187": "matematicas-02",
+  "2022-190": "matematicas-02",
+  "2025-192": "matematicas-02",
+  "2012-240": "matematicas-02",
+  "2020-170": "matematicas-02",
+  "2010-238": "matematicas-02",
+  "2026-188": "matematicas-02",
+  "2015-228": "matematicas-02",
+  "2019-228": "matematicas-02",
+  "2024-190": "matematicas-02",
+  "2012-243": "matematicas-02",
+  "2023-188": "matematicas-02",
+  "2010-246": "matematicas-02",
+  "2023-190": "matematicas-02",
+  "2015-229": "matematicas-02",
+  "2026-210": "matematicas-02",
+  "2024-210": "matematicas-03",
+  "2015-223": "matematicas-03",
+  "2013-218": "matematicas-03",
+  "2018-203": "matematicas-03",
+  "2014-229": "matematicas-03",
+  "2025-199": "matematicas-03",
+  "2013-226": "matematicas-03",
+  "2025-197": "matematicas-03",
+  "2018-215": "matematicas-03",
+  "2020-172": "matematicas-03",
+  "2012-230": "matematicas-03",
+  "2012-233": "matematicas-03",
+  "2014-233": "matematicas-03",
+  "2025-198": "matematicas-03",
+  "2018-200": "matematicas-03",
+  "2019-231": "matematicas-03",
+  "2024-193": "matematicas-03",
+  "2013-227": "matematicas-03",
+  "2010-244": "matematicas-03",
+  "2015-234": "matematicas-03",
+  "2018-206": "matematicas-03",
+  "2015-233": "matematicas-03",
+  "2011-260": "matematicas-03",
+  "2023-194": "matematicas-03",
+  "2024-182": "matematicas-03",
+  "2023-193": "matematicas-04",
+  "2024-188": "matematicas-04",
+  "2026-190": "matematicas-04",
+  "2015-231": "matematicas-04",
+  "2024-194": "matematicas-04",
+  "2013-206": "matematicas-04",
+  "2020-174": "matematicas-04",
+  "2026-185": "matematicas-04",
+  "2013-216": "matematicas-04",
+  "2022-183": "matematicas-04",
+  "2018-217": "matematicas-04",
+  "2021-166": "matematicas-04",
+  "2022-192": "matematicas-04",
+  "2015-230": "matematicas-04",
+  "2013-209": "matematicas-04",
+  "2012-224": "matematicas-04",
+  "2010-232": "matematicas-04",
+  "2011-257": "matematicas-04",
+  "2015-225": "matematicas-04",
+  "2018-197": "matematicas-04",
+  "2025-194": "matematicas-04",
+  "2014-228": "matematicas-04",
+  "2023-184": "matematicas-04",
+  "2015-224": "matematicas-05",
+  "2018-195": "matematicas-05",
+  "2014-231": "matematicas-05",
+  "2012-235": "matematicas-05",
+  "2010-242": "matematicas-05",
+  "2013-222": "matematicas-05",
+  "2010-231": "matematicas-05",
+  "2018-218": "matematicas-05",
+  "2025-195": "matematicas-05",
+  "2021-163": "matematicas-05",
+  "2012-237": "matematicas-05",
+  "2024-192": "matematicas-05",
+  "2022-189": "matematicas-05",
+  "2013-223": "matematicas-05",
+  "2010-236": "matematicas-05",
+  "2025-196": "matematicas-05",
+  "2015-226": "matematicas-05",
+  "2014-234": "matematicas-05",
+  "2020-175": "matematicas-05",
+  "2024-183": "matematicas-05",
+  "2014-230": "matematicas-05",
+  "2018-196": "matematicas-05",
+  "2024-195": "matematicas-05",
+  "2014-018": "matematicas-06",
+  "2015-235": "matematicas-06",
+  "2018-212": "matematicas-06",
+  "2018-205": "matematicas-06",
+  "2022-187": "matematicas-06",
+  "2023-189": "matematicas-06",
+  "2022-210": "matematicas-06",
+  "2021-167": "matematicas-06",
+  "2020-171": "matematicas-06",
+  "2024-189": "matematicas-06",
+  "2013-215": "matematicas-06",
+  "2018-204": "matematicas-06",
+  "2022-186": "matematicas-06",
+  "2012-245": "matematicas-06",
+  "2012-242": "matematicas-06",
+  "2024-187": "matematicas-06",
+  "2024-191": "matematicas-06",
+  "2020-168": "matematicas-06",
+  "2012-234": "matematicas-06",
+  "2023-186": "matematicas-06",
+  "2020-164": "matematicas-06",
+  "2023-016": "matematicas-06",
+  "2013-213": "matematicas-06",
+  "2019-226": "matematicas-06",
+  "2021-161": "matematicas-06",
+  "2023-195": "matematicas-07",
+  "2015-232": "matematicas-07",
+  "2022-188": "matematicas-07",
+  "2010-239": "matematicas-07",
+  "2012-247": "matematicas-07",
+  "2023-065": "matematicas-07",
+  "2024-036": "matematicas-07",
+  "2012-244": "matematicas-07",
+  "2013-214": "matematicas-07",
+  "2010-233": "matematicas-07",
+  "2012-246": "matematicas-07",
+  "2014-232": "matematicas-07",
+  "2023-180": "matematicas-07",
+  "2021-169": "matematicas-08",
+  "2023-192": "matematicas-08",
+  "2022-182": "matematicas-08",
+  "2010-234": "matematicas-08",
+  "2013-207": "matematicas-08",
+  "2018-202": "matematicas-08",
+  "2010-240": "matematicas-08",
+  "2010-241": "matematicas-08",
+  "2012-238": "matematicas-08",
+  "2018-201": "matematicas-08",
+  "2024-186": "matematicas-08",
+  "2025-190": "matematicas-08",
+  "2013-205": "matematicas-08",
+  "2013-001": "matematicas-08",
+  "2015-227": "matematicas-09",
+  "2018-214": "matematicas-09",
+  "2020-167": "matematicas-09",
+  "2011-249": "matematicas-09",
+  "2011-259": "matematicas-09",
+  "2021-168": "matematicas-09",
+  "2021-185": "matematicas-09",
+  "2023-181": "matematicas-10",
+  "2025-188": "matematicas-10",
+  "2021-164": "matematicas-10",
+  "2023-210": "matematicas-10",
+  "2018-220": "matematicas-10",
+  "2021-171": "matematicas-10",
+  "2020-173": "matematicas-10",
+  "2011-247": "matematicas-10",
+  "2026-209": "matematicas-10",
+  "2015-208": "matematicas-10",
+  "2026-194": "matematicas-10",
+  "2018-222": "matematicas-10",
+  "2018-221": "matematicas-10",
+  "2018-219": "matematicas-10",
+  "2020-128": "matematicas-10",
+  "2023-004": "matematicas-10",
+  "2022-003": "matematicas-10"
+ }
+}

@@ -1,0 +1,115 @@
+@matematicas-01|Función|Transformada|Resultado|Propiedad
+a1=e^(at); a2=sen(at)/a; a3=Constante; a4=e^(−a|x|); a5=Producto de transformadas
+b1=Laplace; b2=Fourier
+c1=1/(s − a); c2=1/(s² + a²); c3=δ(ω); c4=Lorentziana
+d1=Convolución; d2=Escalado con 1/|a|
+a1>b1 se transforma por 1; a2>b1 se transforma por 2; a3>b2 se transforma por 6; a4>b2 se transforma por 5; a5>d1 equivale a 3
+b1>c1 de la exponencial da 1; b1>c2 del seno da 2; b2>c3 de una constante da 6; b2>c4 da una 5; b2>d2 cumple el 7
+T Pares de Laplace|Transformada
+r 1|1/s|11
+r t|1/s²|11
+r cosh(t)|s/(s² − 1)|2
+@matematicas-02|Matriz|Propiedad|Magnitud|Consecuencia
+a1=Hermítica; a2=n autovalores distintos; a3=Todos los elementos iguales; a4=Ecuación polinómica en A
+b1=A = A⁺; b2=Diagonalizable; b3=Un solo autovalor no nulo
+c1=Autovalores reales; c2=Traza; c3=Determinante; c4=Inversa
+d1=Suma de autovalores; d2=Cambia de signo al permutar filas; d3=A⁻¹ = A − 2I
+a1>b1 cumple 7; a2>b2 es 5; a3>b3 tiene 1; a4>c4 permite despejar la 4
+b1>c1 implica 14; b3>c2 vale lo mismo que la 1,2
+c2>d1 es la 2; c3>d2 siempre 6; c4>d3 en el ejemplo 4
+T Relación entre matrices|Definición
+r Semejantes|B = P⁻¹·A·P|16
+r Congruentes|B = Pᵀ·A·P|10,16
+@matematicas-03|Función|Propiedad|Teorema|Resultado
+a1=Analítica dentro del contorno; a2=Con polos dentro; a3=Entera y acotada; a4=Potencia de un complejo
+b1=Cauchy-Riemann; b2=Residuos; b3=De Moivre
+c1=Ecuación de Laplace; c2=2πi por suma de residuos; c3=Liouville
+d1=Integral 0; d2=1/z da 2πi; d3=Es constante; d4=cos 3θ
+a1>b1 cumple las condiciones 16; a2>b2 se integra con 1; a3>c3 cumple 5; a4>b3 usa 8
+b1>c1 hace que se cumpla la 7; b2>c2 suma según 1; a1>d1 tiene 2
+c2>d2 por ejemplo 17; c3>d3 concluye que 5; b3>d4 permite desarrollar 8
+T Integrales alrededor del origen|Valor
+r 1/z|2πi|17
+r 1/z²|0|3
+r z·sen z|0|2
+@matematicas-04|Serie o función|Criterio|Resultado|Uso
+a1=Geométrica; a2=Armónica alternada; a3=(−1)ⁿ; a4=n! con n grande; a5=(1 + x)ⁿ
+b1=|x| < 1; b2=Convergencia condicional; b3=Oscila; b4=Stirling; b5=Taylor en 0
+c1=a/(1 − x); c2=n·ln n − n; c3=1 + n·x + …
+d1=1/(1 − x)² al derivar; d2=Supera a 3ⁿ; d3=Aproximar cerca de 0
+a1>b1 converge si 1; a2>b2 tiene 6,18; a3>b3 no converge 7; a4>b4 se aproxima con 10; a5>b5 se desarrolla con 3
+b1>c1 suma 1; b4>c2 para ln n! da 10; b5>c3 da 3
+c1>d1 da 2; a4>d2 al crecer 9; c3>d3 sirve para 3,12
+T Desarrollos básicos|Primeros términos
+r e^x|1 + x + x²/2|16
+r sen x|x − x³/6|16
+r ln(1 + x)|x − x²/2|17
+@matematicas-05|Integrando|Recurso|Fórmula|Resultado
+a1=Impar; a2=Gamma; a3=Logaritmo; a4=Límites variables
+b1=Intervalo simétrico; b2=Recurrencia; b3=Por partes; b4=Regla de Leibniz
+c1=Γ(x + 1) = x·Γ(x); c2=Volumen de hiperesfera; c3=Términos de los límites
+d1=Integral 0; d2=Γ(5/2) = 3√π/4; d3=π⁵R¹⁰/120; d4=−1 entre 0 y 1
+a1>b1 se integra en 4; a2>b2 cumple una 1; a3>b3 se resuelve 6; a4>b4 se deriva con 12
+b1>d1 da 4; b2>c1 es la 1; a2>c2 aparece en el 3; b4>c3 suma los 12
+c1>d2 da 1; c2>d3 en 10 dimensiones 3; b3>d4 da 6
+T Valores de gamma|Valor
+r Γ(1/2)|√π|1
+r Γ(5/2)|3√π/4|1
+r Γ(n)|(n − 1)!|15
+@matematicas-06|Objeto|Operación|Propiedad|Aplicación
+a1=Campo escalar; a2=Campo vectorial; a3=Dos vectores; a4=Rotaciones SO(3)
+b1=Gradiente; b2=Divergencia del rotacional; b3=Producto vectorial; b4=Isomorfismo local
+c1=Máximo crecimiento; c2=Siempre 0; c3=Área del paralelogramo; c4=SU(2)
+d1=Plano tangente; d2=Lagrange; d3=Triángulo: la mitad
+a1>b1 se deriva con el 3; a2>b2 cumple 1; a3>b3 forman 11; a4>b4 tiene un 16
+b1>c1 señala el 3; b2>c2 vale 1; b3>c3 su módulo es 11; b4>c4 con 16
+b1>d1 define el 4; b1>d2 se usa con 5; c3>d3 y el área del 11
+T Elementos de volumen|Expresión
+r Cilíndricas|r·dr·dθ·dz|21
+r Esféricas|r²·sen θ·dr·dθ·dφ|21
+@matematicas-07|Ecuación|Método o tipo|Solución|Condición
+a1=Coeficientes constantes; a2=Exacta; a3=Laplace en esféricas; a4=Poisson; a5=Difusión
+b1=Polinomio característico; b2=∂M/∂y = ∂N/∂x; b3=Separación angular; b4=Elíptica; b5=Parabólica
+c1=Exponenciales y senos; c2=Legendre asociadas; c3=Orden 1 en tiempo, 2 en posición
+d1=Dirichlet o Neumann; d2=Peso 1 en [−1, 1]
+a1>b1 se resuelve con el 1; a2>b2 cumple 3; a3>b3 se resuelve por 8; a4>b4 es 14; a5>b5 es 14
+b1>c1 da 1; b3>c2 da las 8; b5>c3 tiene 6
+b4>d1 es única con 5; c2>d2 parten de Legendre, con 8,13
+T Polinomios ortogonales|Peso
+r Legendre|1|13
+r Hermite|e^(−x²)|12
+r Laguerre|e^(−x)|10
+@matematicas-08|Figura|Ecuación o regla|Parámetro|Valor
+a1=Circunferencia; a2=Elipse; a3=Hipérbola; a4=Hiperboloide; a5=Polígono de n lados
+b1=Completar cuadrados; b2=Focos a 2√(a² − b²); b3=x²/a² − y²/b² = 1; b4=Signos menos; b5=n(n − 3)/2
+c1=Centro y radio; c2=Excentricidad; c3=Número de hojas; c4=Diagonales
+d1=e < 1; d2=e > 1; d3=Octógono: 20
+a1>b1 se obtiene al 1; a2>b2 tiene los 3; a3>b3 cumple 2; a4>b4 se distingue por los 12; a5>b5 aplica 7
+b1>c1 da 1; b2>c2 determina la 3; b4>c3 indica el 4,12; b5>c4 cuenta las 7
+c2>d1 en la elipse 14; b3>d2 tiene 14; c4>d3 en el 7
+T Cónicas|Excentricidad
+r Circunferencia|0|14
+r Parábola|1|14
+@matematicas-09|Pregunta|Tipo|Fórmula|Ejemplo
+a1=Importa el orden; a2=No importa el orden; a3=Hay letras repetidas; a4=Hay restricciones
+b1=Variaciones; b2=Combinaciones; b3=Permutaciones con repetición; b4=Producto de casos
+c1=n!/(n − k)!; c2=n!/[k!·(n − k)!]; c3=5!·4!
+d1=210; d2=CAPACIDAD: 15 120; d3=2880
+a1>b1 usa 7,9; a2>b2 usa 7,9; a3>b3 usa 1; a4>b4 usa 5,10
+b1>c1 se calculan con 7; b2>c2 se calculan con 7; b4>c3 en el ejemplo 5
+c2>d1 con 10 y 4 da 3; b3>d2 por ejemplo 1; c3>d3 da 5
+T Letras para ordenar|Resultado
+r ACELERADOR|453 600|1
+r CAPACIDAD|15 120|1
+@matematicas-10|Problema|Método|Fórmula o regla|Matiz
+a1=Raíz de una ecuación; a2=Integral; a3=Interpolación; a4=Cambio de base; a5=Escala de longitud
+b1=Newton-Raphson; b2=Simpson; b3=Spline cúbico; b4=Grupos de 4 bits; b5=Análisis dimensional
+c1=x₁ = x₀ − f/f'; c2=Error h⁴; c3=4(n − 1) parámetros; c4=√(ħG/c³)
+d1=Falla con derivada nula; d2=C1 es 193
+a1>b1 se busca con 1; a2>b2 se aproxima con 2; a3>b3 se hace con un 3; a4>b4 usa 4; a5>b5 se deduce por 11
+b1>c1 itera 14; b2>c2 tiene 13; b3>c3 necesita 3; b5>c4 lleva a 10
+c1>d1 por eso 1; b4>d2 por ejemplo 4
+T Conversión de bases|Resultado
+r 1000 decimal a octal|1750|5
+r 1111 octal a hexadecimal|249|5
+r 11000001 binario a hexadecimal|C1|4
