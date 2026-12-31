@@ -1,0 +1,22 @@
+@proteccion-01|Radiación|Qué la frena|Material|Cálculo
+a1=Gamma; a2=Neutrones; a3=Beta
+b1=Atenuación e^(−μx); b2=Choques con hidrógeno; b3=Captura
+c1=Plomo u hormigón; c2=Parafina; c3=Boro o litio; c4=Plástico o aluminio
+d1=TVL = 3,32·HVL; d2=Dos TVL: 99 %; d3=Gamma de 2,2 MeV
+a1>b1 sufre 4; a2>b2 pierden energía en 7; a2>b3 térmicos, por 7; a3>c4 se blindan con 6
+b1>c1 mejor con 6; b2>c2 usa 5; b3>c3 usa 5; b1>d1 define 1
+c1>d2 con espesor doble 3; c2>d3 al capturar emite un 9
+T Capas y transmisión|Transmite
+r Una HVL|1/2|2
+r Una TVL|1/10|2
+r Dos TVL|1 %|3
+@proteccion-02|Radionucleido|Origen o analogía|Vía|Órgano
+a1=Radón-222; a2=⁴⁰K; a3=⁹⁰Sr; a4=Yodo-131
+b1=Cadena del uranio-238; b2=Isótopo natural; b3=Imita al calcio
+c1=Inhalación; c2=Dentro del cuerpo
+d1=Hueso; d2=Músculo; d3=Tiroides
+a1>b1 procede de la 5; a2>b2 es un 2; a3>b3 porque 3; a4>d3 se fija en la 8
+a1>c1 llega por 1; b2>c2 está 6; b3>d1 se fija en el 3; c2>d2 está en el 6
+T Límite de radiación ionizante|Valor
+r Longitud de onda|100 nm|4
+r Energía del fotón|12,4 eV|7

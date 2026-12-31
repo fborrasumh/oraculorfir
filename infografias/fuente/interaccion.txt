@@ -1,0 +1,127 @@
+@interaccion-01|Proceso|Condición|Dependencia|Resultado
+a1=Efecto fotoeléctrico; a2=Dispersión Rayleigh; a3=Dispersión Thomson
+b1=Baja energía; b2=Z alto; b3=Electrón libre y límite clásico
+c1=Crece con Z y cae con E; c2=Va como Z²; c3=(8π/3)·r₀²
+d1=Sale un fotoelectrón; d2=Fluorescencia o Auger; d3=Solo cambia la dirección
+a1>b1 domina a 1; a1>b2 se favorece con 2; a2>b1 es más probable a 8; a2>b2 se favorece con 8; a3>b3 supone 9
+b2>c1 hace que 2,10; b2>c2 en Rayleigh 8; b3>c3 da 9
+a1>d1 absorbe el fotón y 4,5; a1>d2 deja un hueco y sigue 13; a2>d3 el fotón 14
+T Absorber o dispersar|Fotón|Átomo
+r Fotoeléctrico|Se absorbe|Queda ionizado|4,13
+r Rayleigh|Cambia de dirección|No se ioniza|14
+@interaccion-02|Ángulo del fotón|Corrimiento|Energía|En el espectro
+a1=60°; a2=90°; a3=180°
+b1=0,5·λ_C; b2=λ_C; b3=Corrimiento máximo
+c1=Reparto fotón-electrón; c2=Energía máxima del electrón; c3=Fotón retrodispersado
+d1=Borde Compton; d2=Pico de retrodispersión
+a1>b1 da 2; a2>b2 da 2; a3>b3 da el 1; a1>c1 con 1,332 MeV fija el 4
+b3>c2 deja la 8,11; b3>c3 deja el 12; b2>c1 sirve para calcular el 4
+c2>d1 marca el 8; c3>d2 forma el 10
+T Ejemplos numéricos|Fotón|Resultado
+r Borde del ¹³⁷Cs|662 keV|478 keV|9
+r Retrodispersión|511 keV|170 keV|10
+r Dispersión a 60°|1,332 MeV|0,578 MeV|4
+@interaccion-03|Campo|Umbral|Productos|Energía por partícula
+a1=Núcleo; a2=Electrón atómico
+b1=2·mc² = 1,022 MeV; b2=4·mc² = 2,044 MeV
+c1=Par electrón-positrón; c2=Triplete; c3=Dos fotones de 511 keV
+d1=(E − 1,022)/2; d2=(E − 1,022)/3
+a1>b1 fija el umbral 10; a2>b2 lo duplica 1,11; a1>c1 absorbe momento y da 3; a2>c2 participa y da 2
+b1>c1 se resta para crear el 7; b2>c2 permite el 1; c1>c3 el positrón acaba en 12
+c1>d1 reparte 7; c2>d2 reparte 8
+T Pares y tripletes|Umbral|Dependencia con Z
+r Par en el núcleo|1,022 MeV|Z²|10,13
+r Triplete|2,044 MeV|Z|1,2
+@interaccion-04|Material|Energía|Proceso dominante|Dependencia por átomo
+a1=Agua o tejido; a2=Plomo
+b1=Menos de 30 keV; b2=60 keV; b3=1 MeV; b4=Haz de 6 MV; b5=Más de 25 MeV
+c1=Fotoeléctrico; c2=Compton; c3=Producción de pares
+d1=Z⁴; d2=Z; d3=Z²
+a1>b2 a esta energía 1; a1>b4 en radioterapia 4; a2>b3 a esta energía 3; a1>b1 a esta energía 7; a1>b5 a esta energía 9
+b1>c1 domina el 7; b2>c2 domina el 1; b3>c2 domina el 2,3; b4>c2 domina el 4; b5>c3 domina la 9
+c1>d1 varía como 5; c2>d2 varía como 5; c3>d3 varía como 5
+T Límites aproximados|Fotoeléctrico hasta|Pares desde
+r Agua|30 keV|25 MeV|7,9
+r Plomo|500 keV|5 MeV|8
+@interaccion-05|Dato de partida|Coeficiente|Fórmula|Resultado
+a1=Sección eficaz σ; a2=Densidad y masa atómica; a3=Energía media transferida; a4=Fracción radiada g
+b1=Coeficiente lineal μ; b2=Transferencia μ_tr; b3=Absorción μ_en
+c1=I = I₀·e^(−μx); c2=ln 2/μ; c3=1/μ
+d1=Fracción transmitida; d2=Espesor hemirreductor; d3=Recorrido libre medio
+a1>b1 multiplicada por átomos/cm³ da 3; a2>b1 convierte σ en 3; a3>b2 permite calcular 8; a4>b3 se descuenta en 18
+b1>c1 entra en 1; b1>c2 entra en 2; b1>c3 su inverso es 4
+c1>d1 da la 1; c2>d2 es el 2; c3>d3 es el 4
+T Los tres coeficientes de energía|Qué cuenta
+r μ|Toda interacción|17,3
+r μ_tr|Energía cedida a electrones|8
+r μ_en|Descuenta la radiada|18
+@interaccion-06|Factor|Efecto en el poder de frenado|Detalle|Consecuencia
+a1=Carga de la partícula; a2=Velocidad; a3=Masa; a4=Absorbente; a5=Polarización del medio
+b1=Crece con su cuadrado; b2=Baja con v²; b3=No influye; b4=Proporcional a N·Z; b5=Corrección de densidad
+c1=Partícula lenta al final; c2=Regla de Bragg; c3=Electrones K; c4=Corrección de capa
+d1=Pico de Bragg; d2=Media ponderada por peso; d3=Dejan de contribuir primero
+a1>b1 lo hace crecer 1; a2>b2 lo reduce 2; a3>b3 al contrario que carga y velocidad 3; a4>b4 lo fija como 4; a5>b5 origina la 5
+b2>c1 favorece a la 2,12; b4>c2 en compuestos usa la 10; c3>c4 definen la 6
+c1>d1 produce el 12; c2>d2 es una 10; c3>d3 si v baja 6
+T Magnitudes parecidas|Unidad o dimensión
+r Poder de frenado lineal|MLT⁻²|8
+r Poder de frenado másico|MeV·cm²/g|15
+r Ionización específica|Pares por longitud|9
+@interaccion-07|Partícula|Trayectoria|Regla|Orden de magnitud
+a1=Alfa; a2=Protón; a3=Electrón
+b1=Recta; b2=En zigzag
+c1=R ∝ M/z²; c2=R ∝ T^(3/2) en gas; c3=R = 0,0022·E^1,77; c4=Mitad de la energía en MeV
+d1=Unos cm en aire; d2=Unos cm en agua; d3=Metros en aire
+a1>b1 sigue una línea 8; a3>b2 se mueve 8; a1>c2 cumple 3; a2>c3 en agua cumple 4; a2>b1 casi 8
+b1>c1 a igual velocidad 1; b2>c4 en agua, cm igual a la 14
+c2>d1 da 2; c3>d2 da 13; b2>d3 con 1 MeV llega a 6
+T Alcances que conviene saber|Medio|Alcance
+r Alfa de 6 MeV|Aire|4,55 cm|2
+r Protón de 149 MeV|Agua|139,6 mm|4
+r Electrón de 100 keV|Agua|Décimas de mm|6
+@interaccion-08|Factor|Efecto|Ejemplo|Consecuencia
+a1=Z del medio; a2=Energía del electrón; a3=Masa de la partícula; a4=Tensión del tubo
+b1=Aumenta la fracción radiada; b2=Baja la energía crítica; b3=Reduce con M²; b4=Fija λ = hc/(eV)
+c1=Plomo, 9,51 MeV; c2=Agua, 92,0 MeV; c3=Muon y protón; c4=80 kV, 0,155 Å
+d1=Blanco de rayos X con Z alto; d2=Betas: blindaje de Z bajo; d3=Radian muy poco
+a1>b1 si sube 2; a2>b1 si sube 2; a1>b2 si sube 4; a3>b3 la radiación se 6; a4>b4 determina 9
+b2>c1 en el 4; b2>c2 en el 4; b3>c3 por eso el 6,7; b4>c4 con 9
+b1>d1 justifica el 16; b1>d2 justifica en 15; c3>d3 a estas energías 6,7
+T Fluorescencia y frenado|Espectro|Dirección
+r Fluorescencia|Discreto|Isótropa|10
+r Frenado|Continuo|Anisótropa|8,10
+@interaccion-09|Proyectil|Blanco|Energía cedida|Resultado
+a1=Protón; a2=Neutrón; a3=Alfa
+b1=Electrón; b2=Hidrógeno; b3=Helio; b4=Núcleo pesado
+c1=Máximo 0,22 %; c2=Hasta el total; c3=Máximo 64 %; c4=Casi nula
+d1=Muchos choques pequeños; d2=Mejor moderador; d3=Difusión de Rutherford
+a1>b1 choca sobre todo con el 5; a2>b2 choca con masa igual, 7; a2>b3 choca con el 8; a3>b4 se desvía con un 6
+b1>c1 recibe como 2; b2>c2 recibe 13; b3>c3 recibe como 8; b4>c4 recibe una energía 6
+c1>d1 obliga a 2,5; c2>d2 lo hace 7,13; b4>d3 produce la 11
+T Fracción máxima cedida en un choque|Fracción
+r Protón a electrón|0,22 %|2
+r Kaón a electrón|0,41 %|4
+r Neutrón a helio|64 %|8
+@interaccion-10|Partícula|Condición|Magnitud|Uso o dato
+a1=Partícula cargada; a2=Neutrón; a3=Muon y pion
+b1=β mayor que 1/n; b2=Cruza la frontera de dos medios; b3=Igual momento
+c1=cos θ = 1/(n·β); c2=Energía (γ − 1)·mc²; c3=Radiación de transición
+d1=Electrón en agua: 0,26 MeV; d2=Protón en agua: 485 MeV; d3=1 GeV a 10 TeV; d4=1,26 < n < 1,41
+a1>b1 emite si 1; a1>b2 emite también si 8; a3>b3 comparados a 6
+b1>c1 fija el ángulo 3; b1>c2 fija el umbral 4,9; b2>c3 da la 8; a2>c1 no emite, no hay cono 2
+c2>d1 da 10; c2>d2 da 4; c3>d3 identifica de 8; b3>d4 se separan con 6
+T Umbral Cherenkov|Índice|Energía cinética
+r Electrón|1,60|0,143 MeV|5
+r Electrón|1,33|0,26 MeV|10
+r Protón en agua|1,33|485 MeV|4,10
+@interaccion-11|Origen|Proceso|Energía|Rasgo
+a1=Vacante en la capa K; a2=Producción de pares en el detector
+b1=Fluorescencia; b2=Electrón Auger; b3=Escapa un fotón de 511 keV; b4=Escapan los dos
+c1=Crece como (Z − 1)²; c2=E_K − 2·E_L; c3=E − mc²; c4=E − 2·mc²
+d1=Espectro discreto; d2=Domina con Z alto; d3=Domina con Z bajo
+a1>b1 se rellena con 6; a1>b2 se rellena con 1; a2>b3 a veces 5; a2>b4 a veces 8
+b1>c1 su energía K alfa 7; b2>c2 su energía es 2; b3>c3 deja un pico en 5; b4>c4 deja un pico en 8
+b1>d1 tiene 4; b2>d1 tiene 4; b1>d2 en la competencia 6; b2>d3 en la competencia 6
+T Picos de escape|Energía|Causa
+r Escape simple|E − mc²|Sale un fotón|5
+r Escape doble|E − 2·mc²|Salen los dos fotones|8

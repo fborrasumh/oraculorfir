@@ -1,0 +1,78 @@
+{
+ "asig": "radioterapia",
+ "temas": [
+  {
+   "id": "radioterapia-01",
+   "nombre": "Braquiterapia y aceleradores",
+   "resumen": "Decaimiento de las fuentes de braquiterapia y tipos de acelerador.",
+   "hechos": [
+    {
+     "texto": "Dosis total de un implante permanente: tasa inicial por la vida media, D = 1,44·T·D₀. Con ¹²⁵I y 2,5 cGy/h son 51,4 Gy.",
+     "preguntas": [
+      "2010-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la fuente decae, el tiempo de tratamiento aumenta en el factor 2ⁿ. Con ¹⁹²Ir y 4,5 semividas, 15 min pasan a 339,4 min.",
+     "preguntas": [
+      "2013-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acelerador Van de Graaff usa solo campos electrostáticos.",
+     "preguntas": [
+      "2023-176"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fuentes",
+     "puntos": [
+      "El ¹²⁵I tiene una semivida de 59,4 días y el ¹⁹²Ir, de 74 días.",
+      "El ¹⁹²Ir se usa en implantes temporales de alta tasa y el ¹²⁵I, en implantes permanentes de próstata."
+     ]
+    },
+    {
+     "titulo": "Aceleradores",
+     "puntos": [
+      "El acelerador lineal clínico usa ondas de radiofrecuencia.",
+      "El ciclotrón combina un campo magnético fijo y un campo eléctrico alterno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se calcula la dosis total de un implante permanente?",
+     "r": "Tasa inicial por 1,44 semividas."
+    },
+    {
+     "p": "¿Qué acelerador es solo electrostático?",
+     "r": "El Van de Graaff."
+    },
+    {
+     "p": "¿Qué semivida tiene el ¹⁹²Ir?",
+     "r": "74 días."
+    },
+    {
+     "p": "¿Qué isótopo se usa en implantes permanentes de próstata?",
+     "r": "El ¹²⁵I."
+    },
+    {
+     "p": "¿Qué campos usa el ciclotrón?",
+     "r": "Uno magnético fijo y uno eléctrico alterno."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2010-194": "radioterapia-01",
+  "2013-160": "radioterapia-01",
+  "2023-176": "radioterapia-01"
+ }
+}

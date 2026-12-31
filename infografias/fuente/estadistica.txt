@@ -1,0 +1,66 @@
+@estadistica-01|Medida|Operación|Incertidumbre|Aplicación
+a1=Cuentas N; a2=Cuentas totales y fondo; a3=Dos muestras
+b1=Tasa N/t; b2=Tasa neta; b3=Cociente
+c1=√N/t; c2=Suma de varianzas; c3=Relativos en cuadratura
+d1=180 ± 6 por segundo; d2=Reparto óptimo del tiempo; d3=1,985 ± 0,027
+a1>b1 se divide y da 1; a2>b2 se restan en 2; a3>b3 se comparan en 5
+b1>c1 tiene 1; b2>c2 exige la 2,10; b3>c3 exige sumar 5
+c1>d1 da 7; c2>d2 se minimiza con el 3; c3>d3 da 5
+T Reglas de propagación|Se suman
+r Suma o resta|Varianzas|2,10
+r Producto o cociente|Varianzas relativas|5
+@estadistica-02|Condición|Distribución|Cálculo|Ejemplo
+a1=n grande y p pequeña; a2=Tasa constante; a3=Media mayor que 20
+b1=Poisson; b2=Gaussiana
+c1=μⁿ·e^(−μ)/n!; c2=1 − suma de P(0) a P(k); c3=Media igual a varianza
+d1=P(18) = 8,4 %; d2=P(más de 2) = 0,323; d3=⟨n²⟩ = a² + a
+a1>b1 llevan a 10; a2>b1 es requisito 11; a3>b2 se aproxima a 13
+b1>c1 usa 1; b1>c2 para colas usa 12; b1>c3 cumple 6
+c1>d1 con media 20 da 1; c2>d2 con media 2 da 5; c3>d3 implica 7
+T Medias que se repiten|Media|Resultado
+r Suero, 2000 personas|2|P(3) = 0,180|5
+r Partículas alfa|3|P(menos de tres) = 42,3 %|3
+@estadistica-03|Pregunta|Herramienta|Fórmula|Ejemplo
+a1=k éxitos en n intentos; a2=Al menos un éxito; a3=Ordenar con repetidos; a4=Elegir sin orden
+b1=Binomial; b2=Suceso contrario; b3=Permutaciones; b4=Combinaciones
+c1=C(n,k)·p^k·(1 − p)^(n − k); c2=1 − (1 − p)ⁿ; c3=n!/(a!·b!·…)
+d1=4 monedas, 2 caras: 3/8; d2=1680 palabras; d3=Grupos equilibrados: 0,4
+a1>b1 se resuelve con la 1; a2>b2 se resuelve con el 10; a3>b3 usa 6; a4>b4 usa 11
+b1>c1 aplica 1; b2>c2 aplica 10; b3>c3 aplica 6
+c1>d1 da 2; c3>d2 da 6; b4>d3 da 7
+T Binomial|Valor
+r Media|n·p|9
+r Varianza|n·p·(1 − p)|9
+@estadistica-04|Dato|Regla|Paso|Problema típico
+a1=Varias causas posibles; a2=Dos sucesos; a3=Extracción sin reposición
+b1=Probabilidad total; b2=Unión; b3=Independencia; b4=Probabilidades que cambian
+c1=Bayes; c2=Leyes de Morgan; c3=Producto de probabilidades
+d1=Taxi azul: 0,41; d2=Intersección de contrarios; d3=Cuatro rojas: 33/323; d4=Exactamente una
+a1>b1 se suman con la 4; a2>b2 se combinan con la 6; a2>b3 si cumplen 7; a3>b4 obliga a usar 8
+b1>c1 es el denominador de 11; b2>c2 se niega con 12; b3>c3 permite el 7; b4>c3 también usa el 8
+c1>d1 da 3; c2>d2 da la 6; c3>d3 da 8; c3>d4 resuelve 7
+T Leyes de Morgan|Equivale a
+r No(A o B)|No A y no B|12
+r No(A y B)|No A o no B|13
+@estadistica-05|Punto de partida|Concepto|Fórmula o regla|Valor
+a1=Población normal; a2=Muestra de N medidas; a3=Distribución asimétrica; a4=Hipótesis nula
+b1=Áreas por σ; b2=Error estándar; b3=Orden de los promedios; b4=Valor p; b5=Límite central
+c1=Factor de cobertura k; c2=σ/√N; c3=Media ≥ mediana ≥ moda; c4=t de Student
+d1=k = 3: 99,7 %; d2=n = 984; d3=Umbral del 95 %
+a1>b1 se reparte en 1; a2>b2 tiene como error 2; a3>b3 si es positiva 7; a4>b4 se evalúa con el 11; a2>b5 si N crece 14
+b1>c1 se expresa con 1; b2>c2 vale 2; b3>c3 cumple 7; b4>c4 se obtiene con 12
+c1>d1 por ejemplo 1; c2>d2 sirve para hallar 4; b4>d3 se compara con el 13
+T Áreas de la normal|Dentro|Por debajo
+r ±1σ|68,3 %|84,1 %|1,16
+r ±2σ|95,4 %|97,7 %|1,16
+@estadistica-06|Objeto|Propiedad|Cálculo|Resultado
+a1=Densidad f(x); a2=Estimador; a3=Función de medidas; a4=Montecarlo
+b1=Integra 1; b2=Función de distribución; b3=No sesgado; b4=Propagación de errores; b5=Transformación inversa
+c1=Constante de normalización; c2=Cuartiles; c3=Covarianza; c4=x = −ln(1 − u)/λ
+d1=a = 1/4; d2=1, √2 y √3; d3=Error de t² doble; d4=Varianza inversa a las historias
+a1>b1 siempre 1; a1>b2 se integra para dar la 2,3; a2>b3 es bueno si es 8; a3>b4 exige 16; a4>b5 muestrea con la 14
+b1>c1 permite hallar la 1; b2>c2 permite hallar los 2; b4>c3 incluye la 10,16; b5>c4 para la exponencial 14
+c1>d1 en a·x³ da 1; c2>d2 en x/2 da 2; b4>d3 hace el 11; a4>d4 tiene una 13
+T Distribuciones|Media|Varianza
+r Exponencial|β|β²|6
+r Ji cuadrado|n|2n|7

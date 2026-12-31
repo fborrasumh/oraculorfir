@@ -1,0 +1,11 @@
+@radiodiagnostico-01|Elemento|Qué fija|Fenómeno|Resultado
+a1=Kilovoltaje; a2=Corriente del tubo; a3=Ánodo de tungsteno
+b1=Energía máxima; b2=Número de fotones; b3=Alto Z y punto de fusión
+c1=Efecto Compton; c2=Efecto fotoeléctrico; c3=Calor
+d1=λ = hc/(eV); d2=Contraste del hueso; d3=Interacción dominante en tejido
+a1>b1 determina la 6; a2>b2 determina el 6; a3>b3 se elige por su 2; b3>c3 soporta mucho 2,5
+b1>c1 en diagnóstico favorece el 3; b1>d1 equivale a 1; c1>d3 es la 3; c2>d2 produce el 7
+a3>c3 convierte la mayor parte en 5
+T Mandos del tubo|Cambia
+r Kilovoltaje|Energía máxima|6
+r Corriente|Número de fotones|6

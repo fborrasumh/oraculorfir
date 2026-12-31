@@ -1,0 +1,127 @@
+@dosimetria-01|Modelo|Tasa medida|A tasa alta|Cálculo típico
+a1=No paralizable; a2=Paralizable
+b1=m = n/(1 + n·τ); b2=m = n·e^(−n·τ); b3=m ≈ n·(1 − n·τ)
+c1=Tiende a 1/τ; c2=Máximo en n = 1/τ y baja
+d1=n = m/(1 − m·τ); d2=τ = ln(n/m)/n; d3=Fracción registrada 1 − m·τ
+a1>b1 cumple 3; a2>b2 cumple 6; a1>b3 a tasa baja 9; a2>b3 a tasa baja 9
+b1>c1 satura y 4; b2>c2 llega a un 5,8
+b1>d1 se despeja 1; b2>d2 se despeja 6; b1>d3 da la 2
+T Dos modelos de tiempo muerto|Tasa máxima|Forma
+r No paralizable|1/τ|Sube y se satura|4
+r Paralizable|1/(e·τ)|Sube y baja|5,8
+@dosimetria-02|Detector|Portadores|Factor de Fano|Resultado
+a1=Centelleador NaI(Tl); a2=Semiconductor; a3=Gas proporcional
+b1=100 eV por fotoelectrón; b2=Unos 3 eV por par; b3=Energía 10 veces mayor que en sólido
+c1=Fano cercano a 1; c2=Fano cercano a 0,1
+d1=Alta eficiencia; d2=Mejor resolución; d3=Resolución como 1/√E
+a1>b1 necesita unos 14; a2>b2 necesita 7,13; a3>b3 necesita 9; a1>d1 destaca por su 10,15
+b1>c1 su varianza da 1; b2>c2 su varianza da 13; b3>d3 limita la 5,6
+c2>d2 menor factor, 2,8; b2>d2 más portadores, 13
+T Medir la resolución|Fórmula
+r Anchura del pico|FWHM = 2,35·σ|3
+r Resolución|FWHM/E|4
+r Dependencia|1/√E|5
+@dosimetria-03|Proceso|Dónde ocurre|Señal|Posición
+a1=Absorción total; a2=Creación de pares; a3=Dispersión Compton; a4=Dos fotones a la vez
+b1=Dentro del detector; b2=Fuera del detector
+c1=Fotopico; c2=Escape simple; c3=Escape doble; c4=Pico de aniquilación; c5=Pico de retrodispersión; c6=Pico suma
+d1=E − 511 keV; d2=E − 1022 keV; d3=511 keV; d4=0,20 a 0,25 MeV
+a1>b1 sucede 15; a2>b1 si sucede 3; a2>b2 si sucede 5; a3>b2 a menudo 1; a4>c6 da el 2
+b1>c1 forma el 15; b1>c2 forma el 3,12; b1>c3 forma el 3,12; b2>c4 forma el 5; b2>c5 forma el 1
+c2>d1 está en 12; c3>d2 está en 12; c4>d3 está en 5; c5>d4 está en 1
+T Picos del ²⁴Na de 2754 keV|Energía
+r Fotopico|2754 keV|3
+r Escape simple|2243 keV|3,12
+r Escape doble|1732 keV|3,12
+@dosimetria-04|Detector|Condición|Efecto|Cálculo
+a1=Cámara abierta; a2=Cámara cerrada; a3=Contador proporcional
+b1=Cambian P y T; b2=Masa de gas fija; b3=Multiplicación en gas; b4=Iones de trazas distintas
+c1=Cambia la carga recogida; c2=Sin corrección; c3=Dos mesetas alfa y beta; c4=Recombinación general
+d1=k = (P₀/P)·(T/T₀); d2=Factor 1,000; d3=V = Q/C; d4=Energía = (Q/e)·W
+a1>b1 le afecta que 2; a2>b2 tiene la 4; a3>b3 trabaja con 11,14; a1>b4 pierde señal por 8
+b1>c1 hace que 2,5; b2>c2 permite medir 4; b3>c3 permite ver 12; b4>c4 define la 8
+c1>d1 se corrige con 3; c2>d2 supone un 4; b3>d3 amplifica el pulso 6; c1>d4 se convierte con 1
+T Abierta o cerrada|Al subir la temperatura|Factor
+r Cámara abierta|Baja la carga|k = (P₀/P)·(T/T₀)|3,5
+r Cámara cerrada|No cambia|1,000|4
+@dosimetria-05|Radiación o gas|Qué ocurre|Señal|Uso
+a1=Partícula cargada; a2=Fotón gamma; a3=Gas noble; a4=Gas de extinción
+b1=Ioniza directamente; b2=Libera un electrón; b3=Avalancha en todo el ánodo; b4=Neutraliza iones y absorbe ultravioleta
+c1=Pulsos iguales; c2=Un solo pulso
+d1=Solo cuenta partículas; d2=Vigilancia de área; d3=No es espectrómetro
+a1>b1 al entrar 5; a2>b2 en su interacción 5; a3>b3 se ioniza en una 3,7; a4>b4 actúa porque 4
+b1>c1 produce 1; b2>c1 produce 1; b3>c1 por eso da 7; b4>c2 asegura 4
+c1>d1 por eso 2; c1>d3 por eso 2; d1>d2 basta para la 6
+T Gases del contador|Función
+r Gas noble|Se ioniza|3
+r Gas de extinción|Evita pulsos múltiples|4
+@dosimetria-06|Etapa|Componente|Magnitud|Problema típico
+a1=Centelleo; a2=Conversión de luz; a3=Multiplicación
+b1=Orgánico; b2=NaI(Tl); b3=Fotocátodo; b4=Dínodos
+c1=Fórmula de Birks; c2=Talio como activador; c3=Eficiencia cuántica; c4=Ganancia δⁿ
+d1=Extinción; d2=Número de fotoelectrones; d3=Tensión 0,1 %, ganancia 1 %; d4=Corriente oscura
+a1>b1 rápido, en un 10; a1>b2 para gammas, en 11; a2>b3 ocurre en el 5; a3>b4 ocurre en los 1
+b1>c1 se describe con la 7; b2>c2 lleva 13; b3>c3 tiene una 5; b4>c4 dan una 12
+c1>d1 trata la 6,7; c3>d2 fija el 5; c4>d3 explica que con 3; c4>d4 permite calcular la 2
+T Tipos de centelleador|Ventaja|Uso
+r Orgánico|Rápido|Betas y neutrones rápidos|10
+r Inorgánico|Más luz o más Z|Gammas|11
+@dosimetria-07|Detector|Principio|Propiedad|Uso
+a1=TLD; a2=MOSFET; a3=Película radiocrómica; a4=⁶Li o ¹⁰B
+b1=Electrones en trampas; b2=Semiconductor; b3=Detector pasivo; b4=Emite partículas cargadas
+c1=Curva de brillo; c2=Pequeño tamaño; c3=Independiente de la tasa de dosis; c4=Parafina para frenar
+d1=Dosimetría personal; d2=Neutrones rápidos
+a1>b1 guarda 14; a2>b2 es un 4; a3>b3 es un 7; a4>b4 con un neutrón 8,16
+b1>c1 al calentar dan la 2; b2>c2 destaca por su 4; b3>c3 es 7; b4>c4 necesita 9
+b1>d1 se aprovecha en 3; c4>d2 permite medir 9
+T Reacciones para neutrones térmicos|Producto
+r ¹⁰B|Alfa y ⁷Li|16
+r ⁶Li|Alfa y ³H|16
+r ³He|Protón y ³H|16
+@dosimetria-08|Haz|Interacción|Magnitud|Unidad
+a1=Fluencia de energía Ψ; a2=Fluencia de partículas
+b1=Energía transferida; b2=Energía depositada; b3=Carga liberada en aire
+c1=Kerma; c2=Dosis absorbida; c3=Exposición; c4=Dosis equivalente
+d1=Gy = J/kg; d2=C/kg; d3=Sv; d4=m⁻²
+a1>b1 cede primero 5; a1>b3 en aire 6; a1>b2 con equilibrio 12; a2>d4 se mide en 2
+b1>c1 define el 5; b2>c2 define la 5; b3>c3 define la 1,6
+c2>c4 se pondera y da la 13; c2>d1 se mide en 10; c3>d2 se mide en 1; c4>d3 se mide en 3
+T Unidades que se preguntan|Unidad
+r Exposición|C/kg|1
+r Tasa de exposición|A/kg|1
+r Radiancia energética|W·m⁻²·sr⁻¹|2
+@dosimetria-09|Situación|Método|Fórmula|Condición o dato
+a1=Emisor interno; a2=Haz de partículas; a3=Cavidad en un medio; a4=Agua irradiada
+b1=Actividad y energía media; b2=Fluencia; b3=Bragg-Gray; b4=Calorímetro
+c1=A·E/m; c2=Por poder de frenado másico; c3=Cociente de poderes de frenado; c4=0,24 mK por Gy
+d1=1,90·10⁻⁸ Gy/s; d2=10 Gy en 1 s; d3=Spencer-Attix; d4=Sin corrección por LET
+a1>b1 se calcula con 1; a2>b2 se calcula con 3; a3>b3 se trata con 10; a4>b4 se mide con 13
+b1>c1 se combinan en 1,4; b2>c2 se multiplica 3; b3>c3 usa el 10; b4>c4 detecta 13
+c1>d1 con ¹⁴C da 1; c2>d2 en el ejemplo da 3; c3>d3 se mejora con 5; b4>d4 trabaja 7
+T Teorías de cavidad|Electrones secundarios
+r Bragg-Gray|No los trata aparte|5,10
+r Spencer-Attix|Los tiene en cuenta|5
+@dosimetria-10|Geometría|Fórmula|Ejemplo|Consecuencia
+a1=Disco lejano; a2=Detector de pozo; a3=Tres detectores; a4=Muestreo de una imagen
+b1=Ω ≈ π·a²/d²; b2=(1 + cos θ)/2; b3=3p²(1 − p) + p³; b4=1/(2·distancia)
+c1=0,75 con 60°; c2=89,6 % con p = 80 %; c3=1,7 cm⁻¹ con 3 mm
+d1=Cae con el cuadrado de la distancia; d2=Frecuencia de Nyquist
+a1>b1 subtiende 1; a2>b2 su eficiencia es 3; a3>b3 al menos 2 dan 8; a4>b4 tiene como límite 5
+b2>c1 vale 3; b3>c2 vale 4; b4>c3 vale 5
+b1>d1 por eso la señal 1,11; c3>d2 es la 5
+T Eficiencias geométricas|Valor
+r Contacto con detector plano|0,5|10
+r Pozo con apertura de 60°|0,75|3
+r Disco de 3,75 cm a 20 cm|0,0088|2
+@dosimetria-11|Dispositivo|Magnitud|Resultado|Matiz
+a1=Preamplificador de carga; a2=Conformador; a3=Termopar; a4=Red cristalina; a5=Control proporcional
+b1=Carga depositada; b2=Polo y cero; b3=Fuerza electromotriz; b4=Puntos por celda; b5=Consigna
+c1=Tensión de salida; c2=Cociente 1; c3=Temperatura; c4=Centrada en el cuerpo: 2; c5=Offset
+d1=Cerca del detector; d2=Evita bajar de cero; d3=Sin eje de quinto orden
+a1>b1 recoge la 1; a2>b2 ajusta 2; a3>b3 mide una 4; a4>b4 se describe por sus 13; a5>b5 compara con la 3
+b1>c1 es proporcional a la 1; b2>c2 cancelan con 2; b3>c3 indica la 4; b4>c4 por ejemplo 8; b5>c5 deja un 3
+a1>d1 se coloca 10; c2>d2 consigue lo que 11; a4>d3 siempre 7
+T Redes cúbicas|Puntos por celda
+r Simple|1|13
+r Centrada en el cuerpo|2|8,13
+r Centrada en las caras|4|13

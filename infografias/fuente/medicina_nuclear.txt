@@ -1,0 +1,22 @@
+@medicina_nuclear-01|Isótopo|Origen|Emisión|Uso o límite
+a1=¹⁸F; a2=⁹⁹ᵐTc; a3=¹³N
+b1=Ciclotrón; b2=Generador de ⁹⁹Mo
+c1=β⁺ y fotones de 511 keV; c2=Fotón de 140 keV
+d1=FDG para PET; d2=Imagen convencional; d3=Rango del positrón
+a1>b1 se produce en 6; a2>b2 se obtiene de un 7; a3>c1 emite 4; a1>c1 emite 1,8
+b2>c2 da un isótopo con 10; b1>d1 suministra isótopos para 1,6
+c1>d1 permite la 1,8; c1>d3 limita la imagen el 3; c2>d2 es adecuado para 5
+T Dos isótopos clave|Semivida|Emisión
+r ⁹⁹Mo|66 h|Padre del generador|7,11
+r ⁹⁹ᵐTc|6 h|140 keV|10
+@medicina_nuclear-02|Pérdida|Magnitud|Cálculo|Ejemplo
+a1=Desintegración física; a2=Eliminación biológica
+b1=Semivida física; b2=Semivida biológica; b3=Actividad del vial
+c1=Semivida efectiva; c2=Fracción 1/2ⁿ; c3=Masa del isótopo
+d1=6 h y 2 h: 1,5 h; d2=De 10 a 1,25 mCi; d3=1 GBq: 5,1 ng
+a1>b1 se mide con la 1; a2>b2 se mide con la 1; a1>b3 reduce la 3
+b1>c1 entra en la 1; b2>c1 entra en la 1; b3>c3 se convierte en 4; b1>c2 determina la 8
+c1>d1 con 2; c2>d2 son tres semividas 2; c3>d3 da 4
+T Relación entre semividas|Resultado
+r Efectiva y física|La efectiva es menor|6
+r Biológica muy larga|Efectiva casi igual a la física|7

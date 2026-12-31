@@ -1,0 +1,90 @@
+{
+ "asig": "radiodiagnostico",
+ "temas": [
+  {
+   "id": "radiodiagnostico-01",
+   "nombre": "Tubo de rayos X e imagen radiológica",
+   "resumen": "Espectro del tubo, elección del ánodo e interacción dominante en diagnóstico.",
+   "hechos": [
+    {
+     "texto": "Longitud de onda mínima del espectro continuo: λ = hc/(eV). Con 40 kV son 0,031 nm.",
+     "preguntas": [
+      "2018-118",
+      "2010-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ánodo es de tungsteno por su alto punto de fusión y su alto número atómico.",
+     "preguntas": [
+      "2019-167",
+      "2026-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En haces con energía máxima de 100 keV, la interacción dominante en tejido es el efecto Compton.",
+     "preguntas": [
+      "2012-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La imagen es la convolución del objeto con la respuesta del sistema a un punto.",
+     "preguntas": [
+      "2010-253"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tubo",
+     "puntos": [
+      "Solo alrededor del 1 % de la energía de los electrones se convierte en rayos X; el resto es calor.",
+      "El kilovoltaje fija la energía máxima; la corriente del tubo, el número de fotones."
+     ]
+    },
+    {
+     "titulo": "Imagen",
+     "puntos": [
+      "El contraste entre hueso y tejido blando procede sobre todo del efecto fotoeléctrico.",
+      "La transformada de Fourier de la respuesta a una línea da la función de transferencia de modulación (MTF)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué se usa tungsteno en el ánodo?",
+     "r": "Por su alto punto de fusión y su alto Z."
+    },
+    {
+     "p": "¿Qué fija el kilovoltaje?",
+     "r": "La energía máxima de los fotones."
+    },
+    {
+     "p": "¿Cuánta energía se convierte en rayos X?",
+     "r": "Alrededor del 1 %."
+    },
+    {
+     "p": "¿Cómo se forma la imagen a partir del objeto?",
+     "r": "Por convolución con la respuesta a un punto."
+    },
+    {
+     "p": "¿Qué longitud de onda mínima da un tubo de 40 kV?",
+     "r": "0,031 nm."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2018-118": "radiodiagnostico-01",
+  "2010-196": "radiodiagnostico-01",
+  "2019-167": "radiodiagnostico-01",
+  "2026-165": "radiodiagnostico-01",
+  "2012-138": "radiodiagnostico-01",
+  "2010-253": "radiodiagnostico-01"
+ }
+}

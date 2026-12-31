@@ -1,0 +1,71 @@
+{
+ "asig": "radiobiologia",
+ "temas": [
+  {
+   "id": "radiobiologia-01",
+   "nombre": "Efectos estocásticos y eficacia biológica relativa",
+   "resumen": "Dos conceptos que se han preguntado: cómo dependen los efectos de la dosis y qué es la RBE.",
+   "hechos": [
+    {
+     "texto": "En los efectos estocásticos, la probabilidad de aparición aumenta con la dosis.",
+     "preguntas": [
+      "2018-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "RBE = dosis de una radiación de referencia de baja LET / dosis de la radiación considerada, con el mismo efecto biológico.",
+     "preguntas": [
+      "2023-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de efectos",
+     "puntos": [
+      "Los efectos estocásticos no tienen umbral a efectos de protección; ejemplos: cáncer y efectos hereditarios.",
+      "Los efectos deterministas o reacciones tisulares tienen umbral y su gravedad crece con la dosis; ejemplo: eritema."
+     ]
+    },
+    {
+     "titulo": "LET y daño",
+     "puntos": [
+      "La radiación de alta LET, como las alfas, tiene mayor RBE que los fotones.",
+      "La RBE crece con la LET hasta unos 100 keV/μm y después baja.",
+      "Las células mal oxigenadas resisten más la radiación de baja LET."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué aumenta con la dosis en los efectos estocásticos?",
+     "r": "La probabilidad."
+    },
+    {
+     "p": "¿Qué aumenta con la dosis en los deterministas?",
+     "r": "La gravedad, por encima de un umbral."
+    },
+    {
+     "p": "¿Cómo se define la RBE?",
+     "r": "Dosis de referencia entre dosis de la radiación estudiada, a igual efecto."
+    },
+    {
+     "p": "¿A qué LET es máxima la RBE?",
+     "r": "A unos 100 keV/μm."
+    },
+    {
+     "p": "¿Qué células resisten más la baja LET?",
+     "r": "Las mal oxigenadas."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2018-186": "radiobiologia-01",
+  "2023-002": "radiobiologia-01"
+ }
+}

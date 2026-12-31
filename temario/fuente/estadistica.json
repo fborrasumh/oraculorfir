@@ -1,0 +1,873 @@
+{
+ "asig": "estadistica",
+ "temas": [
+  {
+   "id": "estadistica-01",
+   "nombre": "Estadística de contaje: tasas e incertidumbre",
+   "resumen": "El problema más repetido: tasa neta, su desviación estándar y el reparto óptimo del tiempo entre muestra y fondo.",
+   "hechos": [
+    {
+     "texto": "La desviación estándar de N cuentas es √N. La de la tasa es √N/t.",
+     "preguntas": [
+      "2014-199",
+      "2012-151",
+      "2011-200",
+      "2021-153",
+      "2021-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tasa neta: R = G/t_G − F/t_F, con σ = √(G/t_G² + F/t_F²).",
+     "preguntas": [
+      "2013-153",
+      "2014-156",
+      "2012-147",
+      "2014-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reparto óptimo del tiempo: t_total/t_fondo = √(R_total/R_fondo).",
+     "preguntas": [
+      "2012-221",
+      "2021-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo mínimo para una incertidumbre relativa dada se despeja de la varianza de la tasa neta.",
+     "preguntas": [
+      "2014-201",
+      "2012-220",
+      "2015-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cociente de dos medidas: los errores relativos se suman en cuadratura. Con 16265 y 8192 cuentas: 1,985 ± 0,027.",
+     "preguntas": [
+      "2014-208",
+      "2013-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si una constante de desintegración es pequeña frente al tiempo de medida, σ = √(λ·N) ≈ √A en 1 s. Con 37 Bq son 6,08 s⁻¹.",
+     "preguntas": [
+      "2015-176"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ejemplos de control",
+     "puntos": [
+      "900 cuentas en 5 s son 180 ± 6 cuentas por segundo.",
+      "100 cuentas en 10 s son 10 ± 1 s⁻¹."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "Nunca se hace la raíz de una tasa: la raíz se aplica a las cuentas y después se divide por el tiempo.",
+      "En una resta de tasas, las varianzas se suman, no se restan."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la desviación estándar de N cuentas?",
+     "r": "√N."
+    },
+    {
+     "p": "¿Cómo se reparte el tiempo entre total y fondo?",
+     "r": "Como la raíz del cociente de sus tasas."
+    },
+    {
+     "p": "¿Se restan las varianzas al restar el fondo?",
+     "r": "No, se suman."
+    },
+    {
+     "p": "¿Qué tasa dan 900 cuentas en 5 s?",
+     "r": "180 ± 6 por segundo."
+    },
+    {
+     "p": "¿Cómo se combinan los errores de un cociente?",
+     "r": "Se suman en cuadratura los relativos."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-02",
+   "nombre": "Distribución de Poisson",
+   "resumen": "Cálculo de probabilidades con una media dada. El suero con probabilidad 0,001 en 2000 personas ha salido tres veces.",
+   "hechos": [
+    {
+     "texto": "P(n) = μⁿ·e^(−μ)/n!. Con media 20, P(18) = 8,4 %.",
+     "preguntas": [
+      "2011-239",
+      "2015-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de calcular hay que pasar la media al intervalo pedido: 20 por minuto son 3,33 en 10 s.",
+     "preguntas": [
+      "2026-169",
+      "2020-169",
+      "2013-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con media 3, la probabilidad de menos de tres sucesos es del 42,3 %.",
+     "preguntas": [
+      "2015-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 0,453 cuentas por segundo, P(2) = 6,5 %. Con 7 llegadas por hora, P(5) = 0,1277.",
+     "preguntas": [
+      "2015-175",
+      "2025-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 2000 personas y p = 0,001, la media es 2: P(3) = 0,180 y P(más de 2) = 0,323.",
+     "preguntas": [
+      "2015-221",
+      "2014-221",
+      "2013-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Poisson, la media y la varianza son iguales.",
+     "preguntas": [
+      "2012-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor esperado de n² es a² + a.",
+     "preguntas": [
+      "2010-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de cumpleaños en un día entre 1000 personas tiene media 2,74 y desviación 1,66. P(2) ≈ 0,24.",
+     "preguntas": [
+      "2012-232",
+      "2019-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 18000 cuentas en 100 horas, la media es de 3 por minuto y se aplica P(n) para el número de intervalos.",
+     "preguntas": [
+      "2014-200"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuándo se usa",
+     "puntos": [
+      "Es el límite de la binomial con n grande, p pequeña y media n·p.",
+      "Los sucesos deben ser independientes y tener tasa constante."
+     ]
+    },
+    {
+     "titulo": "Atajo",
+     "puntos": [
+      "P(más de k) = 1 − suma de P(0) hasta P(k).",
+      "Para media mayor que unos 20, se aproxima a una gaussiana."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación hay entre media y varianza en Poisson?",
+     "r": "Son iguales."
+    },
+    {
+     "p": "¿De qué distribución es límite Poisson?",
+     "r": "De la binomial."
+    },
+    {
+     "p": "¿Cuánto vale P(0) con media μ?",
+     "r": "e^(−μ)."
+    },
+    {
+     "p": "¿Cuál es el valor esperado de n²?",
+     "r": "a² + a."
+    },
+    {
+     "p": "¿Qué se hace primero en un problema de Poisson?",
+     "r": "Pasar la media al intervalo pedido."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-03",
+   "nombre": "Binomial y combinatoria aplicada",
+   "resumen": "Monedas, dados, ventas y permutaciones con repetición.",
+   "hechos": [
+    {
+     "texto": "Binomial: P(k) = C(n,k)·p^k·(1 − p)^(n − k).",
+     "preguntas": [
+      "2014-224",
+      "2018-209",
+      "2015-217",
+      "2012-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuatro monedas: 1/16, 1/4, 3/8, 1/4 y 1/16 para 0 a 4 caras.",
+     "preguntas": [
+      "2012-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nueve o más caras en 10 intentos: 11/1024 = 0,0107.",
+     "preguntas": [
+      "2011-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un 3 como mucho una vez en cinco tiradas de dado: 3125/3888.",
+     "preguntas": [
+      "2019-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paseo aleatorio: tras n pasos solo se alcanzan posiciones con la misma paridad que n.",
+     "preguntas": [
+      "2013-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Permutaciones con repetición: n!/(a!·b!·…). Con a, a, a, b, b, c, c, d salen 1680.",
+     "preguntas": [
+      "2014-225",
+      "2015-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Repartir seis chicas y seis chicos en dos grupos iguales y equilibrados: C(6,3)²/C(12,6) ≈ 0,4.",
+     "preguntas": [
+      "2022-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si cada átomo sobrevive con probabilidad e^(−λt), los 15 lo hacen con esa probabilidad elevada a 15.",
+     "preguntas": [
+      "2021-128"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Momentos",
+     "puntos": [
+      "Media de la binomial: n·p. Varianza: n·p·(1 − p).",
+      "La probabilidad de «al menos uno» es 1 − (1 − p)ⁿ."
+     ]
+    },
+    {
+     "titulo": "Contar",
+     "puntos": [
+      "Si importa el orden, se usan permutaciones o variaciones; si no importa, combinaciones.",
+      "Extraer sin reposición cambia la probabilidad en cada paso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la media de una binomial?",
+     "r": "n·p."
+    },
+    {
+     "p": "¿Cuál es su varianza?",
+     "r": "n·p·(1 − p)."
+    },
+    {
+     "p": "¿Cómo se cuentan ordenaciones con letras repetidas?",
+     "r": "n! entre los factoriales de las repeticiones."
+    },
+    {
+     "p": "¿Qué probabilidad hay de al menos un éxito?",
+     "r": "1 − (1 − p)ⁿ."
+    },
+    {
+     "p": "¿Cuál es la probabilidad de 2 caras con 4 monedas?",
+     "r": "3/8."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-04",
+   "nombre": "Probabilidad condicionada y teorema de Bayes",
+   "resumen": "Urnas, taxis, academias y pruebas diagnósticas: la respuesta sale siempre de la misma tabla.",
+   "hechos": [
+    {
+     "texto": "P(A|B) = P(A∩B)/P(B).",
+     "preguntas": [
+      "2013-220",
+      "2014-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bayes: P(causa|efecto) = P(efecto|causa)·P(causa)/P(efecto).",
+     "preguntas": [
+      "2018-213",
+      "2021-172",
+      "2025-189",
+      "2010-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una prueba buena puede dar muchos falsos positivos si el suceso es raro. En el problema del taxi azul sale 0,41.",
+     "preguntas": [
+      "2019-220",
+      "2010-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Probabilidad total: suma de cada camino. Se usa con llaveros y lotes de piezas.",
+     "preguntas": [
+      "2024-185",
+      "2018-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bola traspasada entre urnas: se ponderan los dos casos y se aplica Bayes.",
+     "preguntas": [
+      "2013-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unión: P(A∪B) = P(A) + P(B) − P(A∩B). El complementario de la unión es la intersección de los contrarios.",
+     "preguntas": [
+      "2022-180",
+      "2023-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sucesos independientes: P(A∩B) = P(A)·P(B). «Exactamente una» suma dos casos.",
+     "preguntas": [
+      "2025-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Extracciones sin reposición: se multiplican probabilidades que cambian. Cuatro rojas de 12 rojas y 8 negras: 33/323.",
+     "preguntas": [
+      "2015-219",
+      "2014-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos variables son independientes si su distribución conjunta es el producto de las individuales.",
+     "preguntas": [
+      "2020-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Método",
+     "puntos": [
+      "Dibuja una tabla con 100 casos: es más rápido que la fórmula.",
+      "El denominador de Bayes es la suma de todos los caminos que producen el efecto."
+     ]
+    },
+    {
+     "titulo": "Leyes de Morgan",
+     "puntos": [
+      "No(A o B) = no A y no B.",
+      "No(A y B) = no A o no B."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice Bayes?",
+     "r": "P(causa|efecto) = P(efecto|causa)·P(causa)/P(efecto)."
+    },
+    {
+     "p": "¿Cómo se calcula la unión de dos sucesos?",
+     "r": "P(A) + P(B) − P(A∩B)."
+    },
+    {
+     "p": "¿Cuándo son independientes dos sucesos?",
+     "r": "Cuando P(A∩B) = P(A)·P(B)."
+    },
+    {
+     "p": "¿Qué es la probabilidad total?",
+     "r": "La suma de todos los caminos hacia el suceso."
+    },
+    {
+     "p": "¿Por qué fallan las pruebas de sucesos raros?",
+     "r": "Porque abundan los falsos positivos."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-05",
+   "nombre": "Distribución normal, muestras y contrastes",
+   "resumen": "Áreas bajo la curva, error de la media, factor de cobertura, sesgo y contrastes de hipótesis.",
+   "hechos": [
+    {
+     "texto": "En una normal, ±1σ cubre el 68,3 %, ±2σ el 95,4 % y ±3σ el 99,7 %.",
+     "preguntas": [
+      "2013-211",
+      "2013-224",
+      "2018-208",
+      "2026-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error estándar de la media es σ/√N.",
+     "preguntas": [
+      "2023-171",
+      "2019-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al multiplicar por 10 el número de medidas, la varianza de la media se divide por 10. La respuesta oficial, 0,0063, divide por √10.",
+     "preguntas": [
+      "2011-256",
+      "2015-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tamaño muestral: n = (1,96·σ/e)². Con σ² = 64 y e = 0,5 son 984.",
+     "preguntas": [
+      "2010-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La suma de dos gaussianas independientes es gaussiana: se suman las medias y las varianzas.",
+     "preguntas": [
+      "2019-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de sesgo de una normal es 0.",
+     "preguntas": [
+      "2021-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con asimetría positiva: media ≥ mediana ≥ moda. En una distribución asimétrica las tres son diferentes.",
+     "preguntas": [
+      "2026-187",
+      "2012-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La moda y la mediana resisten los valores atípicos; la media, no.",
+     "preguntas": [
+      "2025-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mediana de 0 indica que al menos la mitad de los valores no supera 0.",
+     "preguntas": [
+      "2010-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un intervalo del 95 % de ±0,08 corresponde a una incertidumbre estándar de 0,04.",
+     "preguntas": [
+      "2025-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor p es la probabilidad de un resultado al menos tan extremo como el observado si la hipótesis nula es cierta.",
+     "preguntas": [
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La t de Student requiere que la población sea normal; Wilcoxon, no.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos medidas son compatibles si su diferencia no es significativa. Se compara con el umbral del 95 %.",
+     "preguntas": [
+      "2012-163",
+      "2013-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las medias de muchas medidas de Poisson tienden a una gaussiana, por el teorema del límite central.",
+     "preguntas": [
+      "2026-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Datos agrupados: la media se calcula con el centro de cada intervalo.",
+     "preguntas": [
+      "2022-194"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Áreas de una cola",
+     "puntos": [
+      "Por debajo de μ + σ queda el 84,1 %; por debajo de μ + 2σ, el 97,7 %.",
+      "Para el 95 % exacto se usa 1,96·σ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué área cubre ±2σ?",
+     "r": "El 95,4 %."
+    },
+    {
+     "p": "¿Cuál es el error estándar de la media?",
+     "r": "σ/√N."
+    },
+    {
+     "p": "¿Qué factor de cobertura da el 99,7 %?",
+     "r": "k = 3."
+    },
+    {
+     "p": "¿Qué orden siguen media, mediana y moda con cola a la derecha?",
+     "r": "Media ≥ mediana ≥ moda."
+    },
+    {
+     "p": "¿Qué es el valor p?",
+     "r": "La probabilidad de un resultado al menos tan extremo si la hipótesis nula es cierta."
+    },
+    {
+     "p": "¿Qué prueba exige normalidad?",
+     "r": "La t de Student."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-06",
+   "nombre": "Densidades de probabilidad, estimadores y propagación",
+   "resumen": "Normalizar una densidad, hallar cuartiles, propagar errores y generar números aleatorios.",
+   "hechos": [
+    {
+     "texto": "Una densidad debe integrar 1. Para a·x³ entre 0 y 2, a = 1/4.",
+     "preguntas": [
+      "2026-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuartiles salen de igualar la función de distribución a 0,25, 0,5 y 0,75. Para x/2 en [0,2]: 1, √2 y √3.",
+     "preguntas": [
+      "2018-211",
+      "2025-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Función de distribución de k/x² entre 1 y 10: F(x) = 10/9 − 10/(9x).",
+     "preguntas": [
+      "2023-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor esperado es la integral de x·f(x). Si se fotografía una caída libre en instantes al azar, la distancia media es h/3.",
+     "preguntas": [
+      "2025-015",
+      "2019-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la densidad es nula en una región, la probabilidad allí es 0.",
+     "preguntas": [
+      "2010-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exponencial de parámetro β tiene media β y varianza β². La supervivencia es e^(−x/β).",
+     "preguntas": [
+      "2015-222",
+      "2013-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ji cuadrado con n grados de libertad tiene media n y varianza 2n.",
+     "preguntas": [
+      "2014-227",
+      "2013-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un estimador es no sesgado si su valor esperado coincide con el parámetro.",
+     "preguntas": [
+      "2012-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La máxima verosimilitud exige conocer la forma de la distribución.",
+     "preguntas": [
+      "2014-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Variables independientes tienen correlación ρ = 0. La incertidumbre de z = f(x,y) sí depende de la correlación.",
+     "preguntas": [
+      "2026-183",
+      "2020-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Propagación: para h = g·t²/2, el error relativo de h es el doble del de t.",
+     "preguntas": [
+      "2018-207",
+      "2012-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Error relativo de 1 mg en 10 cg: 1 %.",
+     "preguntas": [
+      "2024-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Montecarlo: la varianza del estimador es inversa al número de historias.",
+     "preguntas": [
+      "2010-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transformación inversa: exponencial, x = −ln(1 − u)/λ; densidad 2ξ, ξ = √u.",
+     "preguntas": [
+      "2010-227",
+      "2012-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Hebb: si dos neuronas se activan a la vez, aumenta el peso de su conexión.",
+     "preguntas": [
+      "2023-197"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Propagación general",
+     "puntos": [
+      "σ_z² = Σ(∂f/∂x_i)²·σ_i² + términos de covarianza.",
+      "Correlación nula no implica independencia; lo contrario sí es cierto."
+     ]
+    },
+    {
+     "titulo": "Montecarlo",
+     "puntos": [
+      "El error estadístico baja como 1/√N: para reducirlo a la mitad hacen falta 4 veces más historias."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué condición cumple toda densidad?",
+     "r": "Integra 1."
+    },
+    {
+     "p": "¿Qué media y varianza tiene la ji cuadrado?",
+     "r": "n y 2n."
+    },
+    {
+     "p": "¿Cómo depende la varianza de Montecarlo del número de historias?",
+     "r": "Es inversa."
+    },
+    {
+     "p": "¿Cuándo es no sesgado un estimador?",
+     "r": "Cuando su valor esperado es el parámetro."
+    },
+    {
+     "p": "¿Implica ρ",
+     "r": "0 independencia? = No."
+    },
+    {
+     "p": "¿Qué error relativo tiene t² respecto a t?",
+     "r": "El doble."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2014-199": "estadistica-01",
+  "2012-151": "estadistica-01",
+  "2011-200": "estadistica-01",
+  "2021-153": "estadistica-01",
+  "2021-125": "estadistica-01",
+  "2013-153": "estadistica-01",
+  "2014-156": "estadistica-01",
+  "2012-147": "estadistica-01",
+  "2014-198": "estadistica-01",
+  "2012-221": "estadistica-01",
+  "2021-151": "estadistica-01",
+  "2014-201": "estadistica-01",
+  "2012-220": "estadistica-01",
+  "2015-180": "estadistica-01",
+  "2014-208": "estadistica-01",
+  "2013-181": "estadistica-01",
+  "2015-176": "estadistica-01",
+  "2011-239": "estadistica-02",
+  "2015-177": "estadistica-02",
+  "2026-169": "estadistica-02",
+  "2020-169": "estadistica-02",
+  "2013-176": "estadistica-02",
+  "2015-157": "estadistica-02",
+  "2015-175": "estadistica-02",
+  "2025-193": "estadistica-02",
+  "2015-221": "estadistica-02",
+  "2014-221": "estadistica-02",
+  "2013-210": "estadistica-02",
+  "2012-226": "estadistica-02",
+  "2010-230": "estadistica-02",
+  "2012-232": "estadistica-02",
+  "2019-221": "estadistica-02",
+  "2014-200": "estadistica-02",
+  "2014-224": "estadistica-03",
+  "2018-209": "estadistica-03",
+  "2015-217": "estadistica-03",
+  "2012-229": "estadistica-03",
+  "2012-248": "estadistica-03",
+  "2011-258": "estadistica-03",
+  "2019-222": "estadistica-03",
+  "2013-221": "estadistica-03",
+  "2014-225": "estadistica-03",
+  "2015-220": "estadistica-03",
+  "2022-179": "estadistica-03",
+  "2021-128": "estadistica-03",
+  "2013-220": "estadistica-04",
+  "2014-226": "estadistica-04",
+  "2018-213": "estadistica-04",
+  "2021-172": "estadistica-04",
+  "2025-189": "estadistica-04",
+  "2010-237": "estadistica-04",
+  "2019-220": "estadistica-04",
+  "2010-228": "estadistica-04",
+  "2024-185": "estadistica-04",
+  "2018-210": "estadistica-04",
+  "2013-203": "estadistica-04",
+  "2022-180": "estadistica-04",
+  "2023-185": "estadistica-04",
+  "2025-210": "estadistica-04",
+  "2015-219": "estadistica-04",
+  "2014-222": "estadistica-04",
+  "2020-166": "estadistica-04",
+  "2013-211": "estadistica-05",
+  "2013-224": "estadistica-05",
+  "2018-208": "estadistica-05",
+  "2026-189": "estadistica-05",
+  "2023-171": "estadistica-05",
+  "2019-224": "estadistica-05",
+  "2011-256": "estadistica-05",
+  "2015-218": "estadistica-05",
+  "2010-225": "estadistica-05",
+  "2019-223": "estadistica-05",
+  "2021-165": "estadistica-05",
+  "2026-187": "estadistica-05",
+  "2012-227": "estadistica-05",
+  "2025-191": "estadistica-05",
+  "2010-229": "estadistica-05",
+  "2025-005": "estadistica-05",
+  "2025-187": "estadistica-05",
+  "2022-191": "estadistica-05",
+  "2012-163": "estadistica-05",
+  "2013-154": "estadistica-05",
+  "2026-186": "estadistica-05",
+  "2022-194": "estadistica-05",
+  "2026-207": "estadistica-06",
+  "2018-211": "estadistica-06",
+  "2025-186": "estadistica-06",
+  "2023-183": "estadistica-06",
+  "2025-015": "estadistica-06",
+  "2019-230": "estadistica-06",
+  "2010-226": "estadistica-06",
+  "2015-222": "estadistica-06",
+  "2013-204": "estadistica-06",
+  "2014-227": "estadistica-06",
+  "2013-219": "estadistica-06",
+  "2012-228": "estadistica-06",
+  "2014-161": "estadistica-06",
+  "2026-183": "estadistica-06",
+  "2020-002": "estadistica-06",
+  "2018-207": "estadistica-06",
+  "2012-007": "estadistica-06",
+  "2024-199": "estadistica-06",
+  "2010-249": "estadistica-06",
+  "2010-227": "estadistica-06",
+  "2012-231": "estadistica-06",
+  "2023-197": "estadistica-06"
+ }
+}

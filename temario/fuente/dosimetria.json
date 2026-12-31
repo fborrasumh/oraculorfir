@@ -1,0 +1,1411 @@
+{
+ "asig": "dosimetria",
+ "temas": [
+  {
+   "id": "dosimetria-01",
+   "nombre": "Tiempo muerto de los detectores",
+   "resumen": "Modelos paralizable y no paralizable. Son problemas de una sola fórmula que caen casi todos los años.",
+   "hechos": [
+    {
+     "texto": "Modelo no paralizable: n = m/(1 − m·τ), con n la tasa real y m la medida. Con 200 cuentas/s y 0,9 ms, la real es 244.",
+     "preguntas": [
+      "2026-173",
+      "2014-195",
+      "2019-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fracción de sucesos que se registra es 1 − m·τ.",
+     "preguntas": [
+      "2021-149",
+      "2012-222",
+      "2010-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al revés, m = n/(1 + n·τ). Con 10 s⁻¹ y 0,1 s se registran 5 por segundo.",
+     "preguntas": [
+      "2011-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el no paralizable, la tasa medida tiende a un máximo de 1/τ: con 2 μs, 500 000 cuentas/s.",
+     "preguntas": [
+      "2014-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el modelo no paralizable tenga un máximo en n = 1/τ y luego baje: eso ocurre en el paralizable.",
+     "preguntas": [
+      "2012-215",
+      "2015-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Modelo paralizable: m = n·e^(−n·τ). Se despeja τ = ln(n/m)/n.",
+     "preguntas": [
+      "2013-174"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "En el paralizable, cada suceso alarga el tiempo muerto; por eso, a tasa muy alta, casi no cuenta.",
+      "El máximo del paralizable está en n = 1/τ y vale 1/(e·τ)."
+     ]
+    },
+    {
+     "titulo": "Consejos de cálculo",
+     "puntos": [
+      "A tasas bajas ambos modelos dan lo mismo: m ≈ n·(1 − n·τ).",
+      "Pasa todo a segundos antes de sustituir; muchos enunciados dan cuentas por minuto."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fórmula da la tasa real en el no paralizable?",
+     "r": "n = m/(1 − m·τ)."
+    },
+    {
+     "p": "¿Qué fórmula describe el paralizable?",
+     "r": "m = n·e^(−n·τ)."
+    },
+    {
+     "p": "¿Cuál es la tasa máxima en el no paralizable?",
+     "r": "1/τ."
+    },
+    {
+     "p": "¿Qué modelo tiene un máximo y luego baja?",
+     "r": "El paralizable."
+    },
+    {
+     "p": "¿En qué coinciden los modelos?",
+     "r": "En que dan lo mismo a tasas bajas."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-02",
+   "nombre": "Resolución en energía y factor de Fano",
+   "resumen": "Anchura de los picos, número de portadores y comparación entre detectores. Se repite el valor del factor de Fano.",
+   "hechos": [
+    {
+     "texto": "El factor de Fano es la varianza observada entre la de Poisson. Vale aproximadamente 1 en los detectores de centelleo.",
+     "preguntas": [
+      "2026-171",
+      "2024-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto menor es el factor de Fano, mejor es la resolución.",
+     "preguntas": [
+      "2013-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "FWHM = 2,35·σ en un pico gaussiano.",
+     "preguntas": [
+      "2012-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resolución = FWHM/E. Un pico de 662 keV con 2,5 keV de anchura tiene 0,38 %.",
+     "preguntas": [
+      "2022-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los detectores de ionización, la resolución relativa varía como 1/√E.",
+     "preguntas": [
+      "2023-172",
+      "2010-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un proporcional, la resolución está limitada por la estadística de creación de pares.",
+     "preguntas": [
+      "2026-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un semiconductor, la resolución es proporcional a la raíz de la energía media por par. En silicio, a 300 K, son unos 3,6 eV.",
+     "preguntas": [
+      "2019-211",
+      "2021-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El germanio separa picos muy próximos mejor que un centelleador.",
+     "preguntas": [
+      "2025-180",
+      "2012-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía por portador en un sólido es unas 10 veces menor que en un gas.",
+     "preguntas": [
+      "2010-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NaI(Tl) es más eficiente que el Ge(Li).",
+     "preguntas": [
+      "2013-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una multicanal clasifica los pulsos por su amplitud. Con 10 bits tiene 1024 canales: 5 canales son el 0,49 %.",
+     "preguntas": [
+      "2015-205",
+      "2023-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carga equivalente de ruido es la carga de la señal entre la relación señal a ruido.",
+     "preguntas": [
+      "2019-235"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por qué gana el germanio",
+     "puntos": [
+      "Crea muchos portadores (unos 3 eV por par) y su factor de Fano es bajo, cercano a 0,1.",
+      "En un centelleador hacen falta unos 100 eV o más por cada fotoelectrón, así que la fluctuación es mayor."
+     ]
+    },
+    {
+     "titulo": "Elección del detector",
+     "puntos": [
+      "NaI(Tl) para eficiencia; germanio para identificar radionucleidos.",
+      "El germanio trabaja a la temperatura del nitrógeno líquido para reducir la corriente de fugas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación hay entre FWHM y σ?",
+     "r": "FWHM = 2,35·σ."
+    },
+    {
+     "p": "¿Qué factor de Fano tiene un centelleador?",
+     "r": "Aproximadamente 1."
+    },
+    {
+     "p": "¿Cuánta energía cuesta un par en silicio?",
+     "r": "Unos 3,6 eV."
+    },
+    {
+     "p": "¿Qué detector separa mejor dos gammas próximos?",
+     "r": "El de germanio."
+    },
+    {
+     "p": "¿Cómo varía la resolución relativa con la energía?",
+     "r": "Como 1/√E."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-03",
+   "nombre": "Estructura del espectro gamma",
+   "resumen": "Qué pico es cada uno: fotopico, borde Compton, escape, suma, aniquilación y retrodispersión.",
+   "hechos": [
+    {
+     "texto": "El pico de retrodispersión aparece entre 0,20 y 0,25 MeV. Para 662 keV está en unos 190 keV.",
+     "preguntas": [
+      "2024-174",
+      "2021-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pico suma aparece cuando entran dos fotones a la vez.",
+     "preguntas": [
+      "2013-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ²⁴Na da picos en 2754, 2243, 1732 y 1369 keV: fotopicos y escapes simple y doble del fotón de 2754.",
+     "preguntas": [
+      "2022-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El escape doble no exige exactamente 2,044 MeV: basta con superar el umbral de pares.",
+     "preguntas": [
+      "2012-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un pico en 511 keV indica que se creó un par fuera del detector y se detectó uno de los fotones de aniquilación.",
+     "preguntas": [
+      "2024-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un detector muy grande, la fotofracción se aproxima a 1.",
+     "preguntas": [
+      "2024-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El escape de rayos X se ve mejor en germanio que en silicio, porque su Z es mayor.",
+     "preguntas": [
+      "2022-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ¹³¹I u otras fuentes se cuantifican con: cuentas = actividad × fracción captada × eficiencia. Con la constante λ se pasa a masa.",
+     "preguntas": [
+      "2024-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para medir una actividad absoluta hay que conocer la eficiencia del detector.",
+     "preguntas": [
+      "2013-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fuentes de electrones de conversión interna calibran detectores entre 250 keV y 1,5 MeV, porque dan líneas discretas.",
+     "preguntas": [
+      "2022-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El antraceno se prefiere en espectroscopía beta por su Z bajo: hay menos retrodispersión de electrones.",
+     "preguntas": [
+      "2024-177"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas de posición",
+     "puntos": [
+      "Escape simple: E − 511 keV. Escape doble: E − 1022 keV.",
+      "Borde Compton = E − energía del pico de retrodispersión."
+     ]
+    },
+    {
+     "titulo": "Tamaño del detector",
+     "puntos": [
+      "Detector pequeño: escapan los fotones secundarios, así que solo se ven el fotopico y el continuo Compton.",
+      "Detector grande: toda la energía se absorbe y casi todo va al fotopico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde está el pico de retrodispersión?",
+     "r": "Entre 0,20 y 0,25 MeV."
+    },
+    {
+     "p": "¿Por qué aparece un pico en 511 keV?",
+     "r": "Por la aniquilación de un positrón fuera del detector."
+    },
+    {
+     "p": "¿Qué es el pico suma?",
+     "r": "Dos fotones detectados a la vez."
+    },
+    {
+     "p": "¿A qué tiende la fotofracción en un detector muy grande?",
+     "r": "A 1."
+    },
+    {
+     "p": "¿Dónde está el escape simple de un fotón de 2754 keV?",
+     "r": "En 2243 keV."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-04",
+   "nombre": "Cámara de ionización y contador proporcional",
+   "resumen": "Carga recogida, corrección por presión y temperatura, y funcionamiento del proporcional.",
+   "hechos": [
+    {
+     "texto": "Energía depositada = (Q/e)·W. Con 10⁻¹⁶ A y W = 30 eV salen 18,8 keV/s.",
+     "preguntas": [
+      "2019-204",
+      "2015-189",
+      "2020-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una cámara abierta, la masa de aire es proporcional a P/T, con T en kelvin. La carga recogida cambia igual.",
+     "preguntas": [
+      "2014-118",
+      "2010-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Factor de corrección: k = (P₀/P)·(T/T₀). Con 40 °C y 108,4 kPa vale 1.",
+     "preguntas": [
+      "2025-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una cámara cerrada no hay que corregir: el factor es 1,000.",
+     "preguntas": [
+      "2022-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si sube la temperatura de la sala, la carga recogida disminuye, pero la dosis absorbida no varía.",
+     "preguntas": [
+      "2026-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amplitud del pulso: V = Q/C, con Q el número de pares por e y por el factor de amplificación.",
+     "preguntas": [
+      "2021-154",
+      "2010-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Equilibrio electrónico: por cada electrón que sale del volumen sensible entra otro de igual energía.",
+     "preguntas": [
+      "2014-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recombinación general une iones de trazas distintas.",
+     "preguntas": [
+      "2023-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En algunos gases la velocidad de deriva de los electrones se satura.",
+     "preguntas": [
+      "2015-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de deriva es inversamente proporcional a la movilidad. La velocidad de difusión de los iones va como 1/√masa.",
+     "preguntas": [
+      "2019-210",
+      "2020-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El proporcional recoge los iones primarios y parte de los secundarios, y puede medir energías.",
+     "preguntas": [
+      "2014-204",
+      "2013-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con una fuente alfa y beta, el proporcional muestra dos mesetas al subir la tensión.",
+     "preguntas": [
+      "2025-177"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regiones de un detector de gas",
+     "puntos": [
+      "Por orden de tensión: recombinación, saturación de iones, proporcional, proporcionalidad limitada, Geiger-Müller y descarga continua.",
+      "En la cámara de ionización no hay multiplicación; en el proporcional la señal se multiplica entre 10³ y 10⁴ veces."
+     ]
+    },
+    {
+     "titulo": "Datos",
+     "puntos": [
+      "En aire, W/e = 33,97 J/C.",
+      "La recombinación inicial ocurre dentro de una misma traza y no depende de la tasa de dosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se corrige una cámara abierta?",
+     "r": "Con k = (P₀/P)·(T/T₀)."
+    },
+    {
+     "p": "¿Necesita corrección una cámara cerrada?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuánto vale W/e en aire?",
+     "r": "33,97 J/C."
+    },
+    {
+     "p": "¿Qué es la recombinación general?",
+     "r": "La unión de iones de trazas distintas."
+    },
+    {
+     "p": "¿Cuántas mesetas da una fuente alfa y beta en un proporcional?",
+     "r": "Dos."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-05",
+   "nombre": "Contador Geiger-Müller",
+   "resumen": "Todos los pulsos son iguales. La pregunta más repetida del bloque es que no distingue ni la energía ni el tipo de radiación.",
+   "hechos": [
+    {
+     "texto": "La altura del pulso no depende del tipo ni de la energía de la radiación.",
+     "preguntas": [
+      "2021-152",
+      "2013-185",
+      "2018-188",
+      "2011-238",
+      "2023-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por eso no sirve como espectrómetro: solo cuenta partículas.",
+     "preguntas": [
+      "2013-178",
+      "2013-184",
+      "2019-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es un recinto lleno de gas, normalmente un gas noble como el argón.",
+     "preguntas": [
+      "2010-210",
+      "2024-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gas de extinción («quenching») evita pulsos múltiples: neutraliza los iones y absorbe los fotones ultravioleta.",
+     "preguntas": [
+      "2025-183",
+      "2013-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fotones gamma se detectan porque liberan electrones que ionizan el gas; las partículas cargadas ionizan directamente.",
+     "preguntas": [
+      "2026-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es el detector habitual para vigilancia de área.",
+     "preguntas": [
+      "2025-209"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Funcionamiento",
+     "puntos": [
+      "La avalancha se extiende a todo el ánodo, así que la carga total siempre es la misma.",
+      "Su tiempo muerto es largo, de unos 100 μs; no sirve para tasas altas."
+     ]
+    },
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "Su eficiencia para gammas es baja, de alrededor del 1 %, porque dependen de interaccionar en la pared.",
+      "Los gases de extinción habituales son orgánicos, que se consumen, o halógenos, que se regeneran."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Distingue un Geiger una alfa de una beta?",
+     "r": "No, los pulsos son iguales."
+    },
+    {
+     "p": "¿Para qué sirve el gas de extinción?",
+     "r": "Para evitar pulsos múltiples."
+    },
+    {
+     "p": "¿Qué gas llena un contador Geiger?",
+     "r": "Un gas noble, como el argón."
+    },
+    {
+     "p": "¿Qué tiempo muerto tiene un Geiger?",
+     "r": "Unos 100 μs."
+    },
+    {
+     "p": "¿Para qué se usa sobre todo?",
+     "r": "Para vigilancia de área."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-06",
+   "nombre": "Centelleadores y fotomultiplicadores",
+   "resumen": "De la luz al pulso eléctrico: centelleo, fotocátodo, dínodos y extinción.",
+   "hechos": [
+    {
+     "texto": "El fotomultiplicador convierte la luz en una señal eléctrica y la amplifica en los dínodos.",
+     "preguntas": [
+      "2010-217",
+      "2013-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con ganancia 10⁶ y corriente oscura de 2 nA, el fotocátodo emite 1,25·10⁴ electrones por segundo.",
+     "preguntas": [
+      "2023-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la tensión de un fotomultiplicador de 10 etapas varía un 0,1 %, la ganancia varía un 1 %.",
+     "preguntas": [
+      "2019-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su circuito equivalente es una fuente de corriente en paralelo con una resistencia y una capacidad.",
+     "preguntas": [
+      "2020-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fotoelectrones = (E·eficiencia de centelleo/energía del fotón) × fracción recogida × eficiencia cuántica. En el ejemplo de 420 keV salen 813.",
+     "preguntas": [
+      "2021-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extinción reduce la luz de centelleo y desplaza el espectro hacia energías bajas.",
+     "preguntas": [
+      "2013-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fórmula de Birks describe la falta de proporcionalidad entre dL/dx y dE/dx en centelleadores orgánicos.",
+     "preguntas": [
+      "2025-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la respuesta oficial, la luz depende poco de la temperatura en los inorgánicos y mucho en los orgánicos.",
+     "preguntas": [
+      "2018-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trifluoruro de boro no es un detector de luz: es un gas para neutrones.",
+     "preguntas": [
+      "2015-195"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orgánicos e inorgánicos",
+     "puntos": [
+      "Orgánicos: rápidos, de nanosegundos, y con Z bajo; buenos para betas y neutrones rápidos.",
+      "Inorgánicos como NaI(Tl) y BGO: más luz o más Z; buenos para gammas."
+     ]
+    },
+    {
+     "titulo": "Fotomultiplicador",
+     "puntos": [
+      "La ganancia total es δⁿ, con n dínodos y δ electrones por choque.",
+      "El talio del NaI(Tl) es el activador: crea niveles que emiten luz visible."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hacen los dínodos?",
+     "r": "Multiplican los electrones."
+    },
+    {
+     "p": "¿Qué describe la fórmula de Birks?",
+     "r": "La extinción de los centelleadores orgánicos."
+    },
+    {
+     "p": "¿Cuánto varía la ganancia de 10 etapas si la tensión cambia un 0,1 %?",
+     "r": "Un 1 %."
+    },
+    {
+     "p": "¿Qué función tiene el talio en NaI(Tl)?",
+     "r": "Es el activador."
+    },
+    {
+     "p": "¿Qué centelleadores son más rápidos?",
+     "r": "Los orgánicos."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-07",
+   "nombre": "Dosímetros de estado sólido, película y neutrones",
+   "resumen": "Termoluminiscencia, MOSFET, semiconductores, película radiocrómica y detección de neutrones.",
+   "hechos": [
+    {
+     "texto": "El dosímetro termoluminiscente es un cristal inorgánico, como LiF:Mg,Ti.",
+     "preguntas": [
+      "2010-209",
+      "2014-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curva de brillo («glow») es la luz recogida en función de la temperatura.",
+     "preguntas": [
+      "2013-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TLD es el detector habitual en dosimetría personal.",
+     "preguntas": [
+      "2026-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La principal ventaja del MOSFET es su pequeño tamaño.",
+     "preguntas": [
+      "2010-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un semiconductor es unas 2000 veces más sensible que una cámara de aire de igual volumen: 200 por la densidad y 10 por la energía por par. Otra respuesta oficial da 4 órdenes de magnitud.",
+     "preguntas": [
+      "2013-177",
+      "2024-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los detectores de germanio son semiconductores.",
+     "preguntas": [
+      "2011-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La película radiocrómica es un detector pasivo e independiente de la tasa de dosis.",
+     "preguntas": [
+      "2026-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁶Li se usa como convertidor de neutrones, porque emite partículas cargadas.",
+     "preguntas": [
+      "2024-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para neutrones rápidos se rodea el detector de boro con parafina o grafito, que los frena.",
+     "preguntas": [
+      "2011-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma del pulso no permite distinguir radiaciones con el mismo alcance en un detector phoswich.",
+     "preguntas": [
+      "2025-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un detector Cherenkov no sirve para ver trayectorias.",
+     "preguntas": [
+      "2013-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bolómetro es un detector térmico.",
+     "preguntas": [
+      "2013-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cristales de haluros alcalinos se colorean con radiación o con exceso de metal, pero no por pirólisis.",
+     "preguntas": [
+      "2010-212"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Termoluminiscencia",
+     "puntos": [
+      "La radiación deja electrones en trampas; al calentar, se liberan y emiten luz proporcional a la dosis.",
+      "El TLD se borra al leerlo y se puede reutilizar tras un horneado."
+     ]
+    },
+    {
+     "titulo": "Neutrones",
+     "puntos": [
+      "Reacciones útiles: ¹⁰B(n,α)⁷Li, ⁶Li(n,α)³H y ³He(n,p)³H, todas para neutrones térmicos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué está hecho un TLD?",
+     "r": "De un cristal inorgánico, como LiF:Mg,Ti."
+    },
+    {
+     "p": "¿Qué es la curva glow?",
+     "r": "La luz emitida según la temperatura."
+    },
+    {
+     "p": "¿Qué ventaja tiene un MOSFET?",
+     "r": "Su pequeño tamaño."
+    },
+    {
+     "p": "¿Qué material convierte neutrones en partículas cargadas?",
+     "r": "El ⁶Li."
+    },
+    {
+     "p": "¿Depende la película radiocrómica de la tasa de dosis?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-08",
+   "nombre": "Magnitudes y unidades dosimétricas",
+   "resumen": "Exposición, kerma, dosis, dosis equivalente, fluencia y radiancia. Muchas preguntas son solo de unidades.",
+   "hechos": [
+    {
+     "texto": "La exposición se mide en C/kg y la tasa de exposición, en A/kg.",
+     "preguntas": [
+      "2022-004",
+      "2020-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluencia de partículas se mide en m⁻². La radiancia energética, en W·m⁻²·sr⁻¹.",
+     "preguntas": [
+      "2026-005",
+      "2025-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dosis equivalente se mide en sievert (Sv).",
+     "preguntas": [
+      "2024-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de calidad Q es mayor para las partículas alfa.",
+     "preguntas": [
+      "2024-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El kerma incluye energía transferida que no se deposita localmente; la dosis absorbida, no.",
+     "preguntas": [
+      "2026-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exposición: X = Ψ·(μ_en/ρ)·(e/W), con los valores del aire.",
+     "preguntas": [
+      "2025-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de atenuación lineal es siempre mayor que el de absorción de energía.",
+     "preguntas": [
+      "2022-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad de flujo de energía = flujo de fotones por la energía de cada uno. Para ⁶⁰Co, media de 1,17 y 1,33 MeV.",
+     "preguntas": [
+      "2023-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fluencia de una fuente puntual: N/(4πr²). Con 10⁶ desintegraciones de ⁶⁰Co a 1 m son 0,159·10⁶ fotones/m².",
+     "preguntas": [
+      "2025-148"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Relaciones",
+     "puntos": [
+      "1 Gy = 1 J/kg. 1 R = 2,58·10⁻⁴ C/kg.",
+      "El kerma se divide en kerma de colisión y kerma de radiación."
+     ]
+    },
+    {
+     "titulo": "Equilibrio",
+     "puntos": [
+      "Con equilibrio de partículas cargadas, la dosis es igual al kerma de colisión: D = Ψ·(μ_en/ρ).",
+      "Dosis equivalente = dosis absorbida por factor de ponderación: 1 para fotones y electrones, 20 para alfas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué se mide la exposición?",
+     "r": "En C/kg."
+    },
+    {
+     "p": "¿En qué se mide la fluencia?",
+     "r": "En m⁻²."
+    },
+    {
+     "p": "¿Qué diferencia hay entre kerma y dosis?",
+     "r": "El kerma cuenta la energía transferida; la dosis, la depositada."
+    },
+    {
+     "p": "¿Qué factor de ponderación tienen las alfas?",
+     "r": "20."
+    },
+    {
+     "p": "¿Cuándo coinciden dosis y kerma de colisión?",
+     "r": "Con equilibrio de partículas cargadas."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-09",
+   "nombre": "Cálculo de dosis y teoría de la cavidad",
+   "resumen": "Problemas de dosis con haces y fuentes, calorimetría y teorías de Bragg-Gray y Spencer-Attix.",
+   "hechos": [
+    {
+     "texto": "Tasa de dosis por emisores beta internos: actividad × energía media / masa. Con ¹⁴C se obtienen 1,90·10⁻⁸ Gy/s.",
+     "preguntas": [
+      "2018-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dosis de un haz que se detiene en el tejido: energía total entre masa, D = (I/q)·E·t/(ρ·A·x).",
+     "preguntas": [
+      "2023-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dosis superficial de un haz: D = fluencia × poder de frenado másico. Protones de 100 MeV y 1 nA en 1 cm² dan 10 Gy en 1 s.",
+     "preguntas": [
+      "2026-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Actividad necesaria para una dosis: A = D·m/(t·E). Para 15 Gy en 5 g y 10 min hacen falta 30 mCi.",
+     "preguntas": [
+      "2022-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de Spencer-Attix añade a la de Bragg-Gray los electrones secundarios generados en la cavidad o cerca.",
+     "preguntas": [
+      "2025-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cavidad de Bragg-Gray puede estar llena de gas, sólido o líquido.",
+     "preguntas": [
+      "2015-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calorímetro no necesita corrección por la LET de la partícula.",
+     "preguntas": [
+      "2018-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El umbral Cherenkov de un electrón en agua es 0,26 MeV de energía cinética.",
+     "preguntas": [
+      "2026-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Semivida efectiva: 1/T_ef = 1/T_f + 1/T_b. Con 8 y 16 días, a los dos días queda el 77 %.",
+     "preguntas": [
+      "2015-125"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bragg-Gray",
+     "puntos": [
+      "Cociente de dosis medio/gas = cociente de poderes de frenado másicos.",
+      "Exige una cavidad pequeña, que no altere la fluencia de electrones."
+     ]
+    },
+    {
+     "titulo": "Conversión",
+     "puntos": [
+      "1 MeV = 1,602·10⁻¹³ J y 1 Ci = 3,7·10¹⁰ Bq.",
+      "El calorímetro mide directamente la energía absorbida: en agua, 1 Gy sube la temperatura unos 0,24 mK."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué añade Spencer-Attix a Bragg-Gray?",
+     "r": "Los electrones secundarios."
+    },
+    {
+     "p": "¿Cómo se calcula la dosis superficial de un haz?",
+     "r": "Fluencia por poder de frenado másico."
+    },
+    {
+     "p": "¿Cuánto calienta el agua 1 Gy?",
+     "r": "Unos 0,24 mK."
+    },
+    {
+     "p": "¿Cómo se combinan las semividas física y biológica?",
+     "r": "Sumando sus inversos."
+    },
+    {
+     "p": "¿A cuántos julios equivale 1 MeV?",
+     "r": "A 1,602·10⁻¹³ J."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-10",
+   "nombre": "Eficiencia geométrica, coincidencias y calidad de imagen",
+   "resumen": "Ángulo sólido, sistemas de varios detectores y estadística de un contaje.",
+   "hechos": [
+    {
+     "texto": "Ángulo sólido de un detector circular lejano: Ω ≈ π·a²/d².",
+     "preguntas": [
+      "2013-179",
+      "2013-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eficiencia geométrica exacta: (1/2)·(1 − d/√(d² + a²)). Con a = 3,75 cm y d = 20 cm es 0,0088.",
+     "preguntas": [
+      "2012-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un detector de pozo, la eficiencia geométrica es (1 + cos θ)/2. Con apertura de 60° es 0,75.",
+     "preguntas": [
+      "2014-193",
+      "2015-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tres detectores del 80 % con al menos 2 señales: eficiencia del 89,6 %.",
+     "preguntas": [
+      "2010-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frecuencia máxima que se puede representar es la de Nyquist, 1/(2·distancia de muestreo). Con 3 mm son 1,7 cm⁻¹.",
+     "preguntas": [
+      "2012-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "4900 cuentas en 2 minutos: 2450 ± 35 cpm.",
+     "preguntas": [
+      "2012-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los errores relativos independientes se suman en cuadratura: 2 % de volumen y √5000 cuentas dan 122.",
+     "preguntas": [
+      "2012-249"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Binomial aplicada",
+     "puntos": [
+      "Al menos 2 de 3: P = 3p²(1 − p) + p³.",
+      "En coincidencia de dos detectores, la eficiencia es el producto p₁·p₂."
+     ]
+    },
+    {
+     "titulo": "Geometría",
+     "puntos": [
+      "Una fuente puntual en contacto con un detector plano grande tiene eficiencia geométrica 0,5.",
+      "A larga distancia, la señal cae con el cuadrado de la distancia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el ángulo sólido aproximado de un disco lejano?",
+     "r": "π·a²/d²."
+    },
+    {
+     "p": "¿Qué eficiencia geométrica tiene un pozo con apertura de 60°?",
+     "r": "0,75."
+    },
+    {
+     "p": "¿Cuál es la frecuencia de Nyquist?",
+     "r": "1/(2·distancia de muestreo)."
+    },
+    {
+     "p": "¿Qué eficiencia dan 2 de 3 detectores del 80 %?",
+     "r": "89,6 %."
+    },
+    {
+     "p": "¿Cómo se combinan errores independientes?",
+     "r": "En cuadratura."
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-11",
+   "nombre": "Electrónica, sensores e instrumentos auxiliares",
+   "resumen": "Preguntas sueltas de instrumentación: preamplificador, control, termopar, vibraciones y redes cristalinas.",
+   "hechos": [
+    {
+     "texto": "En un preamplificador de carga, la tensión de salida es proporcional a la carga depositada.",
+     "preguntas": [
+      "2012-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un conformador con cancelación polo-cero, el cociente entre las constantes de tiempo del polo y del cero es 1.",
+     "preguntas": [
+      "2025-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En control proporcional, el «offset» es la diferencia que queda entre la consigna y el valor estabilizado.",
+     "preguntas": [
+      "2011-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un termopar mide la temperatura con la fuerza electromotriz entre sus extremos.",
+     "preguntas": [
+      "2010-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un goniómetro mide ángulos.",
+     "preguntas": [
+      "2025-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aceleración máxima de una vibración: a = 2π·f·v. Se compara con el límite del equipo a cada frecuencia.",
+     "preguntas": [
+      "2026-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una red cristalina no puede haber un eje de simetría de quinto orden.",
+     "preguntas": [
+      "2010-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La red cúbica centrada en el cuerpo tiene 2 puntos por celda.",
+     "preguntas": [
+      "2010-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloruro de sodio tiene estructura cúbica centrada en las caras.",
+     "preguntas": [
+      "2010-215"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Electrónica nuclear",
+     "puntos": [
+      "El preamplificador se coloca cerca del detector para reducir el ruido.",
+      "La cancelación polo-cero evita que el pulso baje por debajo de cero después de la señal."
+     ]
+    },
+    {
+     "titulo": "Redes",
+     "puntos": [
+      "Los giros permitidos en una red son de orden 1, 2, 3, 4 y 6.",
+      "Puntos por celda: cúbica simple 1, centrada en el cuerpo 2, centrada en las caras 4."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué es proporcional la salida de un preamplificador de carga?",
+     "r": "A la carga depositada."
+    },
+    {
+     "p": "¿Qué es el offset en control proporcional?",
+     "r": "El error que queda en régimen estable."
+    },
+    {
+     "p": "¿Qué orden de giro es imposible en una red?",
+     "r": "El quinto."
+    },
+    {
+     "p": "¿Cuántos puntos tiene la celda centrada en las caras?",
+     "r": "Cuatro."
+    },
+    {
+     "p": "¿Qué mide un termopar?",
+     "r": "Una fuerza electromotriz que depende de la temperatura."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2026-173": "dosimetria-01",
+  "2014-195": "dosimetria-01",
+  "2019-209": "dosimetria-01",
+  "2021-149": "dosimetria-01",
+  "2012-222": "dosimetria-01",
+  "2010-206": "dosimetria-01",
+  "2011-201": "dosimetria-01",
+  "2014-206": "dosimetria-01",
+  "2012-215": "dosimetria-01",
+  "2015-181": "dosimetria-01",
+  "2013-174": "dosimetria-01",
+  "2026-171": "dosimetria-02",
+  "2024-178": "dosimetria-02",
+  "2013-187": "dosimetria-02",
+  "2012-219": "dosimetria-02",
+  "2022-172": "dosimetria-02",
+  "2023-172": "dosimetria-02",
+  "2010-208": "dosimetria-02",
+  "2026-177": "dosimetria-02",
+  "2019-211": "dosimetria-02",
+  "2021-150": "dosimetria-02",
+  "2025-180": "dosimetria-02",
+  "2012-216": "dosimetria-02",
+  "2010-211": "dosimetria-02",
+  "2013-163": "dosimetria-02",
+  "2015-205": "dosimetria-02",
+  "2023-177": "dosimetria-02",
+  "2019-235": "dosimetria-02",
+  "2024-174": "dosimetria-03",
+  "2021-184": "dosimetria-03",
+  "2013-129": "dosimetria-03",
+  "2022-208": "dosimetria-03",
+  "2012-218": "dosimetria-03",
+  "2024-179": "dosimetria-03",
+  "2024-209": "dosimetria-03",
+  "2022-170": "dosimetria-03",
+  "2024-146": "dosimetria-03",
+  "2013-183": "dosimetria-03",
+  "2022-174": "dosimetria-03",
+  "2024-177": "dosimetria-03",
+  "2019-204": "dosimetria-04",
+  "2015-189": "dosimetria-04",
+  "2020-151": "dosimetria-04",
+  "2014-118": "dosimetria-04",
+  "2010-205": "dosimetria-04",
+  "2025-176": "dosimetria-04",
+  "2022-173": "dosimetria-04",
+  "2026-170": "dosimetria-04",
+  "2021-154": "dosimetria-04",
+  "2010-204": "dosimetria-04",
+  "2014-205": "dosimetria-04",
+  "2023-173": "dosimetria-04",
+  "2015-182": "dosimetria-04",
+  "2019-210": "dosimetria-04",
+  "2020-150": "dosimetria-04",
+  "2014-204": "dosimetria-04",
+  "2013-186": "dosimetria-04",
+  "2025-177": "dosimetria-04",
+  "2021-152": "dosimetria-05",
+  "2013-185": "dosimetria-05",
+  "2018-188": "dosimetria-05",
+  "2011-238": "dosimetria-05",
+  "2023-209": "dosimetria-05",
+  "2013-178": "dosimetria-05",
+  "2013-184": "dosimetria-05",
+  "2019-207": "dosimetria-05",
+  "2010-210": "dosimetria-05",
+  "2024-175": "dosimetria-05",
+  "2025-183": "dosimetria-05",
+  "2013-172": "dosimetria-05",
+  "2026-174": "dosimetria-05",
+  "2025-209": "dosimetria-05",
+  "2010-217": "dosimetria-06",
+  "2013-171": "dosimetria-06",
+  "2023-175": "dosimetria-06",
+  "2019-216": "dosimetria-06",
+  "2020-152": "dosimetria-06",
+  "2021-155": "dosimetria-06",
+  "2013-188": "dosimetria-06",
+  "2025-181": "dosimetria-06",
+  "2018-193": "dosimetria-06",
+  "2015-195": "dosimetria-06",
+  "2010-209": "dosimetria-07",
+  "2014-207": "dosimetria-07",
+  "2013-182": "dosimetria-07",
+  "2026-176": "dosimetria-07",
+  "2010-214": "dosimetria-07",
+  "2013-177": "dosimetria-07",
+  "2024-173": "dosimetria-07",
+  "2011-237": "dosimetria-07",
+  "2026-175": "dosimetria-07",
+  "2024-176": "dosimetria-07",
+  "2011-242": "dosimetria-07",
+  "2025-175": "dosimetria-07",
+  "2013-229": "dosimetria-07",
+  "2013-191": "dosimetria-07",
+  "2010-212": "dosimetria-07",
+  "2022-004": "dosimetria-08",
+  "2020-001": "dosimetria-08",
+  "2026-005": "dosimetria-08",
+  "2025-002": "dosimetria-08",
+  "2024-168": "dosimetria-08",
+  "2024-170": "dosimetria-08",
+  "2026-168": "dosimetria-08",
+  "2025-173": "dosimetria-08",
+  "2022-163": "dosimetria-08",
+  "2023-174": "dosimetria-08",
+  "2025-148": "dosimetria-08",
+  "2018-185": "dosimetria-09",
+  "2023-128": "dosimetria-09",
+  "2026-157": "dosimetria-09",
+  "2022-206": "dosimetria-09",
+  "2025-171": "dosimetria-09",
+  "2015-152": "dosimetria-09",
+  "2018-187": "dosimetria-09",
+  "2026-172": "dosimetria-09",
+  "2015-125": "dosimetria-09",
+  "2013-179": "dosimetria-10",
+  "2013-180": "dosimetria-10",
+  "2012-223": "dosimetria-10",
+  "2014-193": "dosimetria-10",
+  "2015-187": "dosimetria-10",
+  "2010-218": "dosimetria-10",
+  "2012-217": "dosimetria-10",
+  "2012-250": "dosimetria-10",
+  "2012-249": "dosimetria-10",
+  "2012-092": "dosimetria-11",
+  "2025-178": "dosimetria-11",
+  "2011-234": "dosimetria-11",
+  "2010-071": "dosimetria-11",
+  "2025-003": "dosimetria-11",
+  "2026-030": "dosimetria-11",
+  "2010-216": "dosimetria-11",
+  "2010-213": "dosimetria-11",
+  "2010-215": "dosimetria-11"
+ }
+}

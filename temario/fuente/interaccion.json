@@ -1,0 +1,1498 @@
+{
+ "asig": "interaccion",
+ "temas": [
+  {
+   "id": "interaccion-01",
+   "nombre": "Efecto fotoeléctrico y dispersión Rayleigh",
+   "resumen": "Los dos procesos que ganan a baja energía y con Z alto. El RFIR pregunta su dependencia con Z y E y la energía que se lleva el electrón.",
+   "hechos": [
+    {
+     "texto": "La absorción fotoeléctrica domina a energías relativamente bajas.",
+     "preguntas": [
+      "2026-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sección eficaz fotoeléctrica aumenta mucho con Z y disminuye con la energía. A 100 keV, el plomo es el material con mayor valor.",
+     "preguntas": [
+      "2013-130",
+      "2019-135",
+      "2018-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la aproximación de Born no relativista, la sección eficaz fotoeléctrica es proporcional a E^(−7/2).",
+     "preguntas": [
+      "2023-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fotón se absorbe por completo en el átomo. Es falso que el electrón pueda salir con cualquier ángulo.",
+     "preguntas": [
+      "2012-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía del electrón = energía del fotón − energía de ligadura. Si se sabe la velocidad del electrón, la diferencia da la energía de arranque.",
+     "preguntas": [
+      "2022-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fotón de 100 keV con enlace K de 10 keV transfiere a los electrones entre 90 y 100 keV, porque parte escapa como fluorescencia.",
+     "preguntas": [
+      "2012-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el fotoelectrón sale con 2 keV y la fluorescencia que llena la capa K tiene 58 keV, se suman las energías del balance para hallar la del fotón incidente.",
+     "preguntas": [
+      "2026-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dispersión Rayleigh o coherente es más probable a baja energía y con Z alto. Su sección eficaz atómica va como Z².",
+     "preguntas": [
+      "2019-132",
+      "2014-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sección eficaz de Thomson, elástica y clásica: σ = (8π/3)·r₀², con r₀ el radio clásico del electrón.",
+     "preguntas": [
+      "2012-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas de cálculo",
+     "puntos": [
+      "Por átomo, el efecto fotoeléctrico varía aproximadamente como Z⁴ y 1/E³.",
+      "Hay un salto brusco de la sección eficaz, llamado borde de absorción, cuando el fotón alcanza la energía de ligadura de una capa.",
+      "A baja energía, el fotoelectrón sale sobre todo hacia los lados, en perpendicular al haz; al subir la energía, sale hacia delante."
+     ]
+    },
+    {
+     "titulo": "Después de la vacante",
+     "puntos": [
+      "El hueco se llena con un electrón exterior, que emite rayos X de fluorescencia o un electrón Auger.",
+      "En la dispersión Rayleigh el fotón cambia de dirección, pero no pierde energía ni ioniza el átomo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo depende el efecto fotoeléctrico de Z?",
+     "r": "Aumenta mucho, aproximadamente como Z⁴ por átomo."
+    },
+    {
+     "p": "¿Cuánto vale la sección eficaz de Thomson?",
+     "r": "(8π/3)·r₀²."
+    },
+    {
+     "p": "¿Pierde energía el fotón en la dispersión Rayleigh?",
+     "r": "No, solo cambia de dirección."
+    },
+    {
+     "p": "¿Qué energía tiene el fotoelectrón?",
+     "r": "La del fotón menos la de ligadura."
+    },
+    {
+     "p": "¿Qué es el borde de absorción?",
+     "r": "El salto de la sección eficaz al alcanzar la energía de ligadura de una capa."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-02",
+   "nombre": "Efecto Compton: corrimiento, energías y ángulos",
+   "resumen": "Cálculo directo con la fórmula de Compton. Es el bloque con más problemas numéricos y siempre se usa la misma ecuación.",
+   "hechos": [
+    {
+     "texto": "El corrimiento Δλ = λ_C·(1 − cos θ) no depende de la longitud de onda del fotón incidente.",
+     "preguntas": [
+      "2010-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con θ = 90° el corrimiento es λ_C = 2,43·10⁻¹² m. Con 60° es 0,5·λ_C.",
+     "preguntas": [
+      "2021-142",
+      "2026-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 45° el corrimiento es 0,0071 Å. La longitud de onda dispersada es la incidente más el corrimiento.",
+     "preguntas": [
+      "2012-136",
+      "2025-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía del fotón dispersado: E' = E/[1 + (E/mc²)(1 − cos θ)]. Con 1,332 MeV y 60° salen 0,578 MeV.",
+     "preguntas": [
+      "2013-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 1,332 MeV y 140°, el electrón se lleva 1,094 MeV y el fotón conserva el resto.",
+     "preguntas": [
+      "2015-142",
+      "2018-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrón Compton sale entre 0° y 90° respecto al fotón incidente.",
+     "preguntas": [
+      "2014-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fotón de 256 keV pierde como máximo la mitad de su energía.",
+     "preguntas": [
+      "2012-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El borde Compton es la energía del electrón cuando el fotón se dispersa 180°.",
+     "preguntas": [
+      "2020-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Borde Compton: para 662 keV está en 478 keV, y para un fotón de 4·mc² en 32/9·mc².",
+     "preguntas": [
+      "2014-166",
+      "2019-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pico de retrodispersión = fotopico − borde Compton. Con 511 keV: 511 − 341 = 170 keV.",
+     "preguntas": [
+      "2020-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas útiles",
+     "puntos": [
+      "Energía máxima del electrón: T_max = 2E²/(2E + mc²), con mc² = 511 keV.",
+      "Para E muy grande, el fotón retrodispersado tiende a mc²/2, es decir, unos 256 keV."
+     ]
+    },
+    {
+     "titulo": "Ideas clave",
+     "puntos": [
+      "El fotón choca con un electrón casi libre: se conservan la energía y el momento.",
+      "La sección eficaz Compton por átomo es proporcional a Z y se calcula con la fórmula de Klein-Nishina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale la longitud de onda Compton del electrón?",
+     "r": "2,43·10⁻¹² m."
+    },
+    {
+     "p": "¿De qué depende el corrimiento Compton?",
+     "r": "Solo del ángulo de dispersión."
+    },
+    {
+     "p": "¿A qué ángulo corresponde el borde Compton?",
+     "r": "A 180° de dispersión del fotón."
+    },
+    {
+     "p": "¿Entre qué ángulos sale el electrón?",
+     "r": "Entre 0° y 90°."
+    },
+    {
+     "p": "¿Dónde está el borde Compton del ¹³⁷Cs?",
+     "r": "En 478 keV."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-03",
+   "nombre": "Producción de pares y de tripletes",
+   "resumen": "Umbrales, papel del núcleo y reparto de la energía. El umbral del triplete se ha repetido al menos cuatro veces.",
+   "hechos": [
+    {
+     "texto": "El umbral del triplete es 4·mc² = 2,044 MeV.",
+     "preguntas": [
+      "2014-142",
+      "2018-130",
+      "2026-156",
+      "2012-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el triplete participa un electrón atómico y su probabilidad es proporcional a Z.",
+     "preguntas": [
+      "2020-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la producción de pares el núcleo absorbe momento.",
+     "preguntas": [
+      "2010-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fotón desaparece por completo. Es falso que solo pierda parte de su energía.",
+     "preguntas": [
+      "2010-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que los pares solo se produzcan en el campo del núcleo: también ocurre en el de un electrón.",
+     "preguntas": [
+      "2011-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La producción de pares domina sobre el efecto Compton a energías muy altas y con Z grande.",
+     "preguntas": [
+      "2015-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fotón de 2 MeV reparte 2 − 1,022 MeV entre el par: 7,83·10⁻¹⁴ J para cada partícula si son iguales.",
+     "preguntas": [
+      "2023-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un triplete de 5 MeV, la energía cinética media por partícula es (5 − 1,022)/3 = 1,33 MeV.",
+     "preguntas": [
+      "2021-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre dos materiales, la probabilidad de pares en el núcleo se compara con el cociente de Z al cuadrado: (13/6)² entre aluminio y grafito.",
+     "preguntas": [
+      "2023-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Umbrales",
+     "puntos": [
+      "El umbral en el campo del núcleo es 2·mc² = 1,022 MeV, casi exacto porque el núcleo apenas se lleva energía.",
+      "En el campo de un electrón el umbral se duplica, porque hay que conservar el momento con una partícula ligera."
+     ]
+    },
+    {
+     "titulo": "Qué ocurre después",
+     "puntos": [
+      "El positrón se frena y se aniquila: emite dos fotones de 511 keV en sentidos opuestos.",
+      "Por átomo, la producción de pares en el núcleo varía como Z²."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el umbral del triplete?",
+     "r": "4·mc², 2,044 MeV."
+    },
+    {
+     "p": "¿Cuál es el umbral de pares en el núcleo?",
+     "r": "2·mc², 1,022 MeV."
+    },
+    {
+     "p": "¿Qué papel tiene el núcleo en la creación de pares?",
+     "r": "Absorbe momento."
+    },
+    {
+     "p": "¿Cuántas partículas comparten la energía en el triplete?",
+     "r": "Tres: dos electrones y un positrón."
+    },
+    {
+     "p": "¿Qué emite el positrón al aniquilarse?",
+     "r": "Dos fotones de 511 keV."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-04",
+   "nombre": "Qué interacción domina según la energía y el material",
+   "resumen": "La pregunta típica da una energía y un material y pide el proceso dominante. Con agua o tejido, casi siempre es Compton.",
+   "hechos": [
+    {
+     "texto": "En agua, un fotón de 60 keV interacciona sobre todo por efecto Compton.",
+     "preguntas": [
+      "2022-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En agua o tejido, a 1 MeV domina el efecto Compton.",
+     "preguntas": [
+      "2011-171",
+      "2026-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En plomo, a 1 MeV también domina el efecto Compton.",
+     "preguntas": [
+      "2010-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un haz de 6 MV en el cuerpo humano interacciona sobre todo por efecto Compton.",
+     "preguntas": [
+      "2021-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por átomo: fotoeléctrico ∝ Z⁴, Compton ∝ Z, pares ∝ Z².",
+     "preguntas": [
+      "2012-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficiencia de un detector de NaI(Tl) para gammas disminuye al subir la energía del fotón.",
+     "preguntas": [
+      "2014-203"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mapa de dominio",
+     "puntos": [
+      "En agua, el efecto fotoeléctrico solo domina por debajo de unos 30 keV.",
+      "En plomo, el efecto fotoeléctrico domina hasta unos 500 keV y los pares a partir de unos 5 MeV.",
+      "En agua, la producción de pares no domina hasta unos 25 MeV."
+     ]
+    },
+    {
+     "titulo": "Truco de examen",
+     "puntos": [
+      "Un haz de 6 MV tiene una energía media de unos 2 MeV, no de 6 MeV.",
+      "El contraste de una radiografía depende del efecto fotoeléctrico, porque es el que más cambia con Z."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué proceso domina en agua a 1 MeV?",
+     "r": "El efecto Compton."
+    },
+    {
+     "p": "¿Qué proceso varía como Z⁴?",
+     "r": "El fotoeléctrico."
+    },
+    {
+     "p": "¿Hasta qué energía domina el fotoeléctrico en agua?",
+     "r": "Hasta unos 30 keV."
+    },
+    {
+     "p": "¿Qué proceso domina en plomo a 1 MeV?",
+     "r": "El efecto Compton."
+    },
+    {
+     "p": "¿Cómo cambia la eficiencia del NaI(Tl) con la energía?",
+     "r": "Disminuye."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-05",
+   "nombre": "Coeficientes de atenuación, semiespesor y sección eficaz macroscópica",
+   "resumen": "Atenuación exponencial y paso de sección eficaz microscópica a coeficiente. Todos los problemas salen de dos fórmulas.",
+   "hechos": [
+    {
+     "texto": "Ley de atenuación: I = I₀·e^(−μx). Con μ = 2 cm⁻¹ y 1 cm pasa el 14 %.",
+     "preguntas": [
+      "2010-142",
+      "2010-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espesor hemirreductor: x = ln 2/μ. Con μ = 0,17 cm⁻¹ son 4,08 cm.",
+     "preguntas": [
+      "2012-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coeficiente lineal o sección eficaz macroscópica: μ = ρ·(N_A/A)·σ. Con él se pasa de barns a espesores y al revés.",
+     "preguntas": [
+      "2023-168",
+      "2011-187",
+      "2021-115",
+      "2019-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El recorrido libre medio es 1/(N·σ). Sirve para fotones, neutrones y neutrinos.",
+     "preguntas": [
+      "2015-116",
+      "2015-167",
+      "2022-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si 1 cm de plomo deja pasar el 84,5 % de los neutrones, la sección eficaz macroscópica es 0,168 cm⁻¹.",
+     "preguntas": [
+      "2019-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de atenuación másico se mide en m²/kg y da la probabilidad de interacción por unidad de masa y superficie.",
+     "preguntas": [
+      "2025-208",
+      "2025-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un compuesto, μ/ρ es la media de los elementos ponderada por su fracción en peso. En agua: 1/9 de hidrógeno y 8/9 de oxígeno.",
+     "preguntas": [
+      "2013-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coeficiente de transferencia: μ_tr/ρ = (μ/ρ)·(energía media transferida/E).",
+     "preguntas": [
+      "2021-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el coeficiente de transferencia y el de absorción de energía son iguales, casi no hay pérdidas por radiación de frenado.",
+     "preguntas": [
+      "2024-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de fotones es la energía recibida entre la energía de cada fotón, hν.",
+     "preguntas": [
+      "2019-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de absorción de energía es menor que el de atenuación lineal, y con él se calcula la energía absorbida en una lámina.",
+     "preguntas": [
+      "2020-127",
+      "2015-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espesor para reducir a la fracción f: x = ln(1/f)/μ. Se usa μ, no μ_en, si se cuentan los fotones que pasan sin interaccionar.",
+     "preguntas": [
+      "2018-126",
+      "2019-147",
+      "2024-161",
+      "2026-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras n capas hemirreductoras queda 1/2ⁿ del haz. Para bajar al 5 % hacen falta 4,3.",
+     "preguntas": [
+      "2021-183",
+      "2026-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Detrás de una lámina irradiada con fotones de 1 MeV salen electrones y fotones.",
+     "preguntas": [
+      "2021-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Unidades",
+     "puntos": [
+      "1 barn = 10⁻²⁴ cm².",
+      "μ se da en cm⁻¹ y μ/ρ en cm²/g; este último no depende de la densidad."
+     ]
+    },
+    {
+     "titulo": "Relación entre coeficientes",
+     "puntos": [
+      "Siempre μ ≥ μ_tr ≥ μ_en.",
+      "μ_en = μ_tr·(1 − g), donde g es la fracción de energía de los electrones que se radia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el espesor hemirreductor?",
+     "r": "ln 2/μ."
+    },
+    {
+     "p": "¿Cómo se obtiene μ a partir de σ?",
+     "r": "μ = ρ·(N_A/A)·σ."
+    },
+    {
+     "p": "¿Cuánto vale un barn?",
+     "r": "10⁻²⁴ cm²."
+    },
+    {
+     "p": "¿Qué es el recorrido libre medio?",
+     "r": "1/(N·σ), el inverso de μ."
+    },
+    {
+     "p": "¿Qué diferencia hay entre μ_tr y μ_en?",
+     "r": "μ_en descuenta la energía que se pierde como radiación de frenado."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-06",
+   "nombre": "Poder de frenado y fórmula de Bethe-Bloch",
+   "resumen": "De qué depende la pérdida de energía por colisión de una partícula pesada. Se pregunta la dependencia con z, v y la masa.",
+   "hechos": [
+    {
+     "texto": "El poder de frenado por colisión es proporcional al cuadrado de la carga de la partícula.",
+     "preguntas": [
+      "2011-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es inversamente proporcional al cuadrado de la velocidad: baja al aumentar la velocidad y crece al final del recorrido.",
+     "preguntas": [
+      "2015-183",
+      "2015-150",
+      "2026-160",
+      "2018-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No depende de la masa de la partícula incidente, solo de su carga y velocidad.",
+     "preguntas": [
+      "2018-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Respecto al absorbente, el poder lineal de frenado es proporcional a N·Z.",
+     "preguntas": [
+      "2019-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corrección de densidad se debe a que el campo de la partícula polariza los átomos del medio.",
+     "preguntas": [
+      "2024-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la corrección de capa, los electrones K son los primeros que dejan de contribuir cuando la partícula se frena.",
+     "preguntas": [
+      "2023-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Poder de frenado = sección eficaz macroscópica × energía media por colisión: 410 μm⁻¹ × 72 eV = 2,95·10⁴ eV/μm.",
+     "preguntas": [
+      "2019-131",
+      "2018-132",
+      "2012-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El poder de frenado lineal es la pérdida media de energía por unidad de longitud. Sus dimensiones son MLT⁻².",
+     "preguntas": [
+      "2026-152",
+      "2019-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "LET a partir de la ionización específica: 30 000 pares/cm × 33,97 eV ≈ 1 MeV/cm. La ionización específica cuenta pares primarios y secundarios.",
+     "preguntas": [
+      "2011-186",
+      "2015-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Bragg: el poder de frenado másico de un compuesto es la media ponderada por peso. El potencial medio se combina con logaritmos; en agua resulta 74,4 eV.",
+     "preguntas": [
+      "2024-205",
+      "2018-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El «channeling» reduce el poder de frenado cuando la partícula viaja paralela a los planos de un cristal.",
+     "preguntas": [
+      "2026-200"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Forma de la curva",
+     "puntos": [
+      "Al final del recorrido la partícula pesada es lenta y deposita mucha energía: es el pico de Bragg.",
+      "El mínimo de ionización aparece a velocidades cercanas a 0,96·c; después hay una subida relativista lenta."
+     ]
+    },
+    {
+     "titulo": "Definiciones",
+     "puntos": [
+      "El poder de frenado restringido solo cuenta colisiones por debajo de una energía de corte.",
+      "El poder de frenado másico es el lineal dividido por la densidad y se mide en MeV·cm²/g."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo depende el poder de frenado de la carga?",
+     "r": "Con su cuadrado."
+    },
+    {
+     "p": "¿Depende de la masa de la partícula?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué causa la corrección de densidad?",
+     "r": "La polarización del medio."
+    },
+    {
+     "p": "¿Qué es el pico de Bragg?",
+     "r": "El máximo de energía depositada al final del recorrido."
+    },
+    {
+     "p": "¿Qué electrones dejan antes de contribuir?",
+     "r": "Los de la capa K."
+    },
+    {
+     "p": "¿Cómo se promedia el potencial I de un compuesto?",
+     "r": "Con logaritmos."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-07",
+   "nombre": "Alcance de partículas cargadas",
+   "resumen": "Valores típicos y reglas de escala del alcance. Conviene memorizar los órdenes de magnitud de alfas, protones y electrones.",
+   "hechos": [
+    {
+     "texto": "A igual velocidad inicial, el alcance es proporcional a M/z².",
+     "preguntas": [
+      "2026-154",
+      "2024-159",
+      "2018-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alcance de alfas en aire: 3 MeV, 2 cm; 4 MeV, 25 mm; 5,5 MeV, 4,2 cm; 6 MeV, 4,55 cm.",
+     "preguntas": [
+      "2024-164",
+      "2010-187",
+      "2014-167",
+      "2022-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para alfas en un gas, R ∝ T^(3/2).",
+     "preguntas": [
+      "2020-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Protones en agua: R = 0,0022·E^1,77 en g/cm². Con 149 MeV alcanzan 139,6 mm. Una alfa se convierte con M/z².",
+     "preguntas": [
+      "2026-153",
+      "2026-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Protones de 10 cm de rango: queda el 95 % de la fluencia a 5 cm y nada a 20 cm. No llegan al doble del alcance CSDA.",
+     "preguntas": [
+      "2026-151",
+      "2021-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Electrones de 100 keV en agua: décimas de milímetro. Electrones de 1 MeV en aire: del orden de metros.",
+     "preguntas": [
+      "2010-164",
+      "2026-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un compuesto, 1/R es la suma de las fracciones en peso divididas por el alcance en cada elemento.",
+     "preguntas": [
+      "2010-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alfas siguen trayectorias rectas; los electrones van en zigzag y su alcance es menor que su trayectoria.",
+     "preguntas": [
+      "2010-177",
+      "2021-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es respuesta oficial que toda partícula cargada muestra un pico de Bragg al final de su recorrido.",
+     "preguntas": [
+      "2022-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A partir del alcance másico y del cociente radiación/colisión se identifica el material. En el ejemplo oficial es aluminio.",
+     "preguntas": [
+      "2018-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de retrodifusión es propio del material: casi constante hasta 1 MeV y nulo a decenas de MeV.",
+     "preguntas": [
+      "2020-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual aceleración en un ciclotrón, alfas y deuterones salen con la misma velocidad; sus alcances se comparan con M/z².",
+     "preguntas": [
+      "2024-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órdenes de magnitud",
+     "puntos": [
+      "Un protón de 100 MeV recorre unos 7,7 cm en agua y uno de 200 MeV, unos 26 cm.",
+      "El alcance de una beta en agua, en cm, es aproximadamente la mitad de su energía en MeV."
+     ]
+    },
+    {
+     "titulo": "Matices",
+     "puntos": [
+      "CSDA es la aproximación de frenado continuo: longitud total de la trayectoria.",
+      "En la práctica, un haz de electrones no muestra pico de Bragg, porque se dispersa mucho."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo escala el alcance a igual velocidad?",
+     "r": "Como M/z²."
+    },
+    {
+     "p": "¿Qué alcance tiene una alfa de 5,5 MeV en aire?",
+     "r": "Unos 4 cm."
+    },
+    {
+     "p": "¿Qué fluencia de protones queda más allá del rango?",
+     "r": "Ninguna."
+    },
+    {
+     "p": "¿Por qué los electrones van en zigzag?",
+     "r": "Porque son ligeros y se desvían mucho en cada choque."
+    },
+    {
+     "p": "¿Qué alcance tiene un protón de 200 MeV en agua?",
+     "r": "Unos 26 cm."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-08",
+   "nombre": "Radiación de frenado y pérdidas radiativas",
+   "resumen": "Cuándo un electrón pierde energía por radiación y cómo es el espectro emitido. La regla de Z y E se pregunta todos los años.",
+   "hechos": [
+    {
+     "texto": "La radiación de frenado aparece cuando una partícula cargada cambia de velocidad o de dirección.",
+     "preguntas": [
+      "2020-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fracción radiada aumenta con la energía del electrón y con Z.",
+     "preguntas": [
+      "2021-137",
+      "2025-174",
+      "2018-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cociente radiación/colisión ≈ E·Z/800, con E en MeV. Para 7 MeV: 0,056 en carbono y 0,765 en plomo.",
+     "preguntas": [
+      "2013-166",
+      "2019-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía crítica, donde ambas pérdidas se igualan, es inversamente proporcional a Z: 9,51 MeV en plomo y 92,0 MeV en agua.",
+     "preguntas": [
+      "2020-131",
+      "2024-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrón de 1 MeV en agua pierde energía sobre todo por ionización.",
+     "preguntas": [
+      "2024-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intensidad radiada es inversamente proporcional a la masa al cuadrado. El electrón radia 207² veces más que el muon.",
+     "preguntas": [
+      "2023-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En protones de 20 MeV la pérdida por radiación es mucho menor que por colisión.",
+     "preguntas": [
+      "2026-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro de frenado es continuo y su energía máxima es la de los electrones incidentes.",
+     "preguntas": [
+      "2025-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Longitud de onda mínima: λ = hc/(eV). Con 80 kV son 0,155 Å.",
+     "preguntas": [
+      "2012-127",
+      "2013-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los rayos X de fluorescencia son isótropos; los de frenado, anisótropos.",
+     "preguntas": [
+      "2025-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un blanco delgado, la respuesta oficial es que el espectro de energía emitido es isótropo.",
+     "preguntas": [
+      "2018-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía crítica también se estima con 800/Z: en plomo, 9,76 MeV.",
+     "preguntas": [
+      "2015-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regla rápida",
+     "puntos": [
+      "λ mínima en Å ≈ 12,4/V, con V en kV.",
+      "A baja energía la radiación de frenado sale en perpendicular al haz; a alta energía, hacia delante."
+     ]
+    },
+    {
+     "titulo": "Aplicación",
+     "puntos": [
+      "Las betas se blindan primero con un material de Z bajo, como plástico, para generar poca radiación de frenado.",
+      "Los blancos de los tubos de rayos X llevan Z alto para aumentar esa radiación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué factores crece la fracción radiada?",
+     "r": "Con la energía del electrón y con Z."
+    },
+    {
+     "p": "¿Cuál es la energía crítica del plomo?",
+     "r": "Unos 9,5 MeV."
+    },
+    {
+     "p": "¿Cuánto más radia un electrón que un muon?",
+     "r": "207² veces."
+    },
+    {
+     "p": "¿Cómo es el espectro de frenado?",
+     "r": "Continuo, hasta la energía del electrón."
+    },
+    {
+     "p": "¿Cómo se blindan las betas?",
+     "r": "Con Z bajo primero."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-09",
+   "nombre": "Colisiones de partículas pesadas, neutrones y difusión de Rutherford",
+   "resumen": "Energía máxima transferida en un choque y difusión coulombiana. Todo sale de la cinemática de dos cuerpos.",
+   "hechos": [
+    {
+     "texto": "Energía máxima transferida en un choque frontal: T_max = 4mM/(m + M)²·T.",
+     "preguntas": [
+      "2026-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un protón cede a un electrón como mucho el 0,22 % de su energía. Con 25 MeV son 0,055 MeV.",
+     "preguntas": [
+      "2014-137",
+      "2024-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con protones de 200 MeV hay que usar la fórmula relativista: 0,48 MeV.",
+     "preguntas": [
+      "2025-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un kaón cede a un electrón como mucho el 0,41 %.",
+     "preguntas": [
+      "2020-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por eso una partícula cargada pesada pierde la energía en muchas colisiones pequeñas, sobre todo con electrones.",
+     "preguntas": [
+      "2023-167",
+      "2018-125",
+      "2010-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los núcleos son los que más desvían a la partícula cargada, aunque apenas le quitan energía.",
+     "preguntas": [
+      "2013-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidrógeno es el mejor moderador de neutrones, porque su masa es casi igual a la del neutrón.",
+     "preguntas": [
+      "2021-113",
+      "2015-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un neutrón cede como máximo el 64 % de su energía a un núcleo de helio.",
+     "preguntas": [
+      "2013-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el choque neutrón-núcleo, la energía cedida es la máxima por cos² del ángulo de retroceso.",
+     "preguntas": [
+      "2025-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el neutrón conserva una fracción fija por choque, el número de colisiones se obtiene con logaritmos. De 680 keV a energía térmica con pérdidas del 37 % hacen falta 37.",
+     "preguntas": [
+      "2025-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sección eficaz de Rutherford: depende de cosec⁴(θ/2), del cuadrado de la carga del núcleo y de 1/E².",
+     "preguntas": [
+      "2010-148",
+      "2023-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El parámetro de impacto es la distancia mínima a la que pasaría el proyectil si no hubiera interacción.",
+     "preguntas": [
+      "2026-139"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cómo aplicar T_max",
+     "puntos": [
+      "Con masas iguales se puede ceder toda la energía en un choque.",
+      "Si m es mucho menor que M, T_max ≈ 4(m/M)·T."
+     ]
+    },
+    {
+     "titulo": "Rutherford",
+     "puntos": [
+      "Cuanto menor es el parámetro de impacto, mayor es el ángulo de desviación.",
+      "El número de alfas dispersadas crece en proporción al espesor de la lámina, si es delgada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fracción máxima cede un protón a un electrón?",
+     "r": "El 0,22 %."
+    },
+    {
+     "p": "¿Qué núcleo modera mejor los neutrones?",
+     "r": "El hidrógeno."
+    },
+    {
+     "p": "¿Cómo depende Rutherford del ángulo?",
+     "r": "Como cosec⁴(θ/2)."
+    },
+    {
+     "p": "¿Qué fracción máxima cede un neutrón al helio?",
+     "r": "El 64 %."
+    },
+    {
+     "p": "¿Con qué masas se cede toda la energía?",
+     "r": "Con masas iguales."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-10",
+   "nombre": "Radiación Cherenkov y de transición",
+   "resumen": "Condición, ángulo y energía umbral. La trampa habitual es un neutrón, que no emite porque no tiene carga.",
+   "hechos": [
+    {
+     "texto": "La radiación Cherenkov aparece cuando una partícula cargada va más rápido que la luz en ese medio.",
+     "preguntas": [
+      "2023-169",
+      "2026-130",
+      "2010-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un neutrón no emite radiación Cherenkov, aunque vaya a 0,9·c.",
+     "preguntas": [
+      "2024-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ángulo del cono: cos θ = 1/(n·β). Con n = 1,4 y 18°, el protón tiene 480 MeV.",
+     "preguntas": [
+      "2025-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El umbral es β = 1/n. En agua, un protón necesita unos 485 MeV.",
+     "preguntas": [
+      "2019-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con n = 1,60 el umbral de un electrón es 0,143 MeV.",
+     "preguntas": [
+      "2018-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual momento, el muon va más rápido que el pion. Con 140 MeV/c, solo emiten los muones si 1,26 < n < 1,41.",
+     "preguntas": [
+      "2013-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A velocidades cercanas a c, el número de fotones emitidos no depende de la velocidad.",
+     "preguntas": [
+      "2010-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación de transición aparece al cruzar la frontera entre dos medios con distinta constante dieléctrica. Identifica partículas de 1 GeV a 10 TeV.",
+     "preguntas": [
+      "2024-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cálculo del umbral",
+     "puntos": [
+      "Con β = 1/n se obtiene γ = 1/√(1 − β²) y la energía cinética es (γ − 1)·mc².",
+      "En agua, con n = 1,33, el electrón necesita 0,26 MeV."
+     ]
+    },
+    {
+     "titulo": "Rasgos",
+     "puntos": [
+      "El ángulo máximo se alcanza con β = 1 y vale arccos(1/n): unos 41° en agua.",
+      "El número de fotones por longitud de onda va como 1/λ², por eso se ve azul."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la condición Cherenkov?",
+     "r": "Partícula cargada con β > 1/n."
+    },
+    {
+     "p": "¿Emite un neutrón radiación Cherenkov?",
+     "r": "No, porque no tiene carga."
+    },
+    {
+     "p": "¿Cuál es el umbral de un electrón en agua?",
+     "r": "0,26 MeV."
+    },
+    {
+     "p": "¿Cómo se calcula el ángulo?",
+     "r": "cos θ = 1/(n·β)."
+    },
+    {
+     "p": "¿Dónde se produce la radiación de transición?",
+     "r": "En la frontera entre dos medios de distinta constante dieléctrica."
+    }
+   ]
+  },
+  {
+   "id": "interaccion-11",
+   "nombre": "Fluorescencia, electrones Auger y picos de escape",
+   "resumen": "Cómo se rellena una vacante atómica y qué huella deja en el detector.",
+   "hechos": [
+    {
+     "texto": "En el efecto Auger, el salto de un electrón de la capa L a la K expulsa a otro electrón exterior.",
+     "preguntas": [
+      "2011-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía Auger = E_K − 2·E_L, aproximadamente. En el molibdeno: 20 000 − 2 × 2521 = 14 958 eV.",
+     "preguntas": [
+      "2018-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la transición super Coster-Kronig, el electrón emitido pertenece a la misma capa que la vacante inicial.",
+     "preguntas": [
+      "2021-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los espectros de fluorescencia y de electrones Auger son discretos.",
+     "preguntas": [
+      "2023-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pico de escape simple: E − mc². Aparece cuando sale del detector uno de los dos fotones de 511 keV.",
+     "preguntas": [
+      "2011-205"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Competencia entre procesos",
+     "puntos": [
+      "El rendimiento de fluorescencia crece con Z: con Z bajo domina Auger y con Z alto, los rayos X.",
+      "Ley de Moseley: la energía de la línea K alfa crece como (Z − 1)²."
+     ]
+    },
+    {
+     "titulo": "Picos del espectro",
+     "puntos": [
+      "Escape doble: E − 2·mc², cuando salen los dos fotones de aniquilación.",
+      "Los picos de escape solo se ven si el fotón supera 1,022 MeV."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se emite en el efecto Auger?",
+     "r": "Un electrón atómico exterior."
+    },
+    {
+     "p": "¿Cómo se calcula la energía de un electrón Auger KLL?",
+     "r": "E_K − 2·E_L."
+    },
+    {
+     "p": "¿Dónde está el pico de escape simple?",
+     "r": "En E − 511 keV."
+    },
+    {
+     "p": "¿Qué proceso domina con Z bajo?",
+     "r": "El efecto Auger."
+    },
+    {
+     "p": "¿Cómo son los espectros Auger?",
+     "r": "Discretos."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2026-161": "interaccion-01",
+  "2013-130": "interaccion-01",
+  "2019-135": "interaccion-01",
+  "2018-123": "interaccion-01",
+  "2023-165": "interaccion-01",
+  "2012-155": "interaccion-01",
+  "2022-090": "interaccion-01",
+  "2012-162": "interaccion-01",
+  "2026-108": "interaccion-01",
+  "2019-132": "interaccion-01",
+  "2014-175": "interaccion-01",
+  "2012-121": "interaccion-01",
+  "2010-146": "interaccion-02",
+  "2021-142": "interaccion-02",
+  "2026-149": "interaccion-02",
+  "2012-136": "interaccion-02",
+  "2025-088": "interaccion-02",
+  "2013-128": "interaccion-02",
+  "2015-142": "interaccion-02",
+  "2018-117": "interaccion-02",
+  "2014-138": "interaccion-02",
+  "2012-140": "interaccion-02",
+  "2020-086": "interaccion-02",
+  "2014-166": "interaccion-02",
+  "2019-214": "interaccion-02",
+  "2020-153": "interaccion-02",
+  "2014-142": "interaccion-03",
+  "2018-130": "interaccion-03",
+  "2026-156": "interaccion-03",
+  "2012-143": "interaccion-03",
+  "2020-122": "interaccion-03",
+  "2010-201": "interaccion-03",
+  "2010-160": "interaccion-03",
+  "2011-184": "interaccion-03",
+  "2015-123": "interaccion-03",
+  "2023-207": "interaccion-03",
+  "2021-145": "interaccion-03",
+  "2023-164": "interaccion-03",
+  "2022-164": "interaccion-04",
+  "2011-171": "interaccion-04",
+  "2026-150": "interaccion-04",
+  "2010-193": "interaccion-04",
+  "2021-148": "interaccion-04",
+  "2012-118": "interaccion-04",
+  "2014-203": "interaccion-04",
+  "2010-142": "interaccion-05",
+  "2010-207": "interaccion-05",
+  "2012-153": "interaccion-05",
+  "2023-168": "interaccion-05",
+  "2011-187": "interaccion-05",
+  "2021-115": "interaccion-05",
+  "2019-184": "interaccion-05",
+  "2015-116": "interaccion-05",
+  "2015-167": "interaccion-05",
+  "2022-162": "interaccion-05",
+  "2019-175": "interaccion-05",
+  "2025-208": "interaccion-05",
+  "2025-168": "interaccion-05",
+  "2013-230": "interaccion-05",
+  "2021-140": "interaccion-05",
+  "2024-165": "interaccion-05",
+  "2019-174": "interaccion-05",
+  "2020-127": "interaccion-05",
+  "2015-141": "interaccion-05",
+  "2018-126": "interaccion-05",
+  "2019-147": "interaccion-05",
+  "2024-161": "interaccion-05",
+  "2026-155": "interaccion-05",
+  "2021-183": "interaccion-05",
+  "2026-166": "interaccion-05",
+  "2021-147": "interaccion-05",
+  "2011-180": "interaccion-06",
+  "2015-183": "interaccion-06",
+  "2015-150": "interaccion-06",
+  "2026-160": "interaccion-06",
+  "2018-119": "interaccion-06",
+  "2018-121": "interaccion-06",
+  "2019-145": "interaccion-06",
+  "2024-163": "interaccion-06",
+  "2023-166": "interaccion-06",
+  "2019-131": "interaccion-06",
+  "2018-132": "interaccion-06",
+  "2012-156": "interaccion-06",
+  "2026-152": "interaccion-06",
+  "2019-148": "interaccion-06",
+  "2011-186": "interaccion-06",
+  "2015-128": "interaccion-06",
+  "2024-205": "interaccion-06",
+  "2018-131": "interaccion-06",
+  "2026-200": "interaccion-06",
+  "2026-154": "interaccion-07",
+  "2024-159": "interaccion-07",
+  "2018-122": "interaccion-07",
+  "2024-164": "interaccion-07",
+  "2010-187": "interaccion-07",
+  "2014-167": "interaccion-07",
+  "2022-167": "interaccion-07",
+  "2020-182": "interaccion-07",
+  "2026-153": "interaccion-07",
+  "2026-162": "interaccion-07",
+  "2026-151": "interaccion-07",
+  "2021-138": "interaccion-07",
+  "2010-164": "interaccion-07",
+  "2026-158": "interaccion-07",
+  "2010-198": "interaccion-07",
+  "2010-177": "interaccion-07",
+  "2021-143": "interaccion-07",
+  "2022-165": "interaccion-07",
+  "2018-128": "interaccion-07",
+  "2020-180": "interaccion-07",
+  "2024-152": "interaccion-07",
+  "2020-134": "interaccion-08",
+  "2021-137": "interaccion-08",
+  "2025-174": "interaccion-08",
+  "2018-120": "interaccion-08",
+  "2013-166": "interaccion-08",
+  "2019-151": "interaccion-08",
+  "2020-131": "interaccion-08",
+  "2024-166": "interaccion-08",
+  "2024-162": "interaccion-08",
+  "2023-208": "interaccion-08",
+  "2026-159": "interaccion-08",
+  "2025-167": "interaccion-08",
+  "2012-127": "interaccion-08",
+  "2013-149": "interaccion-08",
+  "2025-133": "interaccion-08",
+  "2018-129": "interaccion-08",
+  "2015-147": "interaccion-08",
+  "2026-022": "interaccion-09",
+  "2014-137": "interaccion-09",
+  "2024-160": "interaccion-09",
+  "2025-166": "interaccion-09",
+  "2020-101": "interaccion-09",
+  "2023-167": "interaccion-09",
+  "2018-125": "interaccion-09",
+  "2010-172": "interaccion-09",
+  "2013-162": "interaccion-09",
+  "2021-113": "interaccion-09",
+  "2015-119": "interaccion-09",
+  "2013-169": "interaccion-09",
+  "2025-169": "interaccion-09",
+  "2025-149": "interaccion-09",
+  "2010-148": "interaccion-09",
+  "2023-170": "interaccion-09",
+  "2026-139": "interaccion-09",
+  "2023-169": "interaccion-10",
+  "2026-130": "interaccion-10",
+  "2010-197": "interaccion-10",
+  "2024-144": "interaccion-10",
+  "2025-170": "interaccion-10",
+  "2019-139": "interaccion-10",
+  "2018-191": "interaccion-10",
+  "2013-159": "interaccion-10",
+  "2010-184": "interaccion-10",
+  "2024-051": "interaccion-10",
+  "2011-178": "interaccion-11",
+  "2018-142": "interaccion-11",
+  "2021-139": "interaccion-11",
+  "2023-100": "interaccion-11",
+  "2011-205": "interaccion-11"
+ }
+}

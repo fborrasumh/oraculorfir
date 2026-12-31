@@ -1,0 +1,177 @@
+{
+ "asig": "proteccion",
+ "temas": [
+  {
+   "id": "proteccion-01",
+   "nombre": "Blindajes y capas hemirreductoras",
+   "resumen": "Cálculo de espesores y elección del material según la radiación.",
+   "hechos": [
+    {
+     "texto": "TVL = 3,32·HVL; al revés, HVL ≈ 0,3·TVL.",
+     "preguntas": [
+      "2012-260",
+      "2021-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos capas hemirreductoras y una decimorreductora dejan pasar 1/4 × 1/10 = 2,5 %.",
+     "preguntas": [
+      "2022-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si 5 cm reducen el 90 %, 10 cm reducen el 99 %.",
+     "preguntas": [
+      "2025-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espesor con fuente puntual: se calcula el flujo sin blindaje, A/(4πr²), y después la atenuación e^(−μx).",
+     "preguntas": [
+      "2013-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neutrones térmicos se blindan con parafina, boro o litio.",
+     "preguntas": [
+      "2021-141",
+      "2021-136"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Material según la radiación",
+     "puntos": [
+      "Alfa: basta una hoja de papel. Beta: plástico o aluminio. Gamma: plomo u hormigón.",
+      "Neutrones rápidos: primero un material con hidrógeno que los frene y después boro o cadmio que los capture."
+     ]
+    },
+    {
+     "titulo": "Tres reglas de protección",
+     "puntos": [
+      "Reducir el tiempo, aumentar la distancia e interponer blindaje.",
+      "La captura de neutrones en hidrógeno emite un gamma de 2,2 MeV, que también hay que blindar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas HVL son una TVL?",
+     "r": "3,32."
+    },
+    {
+     "p": "¿Con qué se blindan neutrones térmicos?",
+     "r": "Con parafina, boro o litio."
+    },
+    {
+     "p": "¿Qué reducen dos TVL?",
+     "r": "El 99 %."
+    },
+    {
+     "p": "¿Con qué se blindan las betas?",
+     "r": "Con plástico o aluminio."
+    },
+    {
+     "p": "¿Cuáles son las tres reglas de protección?",
+     "r": "Tiempo, distancia y blindaje."
+    }
+   ]
+  },
+  {
+   "id": "proteccion-02",
+   "nombre": "Exposición natural y riesgo radiológico",
+   "resumen": "Radiactividad ambiental, concepto de radiación ionizante e incorporación de radionucleidos.",
+   "hechos": [
+    {
+     "texto": "El radón es una fuente natural importante de exposición por inhalación.",
+     "preguntas": [
+      "2023-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁴⁰K es un isótopo natural que contribuye a la exposición ambiental.",
+     "preguntas": [
+      "2011-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁹⁰Sr se comporta como el calcio: se fija en el hueso.",
+     "preguntas": [
+      "2018-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una radiación electromagnética es ionizante si su longitud de onda es de 100 nm o menos.",
+     "preguntas": [
+      "2025-172"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos de contexto",
+     "puntos": [
+      "El radón-222 procede de la cadena del uranio-238 y se acumula en sótanos poco ventilados.",
+      "El ⁴⁰K está dentro del cuerpo, en el músculo."
+     ]
+    },
+    {
+     "titulo": "Equivalencias",
+     "puntos": [
+      "100 nm corresponden a unos 12,4 eV por fotón.",
+      "El yodo-131 va a la glándula tiroides y el cesio-137 se reparte por el músculo, como el potasio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué gas natural expone por inhalación?",
+     "r": "El radón."
+    },
+    {
+     "p": "¿A qué elemento imita el ⁹⁰Sr?",
+     "r": "Al calcio."
+    },
+    {
+     "p": "¿A partir de qué longitud de onda es ionizante?",
+     "r": "100 nm o menos."
+    },
+    {
+     "p": "¿De qué cadena viene el radón-222?",
+     "r": "De la del uranio-238."
+    },
+    {
+     "p": "¿Dónde se fija el yodo-131?",
+     "r": "En la tiroides."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2012-260": "proteccion-01",
+  "2021-144": "proteccion-01",
+  "2022-168": "proteccion-01",
+  "2025-137": "proteccion-01",
+  "2013-158": "proteccion-01",
+  "2021-141": "proteccion-01",
+  "2021-136": "proteccion-01",
+  "2023-146": "proteccion-02",
+  "2011-181": "proteccion-02",
+  "2018-141": "proteccion-02",
+  "2025-172": "proteccion-02"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "asig": "medicina_nuclear",
+ "temas": [
+  {
+   "id": "medicina_nuclear-01",
+   "nombre": "Radionucleidos de diagnóstico, PET y generadores",
+   "resumen": "Qué isótopo se usa, por qué emisión y cómo se produce o se eluye.",
+   "hechos": [
+    {
+     "texto": "El ¹⁸F emite β⁺ y es el isótopo de la fludesoxiglucosa (FDG).",
+     "preguntas": [
+      "2023-144",
+      "2025-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un isótopo para PET debe emitir β⁺ y tener vida de minutos.",
+     "preguntas": [
+      "2022-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rango del positrón en la materia empeora la resolución espacial de la PET.",
+     "preguntas": [
+      "2014-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un emisor β⁺ como el ¹³N da en el detector un pico a 511 keV.",
+     "preguntas": [
+      "2013-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para imagen convencional interesa una energía cercana a 150 keV.",
+     "preguntas": [
+      "2026-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Producción en ciclotrón: A = A_sat·(1 − e^(−λt)). Tras dos semividas se alcanza el 0,75 de la saturación.",
+     "preguntas": [
+      "2014-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Generador ⁹⁹Mo/⁹⁹ᵐTc: la actividad máxima vuelve unas 23 h después de la elución, casi 4 semividas del hijo.",
+     "preguntas": [
+      "2014-165",
+      "2015-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "PET",
+     "puntos": [
+      "La PET detecta en coincidencia los dos fotones de aniquilación, que salen casi opuestos.",
+      "También empeoran la imagen la falta de colinealidad, la dispersión y las coincidencias aleatorias."
+     ]
+    },
+    {
+     "titulo": "Tecnecio",
+     "puntos": [
+      "El ⁹⁹ᵐTc emite un fotón de 140 keV y tiene una semivida de 6 h.",
+      "El ⁹⁹Mo tiene una semivida de 66 h: hay equilibrio transitorio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué emite el ¹⁸F?",
+     "r": "Positrones (β⁺)."
+    },
+    {
+     "p": "¿Qué energía tienen los fotones de la PET?",
+     "r": "511 keV."
+    },
+    {
+     "p": "¿Qué energía emite el ⁹⁹ᵐTc?",
+     "r": "140 keV."
+    },
+    {
+     "p": "¿Cuándo se vuelve a eluir con actividad máxima?",
+     "r": "Unas 23 h después."
+    },
+    {
+     "p": "¿Qué limita la resolución de la PET?",
+     "r": "El rango del positrón, entre otros factores."
+    }
+   ]
+  },
+  {
+   "id": "medicina_nuclear-02",
+   "nombre": "Actividad administrada y semivida efectiva",
+   "resumen": "Decaimiento físico y eliminación biológica. Son problemas de exponenciales.",
+   "hechos": [
+    {
+     "texto": "Semivida efectiva: 1/T_ef = 1/T_f + 1/T_b.",
+     "preguntas": [
+      "2014-179",
+      "2020-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con T_f = 6 h y T_b = 2 h, la efectiva es 1,5 h. Pasar de 10 a 1,25 mCi son 3 semividas: 4,5 h.",
+     "preguntas": [
+      "2012-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Volumen que se debe extraer = actividad pedida / concentración corregida por el decaimiento.",
+     "preguntas": [
+      "2012-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa a partir de la actividad: m = A·M·T/(ln 2·N_A). Para 1 GBq de tecnecio salen 5,1 ng.",
+     "preguntas": [
+      "2022-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos muestras igualan su actividad cuando t = ln(A₁/A₂)/(λ₁ − λ₂). En el ejemplo, 5,5 h.",
+     "preguntas": [
+      "2023-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas",
+     "puntos": [
+      "La semivida efectiva es siempre menor que la física y que la biológica.",
+      "Si una de las dos es muy larga, la efectiva casi coincide con la otra."
+     ]
+    },
+    {
+     "titulo": "Cálculo rápido",
+     "puntos": [
+      "Tras n semividas queda 1/2ⁿ de la actividad.",
+      "Vida media = semivida/ln 2 = 1,44 semividas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se calcula la semivida efectiva?",
+     "r": "Sumando los inversos de la física y la biológica."
+    },
+    {
+     "p": "¿Cuál es la efectiva con 6 h y 2 h?",
+     "r": "1,5 h."
+    },
+    {
+     "p": "¿Puede la efectiva superar a la física?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué relación hay entre vida media y semivida?",
+     "r": "Vida media = 1,44 semividas."
+    },
+    {
+     "p": "¿Qué fracción queda tras 3 semividas?",
+     "r": "Un octavo, 1/2³."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2023-144": "medicina_nuclear-01",
+  "2025-207": "medicina_nuclear-01",
+  "2022-176": "medicina_nuclear-01",
+  "2014-144": "medicina_nuclear-01",
+  "2013-161": "medicina_nuclear-01",
+  "2026-137": "medicina_nuclear-01",
+  "2014-164": "medicina_nuclear-01",
+  "2014-165": "medicina_nuclear-01",
+  "2015-153": "medicina_nuclear-01",
+  "2014-179": "medicina_nuclear-02",
+  "2020-095": "medicina_nuclear-02",
+  "2012-142": "medicina_nuclear-02",
+  "2012-157": "medicina_nuclear-02",
+  "2022-141": "medicina_nuclear-02",
+  "2023-149": "medicina_nuclear-02"
+ }
+}

@@ -1,0 +1,9 @@
+@radioterapia-01|Equipo o fuente|Principio|Cálculo o rasgo
+a1=¹²⁵I permanente; a2=¹⁹²Ir temporal; a3=Van de Graaff; a4=Acelerador lineal; a5=Ciclotrón
+b1=Semivida de 59,4 días; b2=Semivida de 74 días; b3=Campo electrostático; b4=Radiofrecuencia; b5=Campo magnético fijo
+c1=D = 1,44·T·D₀; c2=Tiempo por 2ⁿ; c3=Campo eléctrico alterno
+a1>b1 tiene una 4; a2>b2 tiene una 4; a3>b3 solo usa 3; a4>b4 acelera con 6; a5>b5 curva con 7
+b1>c1 entra en 1; b2>c2 alarga el 2; b5>c3 se combina con 7
+T Fuentes de braquiterapia|Semivida|Implante
+r ¹²⁵I|59,4 días|Permanente|4,5
+r ¹⁹²Ir|74 días|Temporal|4,5
