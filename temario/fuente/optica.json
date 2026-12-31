@@ -1,0 +1,2269 @@
+{
+ "asig": "optica",
+ "temas": [
+  {
+   "id": "optica-01",
+   "nombre": "Lentes delgadas: potencia y formación de imágenes",
+   "resumen": "Fórmula del constructor, posición y tamaño de la imagen, lentes en contacto.",
+   "hechos": [
+    {
+     "texto": "Fórmula del constructor: 1/f' = (n − 1)·(1/r₁ − 1/r₂). La potencia en dioptrías es 1/f', con f' en metros.",
+     "preguntas": [
+      "2012-073",
+      "2011-080",
+      "2015-055",
+      "2011-090",
+      "2015-051",
+      "2021-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En agua, la focal aumenta: f' = f'_aire·(n − 1)/(n/n_agua − 1). Con n = 1,5 pasa de 10 a 39 cm.",
+     "preguntas": [
+      "2012-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Posición de la imagen con distancias reales: 1/s + 1/s' = 1/f. Aumento: −s'/s.",
+     "preguntas": [
+      "2015-058",
+      "2010-080",
+      "2019-059",
+      "2021-068",
+      "2010-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con el objeto en 2f, la imagen real es invertida y de igual tamaño.",
+     "preguntas": [
+      "2012-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lente convergente con objeto dentro de la focal: imagen virtual, derecha y mayor.",
+     "preguntas": [
+      "2022-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lente divergente: siempre virtual, derecha y menor.",
+     "preguntas": [
+      "2025-070",
+      "2010-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distancia mínima entre objeto e imagen reales: 4f.",
+     "preguntas": [
+      "2024-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lentes en contacto: se suman las potencias. Separadas: P = P₁ + P₂ − d·P₁·P₂.",
+     "preguntas": [
+      "2012-076",
+      "2018-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Doblete acromático de dos lentes iguales separadas: d es la media armónica de las focales a los dos colores.",
+     "preguntas": [
+      "2025-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un objeto muy lejano forma su imagen en el foco, de tamaño f'·ángulo. El Sol con 1 dioptría: 9,3 mm.",
+     "preguntas": [
+      "2011-073",
+      "2019-049"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Convenio DIN",
+     "puntos": [
+      "Distancias a la izquierda de la lente, negativas. 1/s' − 1/s = 1/f'."
+     ]
+    },
+    {
+     "titulo": "Reglas rápidas",
+     "puntos": [
+      "Una lente más gruesa en el centro converge en aire; más gruesa en el borde, diverge.",
+      "Una imagen real siempre está invertida respecto al objeto en una sola lente."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la fórmula del constructor?",
+     "r": "1/f' = (n − 1)·(1/r₁ − 1/r₂)."
+    },
+    {
+     "p": "¿Qué imagen da una lente divergente?",
+     "r": "Virtual, derecha y menor."
+    },
+    {
+     "p": "¿Dónde se pone el objeto para que el aumento sea −1?",
+     "r": "En 2f."
+    },
+    {
+     "p": "¿Qué distancia mínima separa objeto e imagen reales?",
+     "r": "4f."
+    },
+    {
+     "p": "¿Cómo se combinan lentes en contacto?",
+     "r": "Se suman sus potencias."
+    }
+   ]
+  },
+  {
+   "id": "optica-02",
+   "nombre": "Espejos esféricos",
+   "resumen": "Posición y tipo de imagen en espejos cóncavos y convexos.",
+   "hechos": [
+    {
+     "texto": "Focal: f = r/2. Con r = 6 cm, 3 cm.",
+     "preguntas": [
+      "2014-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "1/s + 1/s' = 1/f. Con s = 12 cm y f = 3 cm, la imagen está a 4 cm.",
+     "preguntas": [
+      "2018-047",
+      "2014-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tamaño: y'/y = −s'/s. Con r = 25 cm, 2 cm de objeto a 20 cm dan 3,33 cm.",
+     "preguntas": [
+      "2011-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cóncavo con el objeto en 2f: imagen real, invertida e igual.",
+     "preguntas": [
+      "2013-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una imagen real de un objeto real está invertida.",
+     "preguntas": [
+      "2023-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cóncavo con el objeto entre el foco y el espejo: imagen virtual y derecha.",
+     "preguntas": [
+      "2011-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Convexo: imagen siempre virtual, derecha y menor. Con r = 10 cm, 2 cm de objeto a 10 cm dan 0,67 cm.",
+     "preguntas": [
+      "2012-084",
+      "2011-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Signos con distancias reales",
+     "puntos": [
+      "Cóncavo: f positiva. Convexo: f negativa. s' negativa significa imagen detrás del espejo."
+     ]
+    },
+    {
+     "titulo": "Usos",
+     "puntos": [
+      "Retrovisor: convexo, porque amplía el campo. Espejo de afeitar: cóncavo, con la cara dentro de la focal.",
+      "Un espejo no tiene aberración cromática."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale la focal de un espejo esférico?",
+     "r": "r/2."
+    },
+    {
+     "p": "¿Qué imagen da un espejo convexo?",
+     "r": "Virtual, derecha y menor."
+    },
+    {
+     "p": "¿Cuándo da un cóncavo imagen virtual?",
+     "r": "Con el objeto entre el foco y el espejo."
+    },
+    {
+     "p": "¿Qué espejo lleva un retrovisor?",
+     "r": "Convexo."
+    },
+    {
+     "p": "¿Qué aberración no tiene un espejo?",
+     "r": "La cromática."
+    }
+   ]
+  },
+  {
+   "id": "optica-03",
+   "nombre": "Ojo, instrumentos ópticos y aberraciones",
+   "resumen": "Corrección visual, microscopio, telescopio, poder de resolución y defectos de los sistemas.",
+   "hechos": [
+    {
+     "texto": "Miopía: lente divergente con potencia −1/(punto lejano). Con 50 cm, −2 dioptrías.",
+     "preguntas": [
+      "2015-054",
+      "2018-052",
+      "2011-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipermetropía: lente convergente. El ojo hipermétrope tiene poca convergencia, no exceso.",
+     "preguntas": [
+      "2019-050",
+      "2024-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las potencias de gafas y ojo se suman: cristalino = 1/s + 1/s' − gafas.",
+     "preguntas": [
+      "2013-052",
+      "2011-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Córnea: P = (n − 1)/r. Con 42,5 dioptrías, r = 8 mm.",
+     "preguntas": [
+      "2010-090",
+      "2012-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resolución de Rayleigh: θ = 1,22·λ/D. Pupila de 4 mm y 660 nm: 2·10⁻⁴ rad.",
+     "preguntas": [
+      "2018-058",
+      "2011-075",
+      "2019-054",
+      "2012-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El poder separador no es el ángulo mínimo, sino su inverso.",
+     "preguntas": [
+      "2014-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anteojo de Kepler es afocal.",
+     "preguntas": [
+      "2011-088",
+      "2013-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Microscopio: aumento lateral del objetivo por aumento angular del ocular.",
+     "preguntas": [
+      "2014-058",
+      "2020-140",
+      "2013-042",
+      "2015-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aberración cromática se debe a que n depende de la longitud de onda. Las aberraciones monocromáticas no se dividen en axial y lateral.",
+     "preguntas": [
+      "2013-051",
+      "2012-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aplanático: sin aberración esférica ni coma. Estigmático: cada punto objeto da un solo punto imagen.",
+     "preguntas": [
+      "2022-074",
+      "2020-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con una sola lente, la pupila de entrada coincide con la de salida y con el diafragma.",
+     "preguntas": [
+      "2018-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ángulo de visión de un objeto: tamaño de la imagen en la retina entre el diámetro del ojo.",
+     "preguntas": [
+      "2011-072"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aumentos",
+     "puntos": [
+      "Telescopio: |M| = f_objetivo/f_ocular, y su longitud es la suma de las focales.",
+      "Lupa: M = 25 cm/f."
+     ]
+    },
+    {
+     "titulo": "Colores",
+     "puntos": [
+      "Un objeto que absorbe todo el visible se ve negro.",
+      "El ojo normal enfoca desde unos 25 cm hasta el infinito."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué lente corrige la miopía?",
+     "r": "La divergente."
+    },
+    {
+     "p": "¿Cuál es el criterio de Rayleigh?",
+     "r": "θ = 1,22·λ/D."
+    },
+    {
+     "p": "¿Cuál es el aumento de un telescopio?",
+     "r": "f_objetivo/f_ocular."
+    },
+    {
+     "p": "¿Qué es un sistema afocal?",
+     "r": "El que da rayos paralelos a la salida si entran paralelos."
+    },
+    {
+     "p": "¿Qué causa la aberración cromática?",
+     "r": "Que n depende de la longitud de onda."
+    },
+    {
+     "p": "¿Qué defectos no tiene un sistema aplanático?",
+     "r": "Aberración esférica ni coma."
+    }
+   ]
+  },
+  {
+   "id": "optica-04",
+   "nombre": "Refracción, reflexión total y principio de Fermat",
+   "resumen": "Ley de Snell, ángulo límite, profundidad aparente y camino óptico.",
+   "hechos": [
+    {
+     "texto": "n₁·sen θ₁ = n₂·sen θ₂. La frecuencia no cambia; la velocidad y la longitud de onda, sí.",
+     "preguntas": [
+      "2026-074",
+      "2019-047",
+      "2010-024",
+      "2025-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay reflexión total si n₁ > n₂ y el ángulo supera al crítico: sen θ_c = n₂/n₁.",
+     "preguntas": [
+      "2010-081",
+      "2022-067",
+      "2013-054",
+      "2026-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Círculo de luz en la superficie del agua: r = h·tg θ_c. Con 3 m de profundidad, 3,42 m.",
+     "preguntas": [
+      "2015-059",
+      "2013-053",
+      "2023-074",
+      "2014-054",
+      "2011-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Profundidad aparente: h/n. Un pez a 1 m se ve a 0,75 m.",
+     "preguntas": [
+      "2014-050",
+      "2011-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad en un medio: v = c/√(ε_r·μ_r).",
+     "preguntas": [
+      "2010-145",
+      "2022-072",
+      "2012-070",
+      "2019-057",
+      "2013-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fermat: el camino óptico es estacionario. Los rayos se curvan hacia donde la luz va más despacio.",
+     "preguntas": [
+      "2023-068",
+      "2025-068",
+      "2025-069",
+      "2011-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Camino óptico = ∫n·ds.",
+     "preguntas": [
+      "2014-057",
+      "2023-071",
+      "2010-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Teorema de Malus-Dupin: las superficies de onda son normales a los rayos.",
+     "preguntas": [
+      "2021-067",
+      "2026-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Arco iris primario: dos refracciones y una reflexión. Se debe a que n depende de la frecuencia.",
+     "preguntas": [
+      "2018-056",
+      "2020-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espejismo de la carretera se debe a la refracción en aire con distinta temperatura.",
+     "preguntas": [
+      "2019-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ultrasonidos: sen θ₂/sen θ₁ = v₂/v₁. De tejido blando a grasa, de 20° a 18,9°.",
+     "preguntas": [
+      "2023-032",
+      "2014-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos rayos de distinto n se separan al cruzar una lámina.",
+     "preguntas": [
+      "2023-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Experimento de Fizeau: el agua en movimiento arrastra parte de la luz, V·(1 − 1/n²).",
+     "preguntas": [
+      "2023-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "n = c/v: disminuye al aumentar v. Si n₂ = 2n₁, la velocidad baja a la mitad. La longitud de onda en el medio es λ₀/n.",
+     "preguntas": [
+      "2021-064",
+      "2026-079",
+      "2014-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al pasar de aire a un medio con n > 1 siempre hay refracción.",
+     "preguntas": [
+      "2014-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con reflexión total desde 30°, n = 2,0. En un bloque con caras perpendiculares hace falta n = √2.",
+     "preguntas": [
+      "2020-148",
+      "2015-061",
+      "2023-069",
+      "2011-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En capas paralelas, n·sen θ se conserva: la capa intermedia no cambia el ángulo final.",
+     "preguntas": [
+      "2025-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prisma: la desviación mínima ocurre cuando el rayo interior es perpendicular al plano bisector. n = sen[(A + δ)/2]/sen(A/2).",
+     "preguntas": [
+      "2021-066",
+      "2022-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En dispersión normal, el prisma desvía más el azul.",
+     "preguntas": [
+      "2012-075"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ángulos críticos",
+     "puntos": [
+      "Vidrio-aire (1,5): 41,8°. Agua-aire (1,33): 48,8°."
+     ]
+    },
+    {
+     "titulo": "Dispersión normal",
+     "puntos": [
+      "El azul se refracta más que el rojo, porque su índice es mayor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué no cambia al pasar de un medio a otro?",
+     "r": "La frecuencia."
+    },
+    {
+     "p": "¿Cuándo hay reflexión total?",
+     "r": "Al pasar a un medio de menor índice con ángulo mayor que el crítico."
+    },
+    {
+     "p": "¿Cuánto vale la profundidad aparente en agua?",
+     "r": "h/1,33, tres cuartos de la real."
+    },
+    {
+     "p": "¿Qué dice Fermat?",
+     "r": "El camino óptico es estacionario."
+    },
+    {
+     "p": "¿Qué procesos forman el arco iris primario?",
+     "r": "Dos refracciones y una reflexión."
+    },
+    {
+     "p": "¿Hacia dónde se curva un rayo?",
+     "r": "Hacia donde la luz va más despacio."
+    }
+   ]
+  },
+  {
+   "id": "optica-05",
+   "nombre": "Fibra óptica y atenuación",
+   "resumen": "Apertura numérica, pérdidas en decibelios y absorción exponencial.",
+   "hechos": [
+    {
+     "texto": "Apertura numérica: sen θ = √(n₁² − n₂²). Con 0,2, el ángulo máximo es 11,54°.",
+     "preguntas": [
+      "2022-065",
+      "2011-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ángulo crítico en la fibra: sen θ_c = n₂/n₁.",
+     "preguntas": [
+      "2010-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pérdidas: P = P₀·10^(−αL/10), con α en dB/km. 0,22 dB dejan pasar el 95 %.",
+     "preguntas": [
+      "2024-074",
+      "2012-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En decibelios se suman ganancias y pérdidas: −20 dB + 23 dB duplican la potencia.",
+     "preguntas": [
+      "2026-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rayo oblicuo recorre L/cos θ dentro del núcleo; por eso llega más tarde.",
+     "preguntas": [
+      "2015-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un extremo de fibra con n = 1,5 refleja el 4 %.",
+     "preguntas": [
+      "2018-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coeficiente de absorción: I = I₀·e^(−αx). Semiespesor = ln 2/α.",
+     "preguntas": [
+      "2023-026",
+      "2011-058",
+      "2022-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ultrasonidos: atenuación en dB = coeficiente × distancia × frecuencia. Grasa: 0,6 × 3 × 3 = 5,4 dB.",
+     "preguntas": [
+      "2010-009",
+      "2010-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad óptica: d = log₁₀(I₀/I). Un filtro neutro atenúa todas las longitudes de onda por igual.",
+     "preguntas": [
+      "2010-078",
+      "2024-073",
+      "2024-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ancho de banda: Δν = c·Δλ/λ². Un LED de 850 nm con 40 nm, 16,6 THz.",
+     "preguntas": [
+      "2014-062",
+      "2022-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una guía de luz de sección variable transmite toda la luz solo si el área de su sección se mantiene constante.",
+     "preguntas": [
+      "2025-179"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Decibelios",
+     "puntos": [
+      "3 dB es un factor 2; 10 dB, un factor 10; 20 dB, un factor 100."
+     ]
+    },
+    {
+     "titulo": "Tipos de fibra",
+     "puntos": [
+      "Monomodo: núcleo estrecho, sin dispersión entre modos. Multimodo: más dispersión.",
+      "La atenuación de las fibras de sílice es mínima cerca de 1550 nm."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la apertura numérica?",
+     "r": "√(n₁² − n₂²), el seno del ángulo máximo de entrada."
+    },
+    {
+     "p": "¿Qué fracción pasa con 10 dB de pérdida?",
+     "r": "Una décima parte."
+    },
+    {
+     "p": "¿Qué factor son 3 dB?",
+     "r": "2."
+    },
+    {
+     "p": "¿Qué es la densidad óptica?",
+     "r": "log₁₀(I₀/I)."
+    },
+    {
+     "p": "¿Cómo se pasa de Δλ a Δν?",
+     "r": "Δν = c·Δλ/λ²."
+    }
+   ]
+  },
+  {
+   "id": "optica-06",
+   "nombre": "Interferencias y coherencia",
+   "resumen": "Doble rendija, Michelson, anillos de Newton y coherencia temporal.",
+   "hechos": [
+    {
+     "texto": "Interfranja: λ·D/d. La luz roja separa más los máximos que la azul.",
+     "preguntas": [
+      "2024-069",
+      "2025-073",
+      "2010-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Máximos: d·sen θ = m·λ. Con la posición de una franja se halla λ.",
+     "preguntas": [
+      "2010-079",
+      "2011-074",
+      "2012-068",
+      "2012-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con neutrones o electrones se usa la λ de De Broglie en la misma fórmula.",
+     "preguntas": [
+      "2021-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos focos puntuales forman franjas en forma de hipérbolas.",
+     "preguntas": [
+      "2013-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Intensidad: I ∝ cos²(π·d·sen θ/λ), modulada por la difracción de cada rendija.",
+     "preguntas": [
+      "2021-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Michelson: mover un espejo Δx desplaza N = 2Δx/λ franjas.",
+     "preguntas": [
+      "2019-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anillos de Newton oscuros: r² = m·λ·R/n. Al meter un líquido, el índice es (r₁/r₂)².",
+     "preguntas": [
+      "2018-059",
+      "2014-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuente con ancho espectral finito: menor coherencia temporal y envolvente más estrecha.",
+     "preguntas": [
+      "2026-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La duración mínima de un pulso es del orden de 1/Δν. Con 100 GHz, 10⁻¹¹ s.",
+     "preguntas": [
+      "2011-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amplitud de dos ondas: A² = A₁² + A₂² + 2A₁A₂·cos δ. Si aparece A₁A₂ sin el 2, δ = 60°.",
+     "preguntas": [
+      "2012-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Película de jabón en aire: máximo si 2ne = λ/2 y negro si 2ne = λ. Con aceite sobre agua ocurre lo mismo que en aire, un solo desfase de π.",
+     "preguntas": [
+      "2023-076",
+      "2018-048",
+      "2011-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Capa antirreflejante: espesor λ/(4n). Con n = 1,38 y 550 nm, 99,6 nm.",
+     "preguntas": [
+      "2011-091"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coherencia",
+     "puntos": [
+      "Longitud de coherencia: λ²/Δλ."
+     ]
+    },
+    {
+     "titulo": "Condiciones",
+     "puntos": [
+      "Se interfieren bien ondas coherentes, de amplitud parecida y con igual polarización.",
+      "Una reflexión en un medio de mayor índice añade un desfase de π."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale la interfranja?",
+     "r": "λ·D/d."
+    },
+    {
+     "p": "¿Cuántas franjas pasan al mover un espejo de Michelson?",
+     "r": "2Δx/λ."
+    },
+    {
+     "p": "¿Qué condición da un máximo?",
+     "r": "d·sen θ = m·λ."
+    },
+    {
+     "p": "¿Qué es la longitud de coherencia?",
+     "r": "λ²/Δλ."
+    },
+    {
+     "p": "¿Qué separa más las franjas, el rojo o el azul?",
+     "r": "El rojo."
+    }
+   ]
+  },
+  {
+   "id": "optica-07",
+   "nombre": "Difracción y redes",
+   "resumen": "Rendija, redes, resolución y ley de Bragg.",
+   "hechos": [
+    {
+     "texto": "Rendija: el máximo central mide 2λD/a. Con 500 nm, 0,2 mm y 2,5 m: 1,25 cm.",
+     "preguntas": [
+      "2019-053",
+      "2015-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diferencia de fase entre los extremos de la rendija: 2π·a·sen θ/λ.",
+     "preguntas": [
+      "2020-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fraunhofer exige ver el patrón lejos de la abertura, con rayos paralelos. No exige abertura circular.",
+     "preguntas": [
+      "2013-046",
+      "2024-068",
+      "2022-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Red: d·sen θ = m·λ. Con 12 000 líneas/cm y 589 nm, 44,98°.",
+     "preguntas": [
+      "2014-056",
+      "2022-073",
+      "2024-072",
+      "2020-146",
+      "2015-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Poder de resolución: λ/Δλ = m·N. Hidrógeno y deuterio en orden 2: 1824 rendijas.",
+     "preguntas": [
+      "2010-093",
+      "2010-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Semianchura angular de un máximo: λ/(N·d·cos θ).",
+     "preguntas": [
+      "2018-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bragg: 2d·sen θ = λ. La máxima longitud de onda que se difracta es 2d.",
+     "preguntas": [
+      "2023-122",
+      "2019-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con más longitud de onda, los picos de difracción se separan más: Cu frente a Mo.",
+     "preguntas": [
+      "2019-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al alejar la fuente del colimador, la penumbra geométrica disminuye.",
+     "preguntas": [
+      "2026-073"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mínimos de la rendija",
+     "puntos": [
+      "a·sen θ = m·λ, con m distinto de 0."
+     ]
+    },
+    {
+     "titulo": "Difracción en abertura circular",
+     "puntos": [
+      "El primer anillo oscuro está en sen θ = 1,22·λ/D.",
+      "Los rayos X se difractan en cristales porque su λ es parecida a la distancia entre planos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto mide el máximo central de una rendija?",
+     "r": "2λD/a."
+    },
+    {
+     "p": "¿Qué poder de resolución tiene una red?",
+     "r": "m·N."
+    },
+    {
+     "p": "¿Cuál es la ley de Bragg?",
+     "r": "2d·sen θ = m·λ."
+    },
+    {
+     "p": "¿Cuál es la mayor λ que difracta una red cristalina?",
+     "r": "2d."
+    },
+    {
+     "p": "¿Dónde se observa Fraunhofer?",
+     "r": "Lejos de la abertura."
+    }
+   ]
+  },
+  {
+   "id": "optica-08",
+   "nombre": "Polarización",
+   "resumen": "Ley de Malus, Brewster, representaciones y efectos que rotan la polarización.",
+   "hechos": [
+    {
+     "texto": "Malus: I = I₀·cos²φ.",
+     "preguntas": [
+      "2019-051",
+      "2012-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un polarizador deja pasar la mitad de la luz natural.",
+     "preguntas": [
+      "2013-041",
+      "2014-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cadenas de polarizadores: (1/2)·cos²φ₁·cos²φ₂… Con 0°, 45° y 90°, I/8. Con cuatro a 30°, 0,211.",
+     "preguntas": [
+      "2026-068",
+      "2022-063",
+      "2019-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Brewster: tg θ_B = n₂/n₁. En agua, 53°; el Sol está entonces a 37° del horizonte.",
+     "preguntas": [
+      "2011-070",
+      "2019-052",
+      "2024-071",
+      "2026-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Brewster, la luz reflejada está totalmente polarizada, perpendicular al plano de incidencia. Los rayos reflejado y refractado forman 90°.",
+     "preguntas": [
+      "2020-142",
+      "2015-049",
+      "2018-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La luz transmitida en Brewster solo está parcialmente polarizada.",
+     "preguntas": [
+      "2026-069",
+      "2018-049",
+      "2013-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ángulos de Brewster en ambos sentidos suman 90°: 22° y 68°.",
+     "preguntas": [
+      "2011-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Polarización circular: dos ondas perpendiculares de igual amplitud con 90° de desfase.",
+     "preguntas": [
+      "2026-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La difracción no polariza la luz. La dispersión y la reflexión, sí.",
+     "preguntas": [
+      "2010-092",
+      "2010-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los parámetros de Stokes tienen dimensiones de intensidad y describen también luz parcialmente polarizada. Jones solo sirve para luz polarizada.",
+     "preguntas": [
+      "2010-098",
+      "2011-086",
+      "2022-068",
+      "2022-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una rejilla de hilos deja pasar el campo perpendicular a los hilos.",
+     "preguntas": [
+      "2026-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Faraday: un campo magnético gira la polarización. Efecto Kerr: un campo eléctrico crea birrefringencia.",
+     "preguntas": [
+      "2022-069",
+      "2020-155",
+      "2010-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución de azúcar gira el plano: ángulo = poder específico × longitud × concentración.",
+     "preguntas": [
+      "2023-073",
+      "2022-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el ángulo de Brewster es 60° y n₁ = 1,1, el líquido tiene n = 1,9.",
+     "preguntas": [
+      "2025-204"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Láminas",
+     "puntos": [
+      "Lámina λ/4: pasa de lineal a circular. Lámina λ/2: gira la polarización lineal."
+     ]
+    },
+    {
+     "titulo": "Birrefringencia",
+     "puntos": [
+      "En un cristal birrefringente hay rayo ordinario y extraordinario, con índices distintos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice la ley de Malus?",
+     "r": "I = I₀·cos²φ."
+    },
+    {
+     "p": "¿Cuánto vale el ángulo de Brewster?",
+     "r": "arctg(n₂/n₁)."
+    },
+    {
+     "p": "¿Qué describe Stokes que no describe Jones?",
+     "r": "La luz parcialmente polarizada."
+    },
+    {
+     "p": "¿Qué efecto usa un campo magnético?",
+     "r": "El Faraday."
+    },
+    {
+     "p": "¿Qué lámina convierte lineal en circular?",
+     "r": "La de λ/4."
+    },
+    {
+     "p": "¿Cuánta luz natural pasa por un polarizador?",
+     "r": "La mitad."
+    }
+   ]
+  },
+  {
+   "id": "optica-09",
+   "nombre": "Reflectancia, dispersión de la luz y presión de radiación",
+   "resumen": "Fracción reflejada, color del cielo, efectos Raman y Brillouin, y fuerza de la luz.",
+   "hechos": [
+    {
+     "texto": "Incidencia normal: R = [(n₁ − n₂)/(n₁ + n₂)]². Vidrio: refleja el 4 % y transmite el 96 %.",
+     "preguntas": [
+      "2015-060",
+      "2020-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al reflejarse en un medio de mayor índice hay un desfase de π.",
+     "preguntas": [
+      "2020-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión de radiación: I/c si se absorbe y 2I/c si se refleja.",
+     "preguntas": [
+      "2023-056",
+      "2015-171",
+      "2015-104",
+      "2024-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La luz solar llega con unos 1300 W/m²: presión de 4,5·10⁻⁶ Pa.",
+     "preguntas": [
+      "2023-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rayleigh: intensidad ∝ 1/λ⁴. Explica el cielo azul.",
+     "preguntas": [
+      "2010-082",
+      "2023-204",
+      "2026-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dispersión dipolar no explica los halos, que se deben a cristales de hielo.",
+     "preguntas": [
+      "2025-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Raman: líneas Stokes y anti-Stokes. Brillouin: dispersión por fonones acústicos.",
+     "preguntas": [
+      "2011-218",
+      "2020-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Índice complejo: Re(ε) = n² − k². Con 2,8 + 0,99i, 6,9.",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un vidrio tiene simetría de inversión: χ⁽²⁾ = 0 y χ⁽³⁾ ≠ 0.",
+     "preguntas": [
+      "2025-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las relaciones de Kramers-Kronig unen la parte real y la imaginaria de la respuesta; no calculan la transmitancia a una sola frecuencia.",
+     "preguntas": [
+      "2026-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un láser de colorante permite elegir la longitud de onda.",
+     "preguntas": [
+      "2010-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un objeto azul bajo luz roja se ve negro.",
+     "preguntas": [
+      "2019-048",
+      "2010-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Azul y amarillo no dan magenta.",
+     "preguntas": [
+      "2018-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la niebla se eligió el amarillo porque se dispersa menos.",
+     "preguntas": [
+      "2011-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de reflexión de una onda electromagnética depende de las impedancias de los dos medios.",
+     "preguntas": [
+      "2013-112"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mezcla de colores",
+     "puntos": [
+      "Mezcla de luces: rojo + verde = amarillo; rojo + azul = magenta; verde + azul = cian."
+     ]
+    },
+    {
+     "titulo": "Rayleigh y Mie",
+     "puntos": [
+      "Rayleigh: partículas mucho menores que λ. Mie: partículas parecidas a λ, casi sin dependencia del color; por eso las nubes son blancas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué refleja un vidrio en incidencia normal?",
+     "r": "El 4 %."
+    },
+    {
+     "p": "¿Cuánto vale la presión si la luz se refleja?",
+     "r": "2I/c."
+    },
+    {
+     "p": "¿Cómo depende Rayleigh de λ?",
+     "r": "Como 1/λ⁴."
+    },
+    {
+     "p": "¿Qué líneas da el efecto Raman?",
+     "r": "Stokes y anti-Stokes."
+    },
+    {
+     "p": "¿Qué color dan luz roja y verde juntas?",
+     "r": "Amarillo."
+    },
+    {
+     "p": "¿Qué causa la dispersión de Brillouin?",
+     "r": "Los fonones acústicos."
+    }
+   ]
+  },
+  {
+   "id": "optica-10",
+   "nombre": "Fotometría y radiometría",
+   "resumen": "Nombres y unidades de las magnitudes de la luz.",
+   "hechos": [
+    {
+     "texto": "Irradiancia: flujo recibido por unidad de área, en todas las direcciones, W/m².",
+     "preguntas": [
+      "2019-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Intensidad radiante: W/sr. Flujo radiante: energía emitida por unidad de tiempo, W.",
+     "preguntas": [
+      "2024-004",
+      "2021-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lumen: flujo luminoso. Lux: iluminancia, lumen por metro cuadrado.",
+     "preguntas": [
+      "2012-255",
+      "2015-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia luminosa se mide en lumen por vatio, no en vatios.",
+     "preguntas": [
+      "2013-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flujo luminoso depende a la vez de la potencia y de la frecuencia.",
+     "preguntas": [
+      "2021-062"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Parejas de magnitudes",
+     "puntos": [
+      "Flujo radiante (W) y flujo luminoso (lumen). Irradiancia (W/m²) e iluminancia (lux).",
+      "Intensidad radiante (W/sr) e intensidad luminosa (candela). Radiancia (W/m²/sr) y luminancia (cd/m²)."
+     ]
+    },
+    {
+     "titulo": "Dato",
+     "puntos": [
+      "El ojo tiene su máxima sensibilidad diurna a 555 nm, con 683 lumen por vatio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué mide el lux?",
+     "r": "La iluminancia."
+    },
+    {
+     "p": "¿Qué mide el lumen?",
+     "r": "El flujo luminoso."
+    },
+    {
+     "p": "¿Qué unidad tiene la intensidad radiante?",
+     "r": "W/sr."
+    },
+    {
+     "p": "¿A qué longitud de onda ve mejor el ojo de día?",
+     "r": "A 555 nm."
+    },
+    {
+     "p": "¿En qué se mide la eficacia luminosa?",
+     "r": "En lumen por vatio."
+    }
+   ]
+  },
+  {
+   "id": "optica-11",
+   "nombre": "Ondas en cuerdas y tubos",
+   "resumen": "Velocidad, armónicos y ondas estacionarias.",
+   "hechos": [
+    {
+     "texto": "Velocidad en una cuerda: v = √(T/μ), con μ la masa por unidad de longitud.",
+     "preguntas": [
+      "2012-021",
+      "2021-022",
+      "2023-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuerda fija por los dos extremos: f_n = n·v/(2L).",
+     "preguntas": [
+      "2018-035",
+      "2020-030",
+      "2024-027",
+      "2012-047",
+      "2020-034",
+      "2012-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frecuencia es proporcional a √T: de 200 a 240 Hz, la tensión crece 36/25.",
+     "preguntas": [
+      "2021-020",
+      "2021-024",
+      "2011-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un extremo fijo y otro libre, o tubo cerrado por un lado: f = n·v/(4L), con n impar.",
+     "preguntas": [
+      "2014-047",
+      "2025-035",
+      "2019-043",
+      "2022-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tubo abierto por los dos lados: la diferencia entre armónicos seguidos es la frecuencia fundamental.",
+     "preguntas": [
+      "2018-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un extremo libre, la onda se refleja sin desfase; en uno fijo, con π.",
+     "preguntas": [
+      "2014-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barra libre: f = v/(2L). Con 40 cm y 5500 m/s, 6,9 kHz.",
+     "preguntas": [
+      "2012-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La copa que vibra en su modo fundamental tiene 4 nodos y 4 vientres.",
+     "preguntas": [
+      "2025-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una onda estacionaria es la suma de dos viajeras opuestas: v = ω/k.",
+     "preguntas": [
+      "2012-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la unión de dos cuerdas, la onda transmitida siempre está en fase con la incidente.",
+     "preguntas": [
+      "2026-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tensión en una membrana: σ = v² × masa por unidad de superficie.",
+     "preguntas": [
+      "2023-028"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Contrafase",
+     "puntos": [
+      "La onda reflejada se invierte si pasa a una cuerda más densa."
+     ]
+    },
+    {
+     "titulo": "Tubos",
+     "puntos": [
+      "En un tubo cerrado por un lado faltan los armónicos pares.",
+      "En el extremo abierto hay un vientre de desplazamiento y un nodo de presión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la velocidad en una cuerda?",
+     "r": "√(T/μ)."
+    },
+    {
+     "p": "¿Cuál es la frecuencia fundamental de una cuerda fija?",
+     "r": "v/(2L)."
+    },
+    {
+     "p": "¿Qué armónicos tiene un tubo cerrado por un lado?",
+     "r": "Los impares."
+    },
+    {
+     "p": "¿Hay desfase en un extremo libre?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cómo cambia la frecuencia con la tensión?",
+     "r": "Como su raíz cuadrada."
+    }
+   ]
+  },
+  {
+   "id": "optica-12",
+   "nombre": "Propagación de ondas: energía, fase y grupo",
+   "resumen": "Potencia, atenuación geométrica, velocidades de fase y de grupo y ecuaciones de onda.",
+   "hechos": [
+    {
+     "texto": "La potencia es proporcional al cuadrado de la amplitud y de la frecuencia.",
+     "preguntas": [
+      "2011-055",
+      "2020-031",
+      "2018-034",
+      "2010-004",
+      "2024-030",
+      "2015-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Onda esférica: intensidad ∝ 1/r². Onda circular en agua: amplitud ∝ 1/√r.",
+     "preguntas": [
+      "2011-017",
+      "2010-023",
+      "2011-155",
+      "2012-036",
+      "2018-043",
+      "2012-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin dispersión, la velocidad de grupo y la de fase son iguales. Con dispersión normal, la de grupo es menor.",
+     "preguntas": [
+      "2011-060",
+      "2011-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Olas en aguas profundas, ω = √(gk): v_g = (1/2)·√(g/k).",
+     "preguntas": [
+      "2020-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Onda hacia −x: y = A·cos(kx + ωt). Una función f(x − vt) es una onda viajera.",
+     "preguntas": [
+      "2026-033",
+      "2026-031",
+      "2019-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La suma de soluciones de la ecuación de onda también es solución.",
+     "preguntas": [
+      "2019-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos vibraciones perpendiculares con desfase π/2 dan una elipse.",
+     "preguntas": [
+      "2021-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La suma de armónicos tiene la frecuencia del más bajo, si los demás son múltiplos.",
+     "preguntas": [
+      "2020-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro de un pulso rectangular se anula en los múltiplos de 1/duración.",
+     "preguntas": [
+      "2020-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un nadador que deja olas de 3 m con 5 m/s cada 0,5 s avanza a 1 m/s.",
+     "preguntas": [
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la frontera sólido-vacío no se transmite ninguna onda mecánica; a un fluido solo pasa la longitudinal.",
+     "preguntas": [
+      "2025-032"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Velocidades",
+     "puntos": [
+      "Fase: ω/k. Grupo: dω/dk."
+     ]
+    },
+    {
+     "titulo": "Transporte",
+     "puntos": [
+      "La velocidad de grupo es la de la energía y la de la señal en medios sin absorción fuerte."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la velocidad de grupo?",
+     "r": "dω/dk."
+    },
+    {
+     "p": "¿Cómo depende la potencia de la amplitud?",
+     "r": "Con su cuadrado."
+    },
+    {
+     "p": "¿Cómo cae la intensidad de una onda esférica?",
+     "r": "Como 1/r²."
+    },
+    {
+     "p": "¿Qué ondas mecánicas pasan de un sólido a un fluido?",
+     "r": "Solo las longitudinales."
+    },
+    {
+     "p": "¿Qué signo lleva una onda hacia −x?",
+     "r": "kx + ωt."
+    }
+   ]
+  },
+  {
+   "id": "optica-13",
+   "nombre": "Sonido: velocidad, decibelios y acústica",
+   "resumen": "Nivel de intensidad, suma de focos y velocidad del sonido.",
+   "hechos": [
+    {
+     "texto": "β = 10·log₁₀(I/I₀), con I₀ = 10⁻¹² W/m². 120 dB son 1 W/m².",
+     "preguntas": [
+      "2010-036",
+      "2014-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "N focos iguales suman 10·log₁₀N: dos focos, +3 dB; 100 focos, +20 dB; 1000, +30 dB.",
+     "preguntas": [
+      "2018-040",
+      "2010-040",
+      "2012-039",
+      "2011-059",
+      "2021-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si los niveles son muy distintos, manda el mayor: 50 y 70 dB dan 70 dB.",
+     "preguntas": [
+      "2025-031",
+      "2025-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al doblar la distancia el nivel baja 6 dB; al multiplicarla por 10, 20 dB.",
+     "preguntas": [
+      "2024-032",
+      "2012-040",
+      "2020-035",
+      "2025-029",
+      "2021-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad en un gas: v = √(γRT/M). En hidrógeno a 27 °C, 1321 m/s.",
+     "preguntas": [
+      "2010-011",
+      "2021-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un sólido, v = √(E/ρ).",
+     "preguntas": [
+      "2014-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sonido en un fluido es un proceso adiabático.",
+     "preguntas": [
+      "2023-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amplitud de presión: P = ρ·v·ω·s.",
+     "preguntas": [
+      "2018-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tiempo de reverberación: el nivel baja 60 dB.",
+     "preguntas": [
+      "2010-012",
+      "2025-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eco: hacen falta 0,1 s, es decir, un muro a 17 m.",
+     "preguntas": [
+      "2020-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La impedancia acústica es ρ·v. La absorción de ultrasonidos aumenta con la frecuencia.",
+     "preguntas": [
+      "2026-028",
+      "2011-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oído es más sensible cerca de 2500 Hz.",
+     "preguntas": [
+      "2012-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bajo el agua se usa el sonar, porque las ondas de radio se amortiguan mucho.",
+     "preguntas": [
+      "2014-094"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reflexión entre medios",
+     "puntos": [
+      "R = [(Z₂ − Z₁)/(Z₂ + Z₁)]². Entre tejido y aire se refleja casi todo; por eso se usa gel."
+     ]
+    },
+    {
+     "titulo": "Valores",
+     "puntos": [
+      "El oído humano capta de 20 Hz a 20 kHz.",
+      "Velocidad del sonido: aire 340 m/s, agua 1500 m/s, tejido blando 1540 m/s."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos dB suman dos focos iguales?",
+     "r": "3 dB."
+    },
+    {
+     "p": "¿Cuánto baja el nivel al doblar la distancia?",
+     "r": "6 dB."
+    },
+    {
+     "p": "¿Qué intensidad son 120 dB?",
+     "r": "1 W/m²."
+    },
+    {
+     "p": "¿Cuál es la velocidad del sonido en un gas?",
+     "r": "√(γRT/M)."
+    },
+    {
+     "p": "¿Qué define el tiempo de reverberación?",
+     "r": "Una caída de 60 dB."
+    },
+    {
+     "p": "¿Qué es la impedancia acústica?",
+     "r": "ρ·v."
+    }
+   ]
+  },
+  {
+   "id": "optica-14",
+   "nombre": "Efecto Doppler y pulsaciones",
+   "resumen": "Doppler acústico y luminoso, ecografía, batidos y número de Mach.",
+   "hechos": [
+    {
+     "texto": "Sonido: f' = f·(v ± v_observador)/(v ∓ v_fuente). El signo de arriba, si se acercan.",
+     "preguntas": [
+      "2014-048",
+      "2018-041",
+      "2024-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la frecuencia antes de pasar es doble que después, el tren va a v/3.",
+     "preguntas": [
+      "2026-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una bajada de un semitono (15/16) al pasar da v/31.",
+     "preguntas": [
+      "2010-029",
+      "2015-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ecografía Doppler: Δf ≈ 2·f·v/c. Es lineal con la frecuencia.",
+     "preguntas": [
+      "2019-045",
+      "2011-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Radar sobre un avión que se acerca: Δλ = −2·λ·v/c.",
+     "preguntas": [
+      "2022-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pulsaciones: f = |f₁ − f₂|. Hacen falta frecuencias ligeramente distintas.",
+     "preguntas": [
+      "2020-177",
+      "2011-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Quien camina entre dos altavoces iguales oye 2·f·v/c pulsaciones por segundo.",
+     "preguntas": [
+      "2022-028",
+      "2014-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Luz: λ' = λ·√((1 + β)/(1 − β)) si la fuente se aleja. Galaxia de 656 a 1458 nm: 0,66c.",
+     "preguntas": [
+      "2019-022",
+      "2012-079",
+      "2013-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A baja velocidad, Δf/f = v/c.",
+     "preguntas": [
+      "2010-048",
+      "2021-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anchura Doppler de una línea: crece con √(T/M).",
+     "preguntas": [
+      "2015-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Avión supersónico: sen θ = 1/Mach. El sonido llega después de que pase por la vertical.",
+     "preguntas": [
+      "2025-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El umbral de velocidad Cherenkov no depende de la masa; el de energía sí, y es proporcional a ella.",
+     "preguntas": [
+      "2022-169"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Signos",
+     "puntos": [
+      "Acercarse sube la frecuencia; alejarse la baja."
+     ]
+    },
+    {
+     "titulo": "Doppler relativista",
+     "puntos": [
+      "También hay efecto transversal, por la dilatación del tiempo: f' = f/γ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué frecuencia tienen las pulsaciones?",
+     "r": "La diferencia entre las dos frecuencias."
+    },
+    {
+     "p": "¿Cuál es el desplazamiento en ecografía Doppler?",
+     "r": "2·f·v/c."
+    },
+    {
+     "p": "¿Qué pasa con la frecuencia si la fuente se aleja?",
+     "r": "Baja."
+    },
+    {
+     "p": "¿Cuál es el ángulo del cono de Mach?",
+     "r": "sen θ = 1/Mach."
+    },
+    {
+     "p": "¿Qué cambia en el Doppler de la luz?",
+     "r": "Se usa √((1 + β)/(1 − β))."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2012-073": "optica-01",
+  "2011-080": "optica-01",
+  "2015-055": "optica-01",
+  "2011-090": "optica-01",
+  "2015-051": "optica-01",
+  "2021-065": "optica-01",
+  "2012-083": "optica-01",
+  "2015-058": "optica-01",
+  "2010-080": "optica-01",
+  "2019-059": "optica-01",
+  "2021-068": "optica-01",
+  "2010-088": "optica-01",
+  "2012-077": "optica-01",
+  "2022-064": "optica-01",
+  "2025-070": "optica-01",
+  "2010-091": "optica-01",
+  "2024-075": "optica-01",
+  "2012-076": "optica-01",
+  "2018-046": "optica-01",
+  "2025-074": "optica-01",
+  "2011-073": "optica-01",
+  "2019-049": "optica-01",
+  "2014-059": "optica-02",
+  "2018-047": "optica-02",
+  "2014-053": "optica-02",
+  "2011-093": "optica-02",
+  "2013-050": "optica-02",
+  "2023-072": "optica-02",
+  "2011-078": "optica-02",
+  "2012-084": "optica-02",
+  "2011-079": "optica-02",
+  "2015-054": "optica-03",
+  "2018-052": "optica-03",
+  "2011-092": "optica-03",
+  "2019-050": "optica-03",
+  "2024-076": "optica-03",
+  "2013-052": "optica-03",
+  "2011-071": "optica-03",
+  "2010-090": "optica-03",
+  "2012-069": "optica-03",
+  "2018-058": "optica-03",
+  "2011-075": "optica-03",
+  "2019-054": "optica-03",
+  "2012-086": "optica-03",
+  "2014-063": "optica-03",
+  "2011-088": "optica-03",
+  "2013-047": "optica-03",
+  "2014-058": "optica-03",
+  "2020-140": "optica-03",
+  "2013-042": "optica-03",
+  "2015-057": "optica-03",
+  "2013-051": "optica-03",
+  "2012-085": "optica-03",
+  "2022-074": "optica-03",
+  "2020-141": "optica-03",
+  "2018-051": "optica-03",
+  "2011-072": "optica-03",
+  "2026-074": "optica-04",
+  "2019-047": "optica-04",
+  "2010-024": "optica-04",
+  "2025-028": "optica-04",
+  "2010-081": "optica-04",
+  "2022-067": "optica-04",
+  "2013-054": "optica-04",
+  "2026-071": "optica-04",
+  "2015-059": "optica-04",
+  "2013-053": "optica-04",
+  "2023-074": "optica-04",
+  "2014-054": "optica-04",
+  "2011-069": "optica-04",
+  "2014-050": "optica-04",
+  "2011-077": "optica-04",
+  "2010-145": "optica-04",
+  "2022-072": "optica-04",
+  "2012-070": "optica-04",
+  "2019-057": "optica-04",
+  "2013-045": "optica-04",
+  "2023-068": "optica-04",
+  "2025-068": "optica-04",
+  "2025-069": "optica-04",
+  "2011-068": "optica-04",
+  "2014-057": "optica-04",
+  "2023-071": "optica-04",
+  "2010-096": "optica-04",
+  "2021-067": "optica-04",
+  "2026-066": "optica-04",
+  "2018-056": "optica-04",
+  "2020-143": "optica-04",
+  "2019-055": "optica-04",
+  "2023-032": "optica-04",
+  "2014-042": "optica-04",
+  "2023-070": "optica-04",
+  "2023-098": "optica-04",
+  "2021-064": "optica-04",
+  "2026-079": "optica-04",
+  "2014-060": "optica-04",
+  "2014-052": "optica-04",
+  "2020-148": "optica-04",
+  "2015-061": "optica-04",
+  "2023-069": "optica-04",
+  "2011-081": "optica-04",
+  "2025-072": "optica-04",
+  "2021-066": "optica-04",
+  "2022-070": "optica-04",
+  "2012-075": "optica-04",
+  "2022-065": "optica-05",
+  "2011-082": "optica-05",
+  "2010-089": "optica-05",
+  "2024-074": "optica-05",
+  "2012-072": "optica-05",
+  "2026-078": "optica-05",
+  "2015-050": "optica-05",
+  "2018-053": "optica-05",
+  "2023-026": "optica-05",
+  "2011-058": "optica-05",
+  "2022-025": "optica-05",
+  "2010-009": "optica-05",
+  "2010-035": "optica-05",
+  "2010-078": "optica-05",
+  "2024-073": "optica-05",
+  "2024-070": "optica-05",
+  "2014-062": "optica-05",
+  "2022-027": "optica-05",
+  "2025-179": "optica-05",
+  "2024-069": "optica-06",
+  "2025-073": "optica-06",
+  "2010-097": "optica-06",
+  "2010-079": "optica-06",
+  "2011-074": "optica-06",
+  "2012-068": "optica-06",
+  "2012-082": "optica-06",
+  "2021-073": "optica-06",
+  "2013-048": "optica-06",
+  "2021-069": "optica-06",
+  "2019-060": "optica-06",
+  "2018-059": "optica-06",
+  "2014-055": "optica-06",
+  "2026-077": "optica-06",
+  "2011-084": "optica-06",
+  "2012-071": "optica-06",
+  "2023-076": "optica-06",
+  "2018-048": "optica-06",
+  "2011-076": "optica-06",
+  "2011-091": "optica-06",
+  "2019-053": "optica-07",
+  "2015-053": "optica-07",
+  "2020-145": "optica-07",
+  "2013-046": "optica-07",
+  "2024-068": "optica-07",
+  "2022-071": "optica-07",
+  "2014-056": "optica-07",
+  "2022-073": "optica-07",
+  "2024-072": "optica-07",
+  "2020-146": "optica-07",
+  "2015-056": "optica-07",
+  "2010-093": "optica-07",
+  "2010-168": "optica-07",
+  "2018-055": "optica-07",
+  "2023-122": "optica-07",
+  "2019-136": "optica-07",
+  "2019-215": "optica-07",
+  "2026-073": "optica-07",
+  "2019-051": "optica-08",
+  "2012-080": "optica-08",
+  "2013-041": "optica-08",
+  "2014-061": "optica-08",
+  "2026-068": "optica-08",
+  "2022-063": "optica-08",
+  "2019-058": "optica-08",
+  "2011-070": "optica-08",
+  "2019-052": "optica-08",
+  "2024-071": "optica-08",
+  "2026-070": "optica-08",
+  "2020-142": "optica-08",
+  "2015-049": "optica-08",
+  "2018-050": "optica-08",
+  "2026-069": "optica-08",
+  "2018-049": "optica-08",
+  "2013-043": "optica-08",
+  "2011-089": "optica-08",
+  "2026-067": "optica-08",
+  "2010-092": "optica-08",
+  "2010-085": "optica-08",
+  "2010-098": "optica-08",
+  "2011-086": "optica-08",
+  "2022-068": "optica-08",
+  "2022-066": "optica-08",
+  "2026-075": "optica-08",
+  "2022-069": "optica-08",
+  "2020-155": "optica-08",
+  "2010-107": "optica-08",
+  "2023-073": "optica-08",
+  "2022-204": "optica-08",
+  "2025-204": "optica-08",
+  "2015-060": "optica-09",
+  "2020-144": "optica-09",
+  "2020-147": "optica-09",
+  "2023-056": "optica-09",
+  "2015-171": "optica-09",
+  "2015-104": "optica-09",
+  "2024-171": "optica-09",
+  "2023-050": "optica-09",
+  "2010-082": "optica-09",
+  "2023-204": "optica-09",
+  "2026-148": "optica-09",
+  "2025-051": "optica-09",
+  "2011-218": "optica-09",
+  "2020-149": "optica-09",
+  "2023-075": "optica-09",
+  "2025-071": "optica-09",
+  "2026-117": "optica-09",
+  "2010-094": "optica-09",
+  "2019-048": "optica-09",
+  "2010-084": "optica-09",
+  "2018-057": "optica-09",
+  "2011-083": "optica-09",
+  "2013-112": "optica-09",
+  "2019-046": "optica-10",
+  "2024-004": "optica-10",
+  "2021-174": "optica-10",
+  "2012-255": "optica-10",
+  "2015-062": "optica-10",
+  "2013-044": "optica-10",
+  "2021-062": "optica-10",
+  "2012-021": "optica-11",
+  "2021-022": "optica-11",
+  "2023-030": "optica-11",
+  "2018-035": "optica-11",
+  "2020-030": "optica-11",
+  "2024-027": "optica-11",
+  "2012-047": "optica-11",
+  "2020-034": "optica-11",
+  "2012-037": "optica-11",
+  "2021-020": "optica-11",
+  "2021-024": "optica-11",
+  "2011-034": "optica-11",
+  "2014-047": "optica-11",
+  "2025-035": "optica-11",
+  "2019-043": "optica-11",
+  "2022-024": "optica-11",
+  "2018-036": "optica-11",
+  "2014-043": "optica-11",
+  "2012-041": "optica-11",
+  "2025-037": "optica-11",
+  "2012-044": "optica-11",
+  "2026-026": "optica-11",
+  "2023-028": "optica-11",
+  "2011-055": "optica-12",
+  "2020-031": "optica-12",
+  "2018-034": "optica-12",
+  "2010-004": "optica-12",
+  "2024-030": "optica-12",
+  "2015-023": "optica-12",
+  "2011-017": "optica-12",
+  "2010-023": "optica-12",
+  "2011-155": "optica-12",
+  "2012-036": "optica-12",
+  "2018-043": "optica-12",
+  "2012-042": "optica-12",
+  "2011-060": "optica-12",
+  "2011-085": "optica-12",
+  "2020-029": "optica-12",
+  "2026-033": "optica-12",
+  "2026-031": "optica-12",
+  "2019-042": "optica-12",
+  "2019-056": "optica-12",
+  "2021-021": "optica-12",
+  "2020-064": "optica-12",
+  "2020-181": "optica-12",
+  "2024-028": "optica-12",
+  "2025-032": "optica-12",
+  "2010-036": "optica-13",
+  "2014-049": "optica-13",
+  "2018-040": "optica-13",
+  "2010-040": "optica-13",
+  "2012-039": "optica-13",
+  "2011-059": "optica-13",
+  "2021-026": "optica-13",
+  "2025-031": "optica-13",
+  "2025-030": "optica-13",
+  "2024-032": "optica-13",
+  "2012-040": "optica-13",
+  "2020-035": "optica-13",
+  "2025-029": "optica-13",
+  "2021-027": "optica-13",
+  "2010-011": "optica-13",
+  "2021-025": "optica-13",
+  "2014-051": "optica-13",
+  "2023-027": "optica-13",
+  "2018-039": "optica-13",
+  "2010-012": "optica-13",
+  "2025-036": "optica-13",
+  "2020-036": "optica-13",
+  "2026-028": "optica-13",
+  "2011-061": "optica-13",
+  "2012-038": "optica-13",
+  "2014-094": "optica-13",
+  "2014-048": "optica-14",
+  "2018-041": "optica-14",
+  "2024-033": "optica-14",
+  "2026-029": "optica-14",
+  "2010-029": "optica-14",
+  "2015-022": "optica-14",
+  "2019-045": "optica-14",
+  "2011-057": "optica-14",
+  "2022-031": "optica-14",
+  "2020-177": "optica-14",
+  "2011-056": "optica-14",
+  "2022-028": "optica-14",
+  "2014-038": "optica-14",
+  "2019-022": "optica-14",
+  "2012-079": "optica-14",
+  "2013-049": "optica-14",
+  "2010-048": "optica-14",
+  "2021-023": "optica-14",
+  "2015-166": "optica-14",
+  "2025-013": "optica-14",
+  "2022-169": "optica-14"
+ }
+}

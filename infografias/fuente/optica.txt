@@ -1,0 +1,157 @@
+@optica-01|Lente|Objeto|Imagen|Dato
+a1=Convergente; a2=Divergente; a3=Dos lentes en contacto
+b1=En 2f; b2=Dentro de la focal; b3=En el infinito; b4=En cualquier punto
+c1=Real, invertida e igual; c2=Virtual, derecha y mayor; c3=En el foco; c4=Virtual, derecha y menor
+d1=Aumento −1; d2=Tamaño f'·ángulo; d3=Potencias sumadas
+a1>b1 con el objeto 4; a1>b2 con el objeto 5; a1>b3 con el objeto 10; a2>b4 con el objeto 6
+b1>c1 forma 4; b2>c2 forma 5; b3>c3 la forma 10; b4>c4 forma 6
+c1>d1 tiene 3,4; c3>d2 tiene 10; a3>d3 actúan con 8
+T Potencia|Fórmula
+r Una lente|1/f'|1
+r En contacto|P₁ + P₂|8
+r Separadas d|P₁ + P₂ − d·P₁·P₂|8
+@optica-02|Espejo|Posición del objeto|Imagen|Uso o dato
+a1=Cóncavo; a2=Convexo
+b1=En 2f; b2=Entre foco y espejo; b3=Cualquiera
+c1=Real, invertida e igual; c2=Virtual y derecha; c3=Virtual, derecha y menor
+d1=Focal r/2; d2=Espejo de afeitar; d3=Retrovisor
+a1>b1 con el objeto 4; a1>b2 con el objeto 6; a2>b3 con el objeto en 7; a1>d1 tiene 1
+b1>c1 forma 4; b2>c2 forma 6; b3>c3 forma 7
+c2>d2 se aprovecha en el 9; c3>d3 se aprovecha en el 9
+T Signo de la focal|f
+r Cóncavo|Positiva|8
+r Convexo|Negativa|8
+@optica-03|Sistema|Función o defecto|Fórmula|Dato
+a1=Ojo miope; a2=Ojo hipermétrope; a3=Telescopio; a4=Microscopio
+b1=Lente divergente; b2=Lente convergente; b3=Afocal; b4=Objetivo y ocular
+c1=−1/(punto lejano); c2=f_objetivo/f_ocular; c3=Producto de aumentos; c4=θ = 1,22·λ/D
+d1=50 cm: −2 dioptrías; d2=Longitud: suma de focales; d3=Resolución
+a1>b1 se corrige con 1; a2>b2 se corrige con 2; a3>b3 es 7; a4>b4 combina 8
+b1>c1 de potencia 1; b3>c2 aumenta 13; b4>c3 aumenta con el 8; a3>c4 distingue ángulos de 5
+c1>d1 por ejemplo 1; b3>d2 tiene como 13; c4>d3 fija la 5
+T Sistemas sin defectos|Rasgo
+r Aplanático|Sin esférica ni coma|10
+r Estigmático|Un punto da un punto|10
+@optica-04|Principio|Condición|Fórmula|Ejemplo
+a1=Ley de Snell; a2=Fermat; a3=Malus-Dupin
+b1=De mayor a menor n; b2=Visión vertical; b3=Medio no homogéneo; b4=Superficies normales a los rayos
+c1=sen θ_c = n₂/n₁; c2=h/n; c3=∫n·ds
+d1=Círculo de luz en el agua; d2=Pez a 1 m: 0,75 m; d3=Espejismo
+a1>b1 lleva al ángulo crítico 2; a1>b2 con ángulos pequeños 4; a2>b3 se aplica en un 6; a3>b4 trata de las 8
+b1>c1 da 2; b2>c2 da 4; b3>c3 integra 7
+c1>d1 explica el 3; c2>d2 por eso 4; b3>d3 produce el 10
+T Ángulo crítico con aire|Índice|Ángulo
+r Vidrio|1,5|41,8°|20
+r Agua|1,33|48,8°|20
+@optica-05|Magnitud|Fórmula|Efecto|Ejemplo
+a1=Apertura numérica; a2=Atenuación de la fibra; a3=Absorción en un medio; a4=Densidad óptica
+b1=√(n₁² − n₂²); b2=10^(−αL/10); b3=e^(−αx); b4=log₁₀(I₀/I)
+c1=Ángulo máximo de entrada; c2=Suma de decibelios; c3=Semiespesor ln 2/α
+d1=0,2: 11,54°; d2=0,22 dB: 95 %; d3=Filtro neutro
+a1>b1 vale 1; a2>b2 multiplica por 3; a3>b3 multiplica por 7; a4>b4 vale 9
+b1>c1 fija el 1; b2>c2 permite la 4; b3>c3 define el 7
+c1>d1 con apertura 1; b2>d2 con 3; b4>d3 es constante en un 9
+T Decibelios|Factor
+r 3 dB|2|12
+r 10 dB|10|12
+r 20 dB|100|12
+@optica-06|Montaje|Condición|Fórmula|Resultado
+a1=Doble rendija; a2=Michelson; a3=Anillos de Newton; a4=Luz con ancho espectral
+b1=d·sen θ = m·λ; b2=Espejo que se mueve Δx; b3=Aire o líquido entre lente y placa; b4=Menor coherencia
+c1=λ·D/d; c2=N = 2Δx/λ; c3=r² = m·λ·R/n; c4=λ²/Δλ
+d1=Rojo más separado; d2=Índice (r₁/r₂)²; d3=Envolvente estrecha
+a1>b1 tiene máximos si 2; a2>b2 tiene un 6; a3>b3 tiene 7; a4>b4 tiene 8
+b1>c1 da la interfranja 1; b2>c2 desplaza 6; b3>c3 forma radios 7; b4>c4 se mide con 13
+c1>d1 por eso 1; c3>d2 permite hallar el 7; b4>d3 produce una 8
+T Anillos y franjas|Magnitud
+r Interfranja|λ·D/d|1
+r Michelson|2Δx/λ|6
+@optica-07|Objeto|Ley|Resultado|Límite
+a1=Rendija; a2=Red de N rendijas; a3=Cristal; a4=Abertura circular
+b1=a·sen θ = m·λ; b2=d·sen θ = m·λ; b3=2d·sen θ = λ; b4=sen θ = 1,22·λ/D
+c1=Máximo central 2λD/a; c2=Resolución m·N; c3=Picos más separados con Cu
+d1=Lejos: Fraunhofer; d2=λ máxima 2d; d3=1824 rendijas
+a1>b1 tiene mínimos en 10; a2>b2 tiene máximos en 4; a3>b3 difracta si 7; a4>b4 tiene un anillo en 11
+b1>c1 deja un 1; b2>c2 tiene una 5; b3>c3 da 8
+c1>d1 se ve 3; c2>d3 en el ejemplo 5; b3>d2 pone como 7
+T Rendija y red|Condición da
+r Rendija|Mínimos|10
+r Red|Máximos|4
+@optica-08|Método|Ley o causa|Resultado|Dato
+a1=Polarizador; a2=Reflexión; a3=Campo externo; a4=Dos ondas perpendiculares
+b1=Malus: cos²φ; b2=Brewster: tg θ_B = n₂/n₁; b3=Faraday, magnético; b4=Kerr, eléctrico; b5=Desfase de 90°
+c1=Pasa la mitad de la luz natural; c2=Reflejado totalmente polarizado; c3=Gira el plano; c4=Birrefringencia; c5=Polarización circular
+d1=0°, 45° y 90°: I/8; d2=Agua: 53°
+a1>b1 sigue la ley de 1; a2>b2 polariza en el ángulo de 4; a3>b3 en el efecto 12; a3>b4 en el efecto 12; a4>b5 con igual amplitud y 8
+a1>c1 al principio 2; b2>c2 deja el rayo 5; b3>c3 hace que se 12; b4>c4 crea 12; b5>c5 da 8
+b1>d1 repetida da 3; b2>d2 en el 4
+T Representación de la luz|Describe
+r Jones|Solo luz polarizada|10
+r Stokes|También parcialmente polarizada|10
+@optica-09|Luz sobre un medio|Proceso|Ley|Consecuencia
+a1=Superficie; a2=Partículas pequeñas; a3=Molécula o cristal
+b1=Reflexión; b2=Absorción; b3=Rayleigh; b4=Raman y Brillouin
+c1=[(n₁ − n₂)/(n₁ + n₂)]²; c2=Presión I/c; c3=1/λ⁴; c4=Stokes y anti-Stokes
+d1=Vidrio: 4 %; d2=2I/c si se refleja; d3=Cielo azul
+a1>b1 produce 1; a1>b2 produce 3; a2>b3 dispersan según 17; a3>b4 dispersan según 7
+b1>c1 su fracción es 1; b2>c2 ejerce 3; b3>c3 varía como 5; b4>c4 da 7
+c1>d1 en el 1; b1>d2 dobla la presión 3; c3>d3 explica el 5
+T Mezcla de luces|Resultado
+r Rojo y verde|Amarillo|16
+r Rojo y azul|Magenta|16
+r Verde y azul|Cian|16
+@optica-10|Magnitud|Radiométrica|Fotométrica
+a1=Flujo; a2=Por área recibida; a3=Por ángulo sólido; a4=Por área y ángulo sólido
+b1=W; b2=Irradiancia, W/m²; b3=W/sr; b4=Radiancia
+c1=Lumen; c2=Lux; c3=Candela; c4=Luminancia, cd/m²
+a1>b1 radiante, en 2; a2>b2 se llama 1; a3>b3 intensidad en 2; a4>b4 se llama 7
+b1>c1 su pareja visual es el 6; b2>c2 su pareja visual es el 6; b3>c3 su pareja visual es la 7; b4>c4 su pareja visual es la 7
+T Unidades preguntadas|Mide
+r Lumen|Flujo luminoso|3
+r Lux|Iluminancia|3
+r W/sr|Intensidad radiante|2
+@optica-11|Sistema|Contorno|Armónicos|Ejemplo
+a1=Cuerda; a2=Tubo; a3=Barra
+b1=Dos extremos iguales; b2=Un extremo distinto
+c1=f_n = n·v/(2L); c2=n·v/(4L), n impar
+d1=v = √(T/μ); d2=Fundamental: diferencia entre armónicos; d3=40 cm: 6,9 kHz
+a1>b1 fija por los dos 2; a1>b2 fija y libre 4; a2>b1 abierto por los dos 5; a2>b2 cerrado por uno 4; a3>b1 libre 7
+b1>c1 permite 2; b2>c2 permite 4
+c1>d1 usa 1; c1>d2 en tubos abiertos 5; c1>d3 en la barra 7
+T Reflexión en un extremo|Desfase
+r Libre|Ninguno|6
+r Fijo|π|6
+@optica-12|Onda|Magnitud|Ley|Consecuencia
+a1=Esférica; a2=Circular en agua; a3=Paquete de ondas; a4=Mecánica en un sólido
+b1=Intensidad; b2=Amplitud; b3=Velocidad de grupo; b4=Longitudinal y transversal
+c1=1/r²; c2=1/√r; c3=dω/dk; c4=A un fluido solo pasa la longitudinal
+d1=Doble distancia: un cuarto; d2=Igual a la de fase sin dispersión
+a1>b1 reparte la 2; a2>b2 reparte su 2; a3>b3 viaja con 12; a4>b4 puede ser 11
+b1>c1 cae como 2; b2>c2 cae como 2; b3>c3 vale 12; b4>c4 en la frontera 11
+b3>d2 es 3; c1>d1 por eso a 2
+T Dos velocidades|Definición
+r Fase|ω/k|12
+r Grupo|dω/dk|12
+@optica-13|Cambio|Efecto en el nivel|Regla|Dato
+a1=Dos focos iguales; a2=100 focos iguales; a3=Doble distancia; a4=Fin de la emisión
+b1=+3 dB; b2=+20 dB; b3=−6 dB; b4=−60 dB
+c1=10·log₁₀N; c2=Intensidad 1/r²; c3=Tiempo de reverberación
+d1=120 dB: 1 W/m²; d2=50 y 70 dB: 70 dB
+a1>b1 suben 2; a2>b2 suben 2; a3>b3 baja 4; a4>b4 baja 9
+b1>c1 sale de 2; b2>c1 sale de 2; b3>c2 sale de la caída de 4; b4>c3 define el 9
+c1>d2 si son distintos manda el mayor 3; c1>d1 con referencia fija 1
+T Velocidad del sonido|Valor
+r Aire|340 m/s|16
+r Agua|1500 m/s|16
+r Tejido blando|1540 m/s|16
+@optica-14|Situación|Fórmula|Aplicación|Dato
+a1=Fuente u observador en el sonido; a2=Reflexión en un móvil; a3=Luz; a4=Más rápido que el sonido
+b1=f·(v ± v_observador)/(v ∓ v_fuente); b2=2·f·v/c; b3=√((1 + β)/(1 − β)); b4=sen θ = 1/Mach
+c1=Tren que pasa; c2=Ecografía y radar; c3=Galaxias
+d1=Doble frecuencia: v/3; d2=656 a 1458 nm: 0,66c
+a1>b1 usa 1; a2>b2 dobla el efecto 4,5; a3>b3 usa 8; a4>b4 forma un cono 11
+b1>c1 se aplica al 2; b2>c2 se usa en 4,5; b3>c3 se usa en 8
+c1>d1 en el caso 2; c3>d2 por ejemplo 8
+T Pulsaciones|Frecuencia
+r Dos tonos|Diferencia de frecuencias|6
+r Caminar entre altavoces|2·f·v/c|7
