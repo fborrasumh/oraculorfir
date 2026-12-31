@@ -1,0 +1,200 @@
+@mecanica-01|Magnitud|Unidad|Dimensiones|Equivalencia
+a1=Energía; a2=Constante G; a3=Viscosidad; a4=Distancia astronómica
+b1=Julio; b2=N·m²/kg²; b3=Pa·s; b4=Pársec
+c1=ML²T⁻²; c2=M⁻¹L³T⁻²; c3=ML⁻¹T⁻¹
+d1=1 kWh = 3,6 MJ; d2=3,26 años luz; d3=1 erg = 10⁻⁷ J
+a1>b1 se mide en 3; a2>b2 se mide en 4; a3>b3 se mide así 7; a4>b4 se mide en 5
+b1>c1 equivale a 6; b2>c2 equivale a 4; b3>c3 equivale a 7
+b1>d1 se convierte con 3; b1>d3 se convierte con 3; b4>d2 son 5
+T Presiones equivalentes|Valor
+r 1 atm|101 325 Pa|15
+r 1 atm|760 mmHg|15
+@mecanica-02|Movimiento|Fórmula|Magnitud|Caso
+a1=Caída libre; a2=Tiro parabólico; a3=Movimiento relativo; a4=Frenado
+b1=h = gt²/2; b2=R = v²·sen(2θ)/g; b3=Suma de vectores; b4=d = v²/(2a)
+c1=Altura v²/(2g); c2=Alcance máximo a 45°; c3=g efectiva = g + a
+d1=Mitad de v: un cuarto de altura; d2=Bombas desde dos alturas; d3=Ascensor; d4=Río y viento
+a1>b1 cumple 2; a2>b2 tiene como alcance 4; a3>b3 se resuelve con 8; a4>b4 necesita 12
+b1>c1 invertida da 3; b2>c2 da el 4; b3>c3 en un ascensor 9
+c1>d1 por eso 3; b1>d2 fija el tiempo de 6; c3>d3 se nota en el 9; b3>d4 se usa en 8
+T Tiro parabólico|Valor
+r Alcance|v²·sen(2θ)/g|4
+r Alcance igual a altura|tg θ = 4|4
+@mecanica-03|Sistema|Fuerza que cierra el giro|Fórmula|Dato
+a1=Curva plana; a2=Curva con peralte; a3=Cilindro que gira; a4=Sistema no inercial
+b1=Rozamiento; b2=Normal inclinada; b3=Coriolis; b4=Centrífuga
+c1=v = √(μgr); c2=v = √(r·g·tg θ); c3=ω² ≥ g/(μR); c4=−2·ω × v
+d1=Desvío al este; d2=2400 g en centrifugadora
+a1>b1 se toma con 3; a2>b2 se toma con 3; a3>b1 sujeta el cuerpo con 5; a4>b3 incluye 10; a4>b4 incluye 10
+b1>c1 da 3; b2>c2 da 3; b1>c3 en la pared da 5; b3>c4 vale 15
+c4>d1 al caer causa un 11; b4>d2 produce los 9
+T Velocidades límite|Valor
+r Curva plana|√(μgr)|3
+r Peralte sin rozamiento|√(r·g·tg θ)|3
+r Alto de un círculo vertical|√(gR)|8
+@mecanica-04|Situación|Fuerza clave|Condición|Resultado
+a1=Bloque en reposo; a2=Plano inclinado; a3=Caída en un fluido; a4=Ascensor
+b1=Rozamiento estático; b2=Rozamiento que crece con v; b3=Tensión
+c1=Hasta μ_s·N; c2=tg θ = μ_s; c3=Igual al peso; c4=m·(g + a)
+d1=100 N aplicados: 100 N; d2=Velocidad límite; d3=El hilo se rompe
+a1>b1 lo sujeta 5; a2>b1 lo sujeta 6; a3>b2 lo frena 11; a4>b3 depende de 8
+b1>c1 vale 5; b1>c2 cede cuando 6; b2>c3 llega a ser 11; b3>c4 vale 8
+c1>d1 por ejemplo 5; c3>d2 entonces hay 11; c4>d3 si es muy alta 8
+T Aceleración de sistemas|Valor
+r m en la mesa y 2m colgando|2g/3|3
+r Atwood con polea|(m₂ − m₁)·g/(m₁ + m₂ + I/R²)|4
+@mecanica-05|Origen de la energía|Expresión|Proceso|Ejemplo
+a1=Gravedad; a2=Muelle; a3=Motor; a4=Viento
+b1=m·g·h; b2=k·x²/2; b3=Potencia F·v o M·ω; b4=ρ·A·v³/2
+c1=Energía cinética; c2=Calor por rozamiento; c3=Elevar cargas
+d1=400 W; d2=262 kW; d3=0,78 MW
+a1>b1 almacena 9; a2>b2 almacena 10; a3>b3 entrega 5,6; a4>b4 aporta 15
+b1>c1 se convierte en 9; b2>c1 se convierte en 10; b2>c2 o se pierde en 10; b3>c3 sirve para 5
+c3>d1 en el problema típico 5; b3>d2 en giro 6; b4>d3 en el ejemplo 15
+T Potencia frente a la velocidad|Crece como
+r Rodadura|v|7
+r Aire|v³|7
+@mecanica-06|Sistema|Se conserva|Relación|Caso
+a1=Choque elástico; a2=Choque inelástico; a3=Explosión; a4=Masa variable
+b1=Momento; b2=Energía cinética
+c1=Velocidad relativa invertida; c2=Pierde μ·v_rel²/2; c3=Centro de masas sigue igual; c4=(M₀ + λt)·v
+d1=v₁ = (m₁ − m₂)·v/(m₁ + m₂); d2=Bala en un bloque; d3=Granada; d4=Camión con arena
+a1>b1 conserva 1; a1>b2 conserva también 3; a2>b1 conserva 1; a3>b1 conserva 6; a4>b1 conserva 9
+b2>c1 hace que 3; b1>c2 no evita que 2; b1>c3 hace que 6,7; b1>c4 iguala M₀·v₀ a 9
+c1>d1 lleva a 3; c2>d2 en el 2; c3>d3 en la 6; c4>d4 en el 9
+T Restitución|Tipo de choque
+r Se invierte la velocidad relativa|Elástico|3
+r Salen juntos|Inelástico total|1,2
+@mecanica-07|Cuerpo|Eje|Momento de inercia|Propiedad
+a1=Esfera; a2=Cilindro y aro; a3=Varilla; a4=Sólido cualquiera
+b1=Por el centro; b2=Por el extremo; b3=Eje principal; b4=Eje a distancia d
+c1=2MR²/5; c2=MR²/2 y MR²; c3=ML²/12; c4=ML²/3; c5=I_cm + M·d²
+d1=L paralelo a ω; d2=Intermedio: inestable
+a1>b1 se da 1; a2>b1 se da 2; a3>b1 se da 3; a3>b2 se da 3; a4>b3 siempre tiene tres 9; a4>b4 se calcula con 4
+b1>c1 en la maciza 1; b1>c2 en macizo y aro 2; b1>c3 en la varilla 3; b2>c4 vale 3; b4>c5 vale 4
+b3>d1 cumple 11; b3>d2 si es el 10
+T Esferas y varillas|I
+r Esfera maciza|2MR²/5|1
+r Esfera hueca|2MR²/3|1
+r Varilla por el extremo|ML²/3|3
+@mecanica-08|Situación|Principio|Fórmula|Resultado
+a1=Patinadora o estrella; a2=Rodar por un plano; a3=Motor o freno; a4=Giróscopo
+b1=Conserva L; b2=Rueda sin deslizar; b3=M = I·α; b4=Momento del peso
+c1=T ∝ R²; c2=a = g·sen θ/(1 + I/(mR²)); c3=M·θ = ΔT; c4=m·g·d/(I·ω)
+d1=Sol de 5 km: 0,11 ms; d2=Primero la esfera; d3=Precesión
+a1>b1 sin momento externo 1; a2>b2 si hay rozamiento suficiente 5; a3>b3 cumple 3; a4>b4 responde al 13
+b1>c1 implica 2; b2>c2 acelera con 4; b3>c3 permite usar 3; b4>c4 da 13
+c1>d1 en el 2; c2>d2 llega 4; c4>d3 es la velocidad de 13
+T Energía al rodar|Total
+r Moneda o disco|(3/4)·m·v²|6
+r Esfera maciza|(7/10)·m·v²|6
+@mecanica-09|Oscilador|Parámetro|Periodo o frecuencia|Dato
+a1=Muelle; a2=Péndulo simple; a3=Péndulo físico; a4=Amortiguado
+b1=m y k; b2=L y g; b3=I y distancia d; b4=β frente a ω₀
+c1=2π·√(m/k); c2=2π·√(L/g); c3=2π·√(I/(Mgd)); c4=Crítico si β = ω₀
+d1=Doble masa: √2; d2=No depende de la masa; d3=Varilla de 1 m: 1,64 s; d4=Sobreamortiguado: sin oscilar
+a1>b1 depende de 1; a2>b2 depende de 3; a3>b3 depende de 8; a4>b4 se clasifica por 10
+b1>c1 da 1; b2>c2 da 3; b3>c3 da 8; b4>c4 es 10
+c1>d1 con 1; c2>d2 por eso 3; c3>d3 da 8; b4>d4 si β es mayor 9
+T Amortiguamiento|Comportamiento
+r Crítico|Vuelve lo antes posible sin oscilar|9,10
+r Sobreamortiguado|Vuelve más despacio|9
+@mecanica-10|Ley|Magnitud|Fórmula|Dato
+a1=Kepler; a2=Energía; a3=Campo de una esfera; a4=Relatividad
+b1=Periodo; b2=Velocidad de escape; b3=g dentro y fuera; b4=Radio de Schwarzschild
+c1=T² ∝ a³; c2=√(2GM/R); c3=Dentro: g ∝ r; c4=2GM/c²
+d1=Marte: 1,88 años; d2=11,2 km/s; d3=Túnel: 42 min; d4=Sol: 3 km
+a1>b1 relaciona el 1; a2>b2 permite hallar la 5; a3>b3 distingue 7,9; a4>b4 define el 10
+b1>c1 cumple 1; b2>c2 vale 5; b3>c3 varía 7; b4>c4 vale 10
+c1>d1 da 1; c2>d2 en la Tierra 22; c3>d3 da un 8; c4>d4 da 10
+T Radio de Schwarzschild|Valor
+r Sol|3 km|10
+r Tierra|8,8 mm|10
+@mecanica-11|Simetría o función|Principio|Expresión|Se conserva
+a1=Traslación en el espacio; a2=Traslación en el tiempo; a3=Rotación; a4=Lagrangiana
+b1=Noether; b2=Hamilton: acción estacionaria; b3=Legendre
+c1=p = ∂L/∂q̇; c2=L = T − V; c3=Hamiltoniana H
+d1=Momento lineal; d2=Energía; d3=Momento angular
+a1>b1 es una simetría de 5,6; a2>b1 es una simetría de 5,6; a3>b1 es una simetría de 5,6; a4>b2 cumple el principio 1; a4>b3 se transforma con 3
+b2>c2 usa 1; b3>c3 da la 3; b3>c1 emplea 2
+b1>d1 por traslación 6; b1>d2 por el tiempo 6; b1>d3 por rotación 6
+T Corchetes de Poisson|Propiedad
+r Intercambio|[u,v] = −[v,u]|7
+r Paso a la cuántica|iħ por el corchete|8
+@mecanica-12|Efecto|Fórmula|Ejemplo|Consecuencia
+a1=Tiempo; a2=Longitud; a3=Velocidades; a4=Simultaneidad
+b1=γ·τ; b2=L₀/γ; b3=(u + v)/(1 + uv/c²); b4=v = c²·Δt/Δx
+c1=Péndulo a 0,96c: 10,7 s; c2=c/2: 0,866·L₀; c3=0,5c y 0,5c: 0,8c; c4=600 m: 0,4c
+d1=Los muones llegan más lejos; d2=Con c, siempre c; d3=Depende del observador
+a1>b1 se dilata a 1; a2>b2 se contrae a 2; a3>b3 se suman con 4; a4>b4 se logra con 7
+b1>c1 da 1; b2>c2 da 2; b3>c3 da 4; b4>c4 da 7
+b1>d1 por eso 3; b3>d2 da 4; b4>d3 muestra que 6
+T Factor de Lorentz|γ
+r 0,6c|1,25|15
+r 0,8c|1,67|15
+@mecanica-13|Partícula|Magnitud|Fórmula|Ejemplo
+a1=Con masa; a2=Sin masa o ultrarrelativista; a3=En un acelerador circular
+b1=Energía cinética; b2=Momento; b3=Energía total
+c1=(γ − 1)·m·c²; c2=γ·m·v; c3=E ≈ p·c; c4=p = 0,3·B·R
+d1=Protón de 100 MeV: 0,428c; d2=A 0,8c: 1/0,6; d3=1 T y 60 cm: 0,18
+a1>b1 tiene 2; a1>b2 tiene 4; a2>b3 cumple 5; a3>b2 se guía según su 10
+b1>c1 vale 2; b2>c2 vale 4; b3>c3 vale 5; b2>c4 en un sincrotrón 10
+c1>d1 da 2; c2>d2 frente al clásico 4; c4>d3 da 10
+T Doblar B en un ciclotrón|Cambio
+r Energía cinética máxima|Se cuadruplica|11
+r Energía a igual velocidad del deuterón|El doble que el protón|12
+@mecanica-14|Idea|Consecuencia|Medida|Dato
+a1=Principio de equivalencia; a2=Ecuaciones de Einstein; a3=Métrica que cambia
+b1=Corrimiento gravitatorio; b2=Curvatura; b3=Ondas gravitacionales
+c1=Pound y Rebka; c2=Mercurio y desvío de la luz; c3=LIGO
+d1=Δf/f = g·h/c²; d2=6 de 10 son dinámicas; d3=2 polarizaciones
+a1>b1 predice el 7,8; a2>b2 relacionan materia y 5; a3>b3 produce 3
+b1>c1 lo comprobaron 2; b2>c2 se comprueba con 7; b3>c3 las detectó 9
+c1>d1 midieron 2; a2>d2 de ellas 4; b3>d3 tienen 3
+T Pruebas|De qué teoría
+r Luz invariante en sistemas inerciales|Relatividad especial|1
+r Precesión de Mercurio|Relatividad general|7
+@mecanica-15|Principio|Fórmula|Aplicación|Dato
+a1=Arquímedes; a2=Pascal; a3=Presión con la profundidad
+b1=Empuje por volumen sumergido; b2=F₁/A₁ = F₂/A₂; b3=P₀ + ρ·g·h
+c1=Flotar; c2=Peso aparente; c3=Elevador hidráulico; c4=Fuerza en una presa
+d1=Iceberg: asoma un 10 %; d2=1500 kg con 147 N; d3=A 2L/3 de profundidad
+a1>b1 da el 6; a2>b2 da 2; a3>b3 da 1
+b1>c1 iguala al peso al 3; b1>c2 se resta en el 5; b2>c3 se usa en el 2; b3>c4 integrada da la 10
+c1>d1 en el 3; c3>d2 levanta 2; c4>d3 actúa 10
+T Fracción sumergida|Densidades|Resultado
+r Iceberg|Mar|Asoma un 10 %|3
+r Cuerpo en general|Agua|ρ_cuerpo/ρ_líquido|3
+@mecanica-16|Principio|Condición|Fórmula|Aplicación
+a1=Continuidad; a2=Bernoulli
+b1=Tubo que se estrecha; b2=Orificio en un depósito; b3=Punto de parada
+c1=A₁v₁ = A₂v₂; c2=v = √(2gh); c3=v = √(2ΔP/ρ)
+d1=Venturi; d2=Pitot; d3=Vaciado de un depósito; d4=Válvula cardiaca
+a1>b1 obliga a acelerar en el 1; a2>b1 hace bajar la presión en el 3; a2>b2 se aplica al 5; a2>b3 se aplica al 9
+b1>c1 cumple 1; b2>c2 da 5; b3>c3 da 9
+c1>d1 mide caudal con el 8; c3>d2 es el 9; c2>d3 determina el 11; b1>d4 sirve en una 15
+T En un estrechamiento horizontal|Cambio
+r Velocidad|Aumenta|3
+r Presión|Disminuye|3
+@mecanica-17|Situación|Ley|Fórmula|Consecuencia
+a1=Tubo laminar; a2=Esfera en un fluido; a3=Régimen del flujo; a4=Dos placas
+b1=Poiseuille; b2=Stokes; b3=Reynolds; b4=Newton de la viscosidad
+c1=Q ∝ r⁴; c2=6πηrv; c3=2·ρ·v·r/η; c4=η·A·v/d
+d1=Triple diámetro: 81 veces más; d2=Velocidad límite; d3=Laminar bajo 2000
+a1>b1 cumple 1; a2>b2 cumple 6; a3>b3 se decide con 3; a4>b4 cumplen 9
+b1>c1 da 1; b2>c2 da 6; b3>c3 vale 3; b4>c4 da 9
+c1>d1 por eso 1; c2>d2 iguala al peso en la 7; c3>d3 es 13
+T Viscosidad al calentar|Cambio
+r Líquidos|Disminuye|10
+r Gases|Aumenta|15
+@mecanica-18|Fenómeno|Ley|Fórmula|Ejemplo
+a1=Capilaridad; a2=Gota y pompa; a3=Tracción; a4=Compresión
+b1=Jurin; b2=Laplace; b3=Young; b4=Módulo K
+c1=2σ·cos θ/(ρ·g·r); c2=2σ/r y 4σ/r; c3=(F/A)/(ΔL/L); c4=−V·ΔP/ΔV
+d1=25 μm: 0,594 m; d2=5 cm: 3,2 Pa; d3=Y = 3K·(1 − 2σ)
+a1>b1 cumple 1; a2>b2 cumplen 2,3; a3>b3 se mide con 6; a4>b4 se mide con 9
+b1>c1 da 1; b2>c2 da 2; b3>c3 vale 6; b4>c4 vale 9
+c1>d1 da 1; c2>d2 en la pompa 2; b3>d3 se relaciona por 10; b4>d3 se relaciona por 10
+T Exceso de presión|Superficies|Valor
+r Gota|Una|2σ/r|2
+r Pompa|Dos|4σ/r|2

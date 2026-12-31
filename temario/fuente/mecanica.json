@@ -1,0 +1,3462 @@
+{
+ "asig": "mecanica",
+ "temas": [
+  {
+   "id": "mecanica-01",
+   "nombre": "Unidades, dimensiones y constantes",
+   "resumen": "Unidades básicas del SI, conversiones y análisis dimensional.",
+   "hechos": [
+    {
+     "texto": "Unidades básicas: metro, kilogramo, segundo, amperio, kelvin, candela y mol.",
+     "preguntas": [
+      "2019-001",
+      "2010-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desde 2019, el kilogramo se define con la constante de Planck. El SI se basa en siete constantes.",
+     "preguntas": [
+      "2023-001",
+      "2021-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "1 kWh = 3,6 MJ. 1 erg = 10⁻⁷ J. 20 kWh al año son 2,28 W.",
+     "preguntas": [
+      "2011-150",
+      "2011-020",
+      "2026-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "G se mide en N·m²/kg²; sus dimensiones son M⁻¹L³T⁻².",
+     "preguntas": [
+      "2014-017",
+      "2010-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "1 pársec = 3,26 años luz = 3,086·10¹⁶ m: distancia desde la que 1 UA se ve con 1 segundo de arco.",
+     "preguntas": [
+      "2010-005",
+      "2013-017",
+      "2023-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dimensiones: se igualan los exponentes de M, L y T en los dos lados.",
+     "preguntas": [
+      "2019-002",
+      "2020-003",
+      "2024-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tensión superficial se mide en N/m o en erg/cm². La viscosidad tiene dimensiones ML⁻¹T⁻¹.",
+     "preguntas": [
+      "2012-029",
+      "2018-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "3000 rev/min son 314 rad/s.",
+     "preguntas": [
+      "2011-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Manecillas del reloj: segundero, 0,105 rad/s; minutero, 1,74·10⁻³; horaria, 1,45·10⁻⁴.",
+     "preguntas": [
+      "2019-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "20 cm de agua son 14,7 mmHg o 1960 Pa.",
+     "preguntas": [
+      "2015-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad relativa y picnómetro: la masa de líquido se compara con la del mismo volumen de agua.",
+     "preguntas": [
+      "2012-032",
+      "2011-030",
+      "2020-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distancia entre iones del NaCl: se obtiene de la densidad y del número de Avogadro, 282 pm.",
+     "preguntas": [
+      "2015-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paneles, consumo y vehículos: se compara potencia por unidad de área, o consumo a·v + b·v².",
+     "preguntas": [
+      "2010-002",
+      "2013-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Prefijos",
+     "puntos": [
+      "pico 10⁻¹², nano 10⁻⁹, micro 10⁻⁶, giga 10⁹, tera 10¹²."
+     ]
+    },
+    {
+     "titulo": "Presión",
+     "puntos": [
+      "1 atm = 101 325 Pa = 760 mmHg = 10,3 m de agua."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué constante se define el kilogramo?",
+     "r": "Con la de Planck."
+    },
+    {
+     "p": "¿Cuántos años luz es un pársec?",
+     "r": "3,26."
+    },
+    {
+     "p": "¿Qué dimensiones tiene G?",
+     "r": "M⁻¹L³T⁻²."
+    },
+    {
+     "p": "¿Cuántos julios son 1 kWh?",
+     "r": "3,6·10⁶ J."
+    },
+    {
+     "p": "¿Qué dimensiones tiene la viscosidad?",
+     "r": "ML⁻¹T⁻¹."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-02",
+   "nombre": "Cinemática y movimiento relativo",
+   "resumen": "Derivar e integrar, tiro parabólico y composición de velocidades.",
+   "hechos": [
+    {
+     "texto": "La aceleración es la derivada de la velocidad; el desplazamiento es el área bajo la curva v-t.",
+     "preguntas": [
+      "2021-005",
+      "2019-014",
+      "2020-015",
+      "2021-010",
+      "2014-031",
+      "2021-176",
+      "2018-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Caída libre: h = gt²/2. En el segundo n se recorre g·(n − 1/2).",
+     "preguntas": [
+      "2011-008",
+      "2015-008",
+      "2018-009",
+      "2018-008",
+      "2013-011",
+      "2013-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Altura máxima: v²/(2g). Con la mitad de velocidad, un cuarto de altura; la masa no influye.",
+     "preguntas": [
+      "2023-018",
+      "2022-011",
+      "2013-012",
+      "2018-009",
+      "2020-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alcance: R = v²·sen(2θ)/g, máximo a 45°. La altura máxima iguala al alcance con tg θ = 4.",
+     "preguntas": [
+      "2012-014",
+      "2019-009",
+      "2013-019",
+      "2018-017",
+      "2025-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el punto más alto, el radio de curvatura es v_x²/g.",
+     "preguntas": [
+      "2023-015",
+      "2013-018",
+      "2012-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bombas desde dos alturas: v·√h es constante. Con el cuádruple de altura, la mitad de velocidad.",
+     "preguntas": [
+      "2018-012",
+      "2010-013",
+      "2025-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Movimiento horizontal y vertical son independientes.",
+     "preguntas": [
+      "2012-015",
+      "2015-042",
+      "2018-014",
+      "2025-025",
+      "2025-023",
+      "2015-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad relativa: se suman los vectores. Río, viento y aviones.",
+     "preguntas": [
+      "2015-013",
+      "2012-001",
+      "2013-036",
+      "2021-013",
+      "2020-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dentro de un ascensor acelerado hacia arriba, g efectiva = g + a. A velocidad constante no cambia nada.",
+     "preguntas": [
+      "2014-026",
+      "2019-024",
+      "2011-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad media con tramos iguales: 2v₁v₂/(v₁ + v₂). Con 5 y 20 km/h, 8.",
+     "preguntas": [
+      "2021-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Encuentros: distancia = velocidad por tiempo de cierre. Con eco, se suma la ida y la vuelta.",
+     "preguntas": [
+      "2023-024",
+      "2018-013",
+      "2011-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Frenado: d = v²/(2a) o v²/(2μg); tiempo = v/(μg).",
+     "preguntas": [
+      "2019-026",
+      "2022-014",
+      "2011-049"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Movimiento circular",
+     "puntos": [
+      "Aceleración normal v²/r = ω²r; tangencial, α·r."
+     ]
+    },
+    {
+     "titulo": "Coordenadas polares",
+     "puntos": [
+      "a = (r̈ − rθ̇²)·u_r + (rθ̈ + 2ṙθ̇)·u_θ.",
+      "Con aceleración constante, v² = v₀² + 2·a·d."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué ángulo es máximo el alcance?",
+     "r": "45°."
+    },
+    {
+     "p": "¿Qué altura alcanza un lanzamiento vertical?",
+     "r": "v²/(2g)."
+    },
+    {
+     "p": "¿Qué distancia recorre un cuerpo en el segundo n?",
+     "r": "g·(n − 1/2)."
+    },
+    {
+     "p": "¿Qué gravedad se nota en un ascensor que acelera hacia arriba?",
+     "r": "g + a."
+    },
+    {
+     "p": "¿Cuál es el radio de curvatura en lo alto de la parábola?",
+     "r": "v_x²/g."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-03",
+   "nombre": "Movimiento circular, curvas y fuerzas ficticias",
+   "resumen": "Peralte, péndulo cónico, centrifugadoras y Coriolis.",
+   "hechos": [
+    {
+     "texto": "En el movimiento circular uniforme, el módulo de la velocidad es constante y la aceleración es normal.",
+     "preguntas": [
+      "2013-028",
+      "2020-012",
+      "2020-010",
+      "2015-021",
+      "2018-005",
+      "2021-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aceleración total: √((α·r)² + (ω²·r)²).",
+     "preguntas": [
+      "2013-027",
+      "2018-019",
+      "2015-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Curva plana: v = √(μgr). Peralte sin rozamiento: v = √(r·g·tg θ).",
+     "preguntas": [
+      "2012-022",
+      "2015-027",
+      "2015-016",
+      "2014-007",
+      "2020-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Peralte con rozamiento: v² = g·R·(tg θ + μ)/(1 − μ·tg θ).",
+     "preguntas": [
+      "2026-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuerpo pegado a la pared de un cilindro que gira: ω² ≥ g/(μR).",
+     "preguntas": [
+      "2014-024",
+      "2026-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plataforma: r_max = μg/ω².",
+     "preguntas": [
+      "2019-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Péndulo cónico: v² = r·g·tg θ. Masa con muelle: k·Δx = m·ω²·r.",
+     "preguntas": [
+      "2010-003",
+      "2011-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Círculo vertical: en lo alto, v_min = √(gR).",
+     "preguntas": [
+      "2013-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Centrifugadora: ω²r/g. A 100 rev/s y 6 cm, 2400 g.",
+     "preguntas": [
+      "2024-034",
+      "2015-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuerzas ficticias en un sistema que gira: Coriolis, centrífuga y Euler.",
+     "preguntas": [
+      "2010-001",
+      "2013-016",
+      "2014-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coriolis desvía hacia la derecha en el hemisferio norte. Un cuerpo que cae se desvía al este.",
+     "preguntas": [
+      "2022-201",
+      "2018-007",
+      "2024-021",
+      "2010-032",
+      "2015-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ángulo del hilo en un avión que acelera: a = g·tg θ. Con 22°, 3,96 m/s².",
+     "preguntas": [
+      "2018-016",
+      "2014-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para ver el Sol siempre al sur a 40° de latitud hay que volar al oeste a 1276 km/h.",
+     "preguntas": [
+      "2015-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Piñón y plato: ω·r se conserva en la cadena.",
+     "preguntas": [
+      "2011-047",
+      "2012-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coriolis",
+     "puntos": [
+      "a = −2·ω × v. Centrífuga: −ω × (ω × r)."
+     ]
+    },
+    {
+     "titulo": "Péndulo cónico",
+     "puntos": [
+      "Periodo: 2π·√(L·cos θ/g)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la velocidad en un peralte sin rozamiento?",
+     "r": "√(r·g·tg θ)."
+    },
+    {
+     "p": "¿Qué velocidad mínima hace falta en lo alto de un círculo?",
+     "r": "√(gR)."
+    },
+    {
+     "p": "¿Hacia dónde se desvía un cuerpo que cae?",
+     "r": "Al este."
+    },
+    {
+     "p": "¿Qué fuerzas ficticias hay en un sistema que gira?",
+     "r": "Coriolis, centrífuga y Euler."
+    },
+    {
+     "p": "¿Cómo se mide la aceleración con un péndulo colgado?",
+     "r": "a = g·tg θ."
+    },
+    {
+     "p": "¿Cuánto vale la aceleración de Coriolis?",
+     "r": "−2·ω × v."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-04",
+   "nombre": "Leyes de Newton y rozamiento",
+   "resumen": "Cuerdas, poleas, planos inclinados, contacto entre bloques y velocidad límite.",
+   "hechos": [
+    {
+     "texto": "Tercera ley en un sistema aislado: aceleraciones opuestas y con cociente constante.",
+     "preguntas": [
+      "2011-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bloques en contacto: a = F/(m₁ + m₂) y la fuerza de contacto es m₂·a.",
+     "preguntas": [
+      "2018-027",
+      "2021-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bloque sobre la mesa y bloque colgado: a = (m₂ − μm₁)·g/(m₁ + m₂). Con m y 2m sin rozamiento, 2g/3.",
+     "preguntas": [
+      "2013-014",
+      "2020-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Atwood con polea: a = (m₂ − m₁)·g/(m₁ + m₂ + I/R²).",
+     "preguntas": [
+      "2011-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rozamiento estático: iguala a la fuerza aplicada hasta μ_s·N. Con 100 kg y 100 N, 100 N.",
+     "preguntas": [
+      "2020-024",
+      "2022-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plano inclinado: empieza a deslizar con tg θ = μ_s.",
+     "preguntas": [
+      "2019-010",
+      "2015-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vuelco: ocurre si el momento de la fuerza supera al del peso. Para una caja, a_max = g·(base/altura).",
+     "preguntas": [
+      "2010-007",
+      "2020-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuerza en ascensores: T = m·(g + a).",
+     "preguntas": [
+      "2018-026",
+      "2014-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tensión en un péndulo: T = m·g·cos θ + m·v²/L. Desde la mitad de la altura, 2mg en el punto más bajo.",
+     "preguntas": [
+      "2020-026",
+      "2014-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuerda con masa: la tensión crece con la masa que cuelga, m·g·y/L. Parte que puede colgar de una mesa: μL/(1 + μ).",
+     "preguntas": [
+      "2024-015",
+      "2018-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad límite: el rozamiento crece con la velocidad hasta igualar al peso. Con fuerza ∝ v², v = √(2mg/(ρAC)).",
+     "preguntas": [
+      "2012-026",
+      "2026-013",
+      "2025-011",
+      "2014-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuerza variable: m·dv = F·dt, y se integra.",
+     "preguntas": [
+      "2014-027",
+      "2021-003",
+      "2025-018",
+      "2020-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Equilibrio de tres fuerzas: se descomponen. Semáforo de 122 N con cables a 37° y 53°: 73,4 y 97,4 N.",
+     "preguntas": [
+      "2012-020",
+      "2015-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una fuerza aplicada de golpe a un hilo elástico lo rompe con la mitad del valor estático.",
+     "preguntas": [
+      "2011-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Subida a velocidad constante: la fuerza neta del suelo sobre las ruedas equilibra m·g·sen θ.",
+     "preguntas": [
+      "2022-016"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rozamiento cinético",
+     "puntos": [
+      "F = μ_k·N, menor que el estático máximo e independiente del área."
+     ]
+    },
+    {
+     "titulo": "Cohetes",
+     "puntos": [
+      "Empuje = u·dm/dt. Para despegar: u·dm/dt ≥ M₀·g."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale el rozamiento estático?",
+     "r": "Lo que la fuerza aplicada, hasta μ_s·N."
+    },
+    {
+     "p": "¿Con qué ángulo empieza a deslizar un cuerpo?",
+     "r": "tg θ = μ_s."
+    },
+    {
+     "p": "¿Cuál es la tensión en un ascensor que acelera hacia arriba?",
+     "r": "m·(g + a)."
+    },
+    {
+     "p": "¿Por qué hay velocidad límite?",
+     "r": "Porque el rozamiento crece con la velocidad."
+    },
+    {
+     "p": "¿Cuánto empuja un cohete?",
+     "r": "u·dm/dt."
+    },
+    {
+     "p": "¿Qué fracción de cuerda puede colgar de una mesa?",
+     "r": "μ/(1 + μ)."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-05",
+   "nombre": "Trabajo, energía y potencia",
+   "resumen": "Teorema de la energía, fuerzas conservativas y potencia de motores.",
+   "hechos": [
+    {
+     "texto": "Trabajo = fuerza por desplazamiento por coseno. Es el área bajo F-x.",
+     "preguntas": [
+      "2010-008",
+      "2025-026",
+      "2014-025",
+      "2013-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una fuerza conservativa no hace trabajo neto en un camino cerrado y deriva de un potencial: F = −∇U.",
+     "preguntas": [
+      "2024-201",
+      "2025-012",
+      "2026-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "dT/dt = F·v.",
+     "preguntas": [
+      "2023-017",
+      "2019-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Equilibrio: dU/dx = 0. Con U = 0,6x + 2,4/x, x = 2 m.",
+     "preguntas": [
+      "2012-016",
+      "2013-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia = trabajo/tiempo = F·v. 800 N a 10 m en 20 s: 400 W.",
+     "preguntas": [
+      "2015-030",
+      "2011-035",
+      "2015-014",
+      "2011-012",
+      "2015-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencia de giro: M·ω. 675 N·m a 3700 rev/min, 262 kW.",
+     "preguntas": [
+      "2014-008",
+      "2013-034",
+      "2014-001",
+      "2021-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rodadura ∝ v y aire ∝ v³ en potencia: con el doble de velocidad, 6 + 4 kW pasan a 12 + 32 = 44 kW.",
+     "preguntas": [
+      "2018-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A potencia constante, v ∝ √t.",
+     "preguntas": [
+      "2018-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conservación: m·g·h = m·v²/2.",
+     "preguntas": [
+      "2019-023",
+      "2011-007",
+      "2013-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muelle: k·x²/2 pasa a energía cinética, potencial o rozamiento.",
+     "preguntas": [
+      "2012-023",
+      "2019-020",
+      "2024-029",
+      "2023-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cadena que cae de la mesa con la mitad colgando: v = √(3gL/4).",
+     "preguntas": [
+      "2024-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cadena que se levanta a velocidad constante: F = u·v·(v + g·t).",
+     "preguntas": [
+      "2011-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuerza de un campo sobre una carga: energía entre distancia. 2,5 keV en 80 cm: 5·10⁻¹⁶ N.",
+     "preguntas": [
+      "2013-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión media en un cañón: m·v²/(2·A·L).",
+     "preguntas": [
+      "2021-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aerogenerador: P = η·ρ·A·v³/2. Con 40 m, 12 m/s y 15 %: 0,78 MW.",
+     "preguntas": [
+      "2025-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rebotes",
+     "puntos": [
+      "Distancia total con restitución e: en unidades de v²/g, 1/(1 − e²)."
+     ]
+    },
+    {
+     "titulo": "Tres pasos",
+     "puntos": [
+      "Elige dos instantes, escribe la energía en cada uno y resta el trabajo del rozamiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es una fuerza conservativa?",
+     "r": "La que no hace trabajo neto en un camino cerrado."
+    },
+    {
+     "p": "¿Cuál es la potencia de un motor que gira?",
+     "r": "M·ω."
+    },
+    {
+     "p": "¿Cómo depende la potencia del viento de la velocidad?",
+     "r": "Con su cubo."
+    },
+    {
+     "p": "¿Cómo crece v a potencia constante?",
+     "r": "Como √t."
+    },
+    {
+     "p": "¿Dónde está el equilibrio en una curva de potencial?",
+     "r": "Donde dU/dx = 0."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-06",
+   "nombre": "Momento lineal, choques y centro de masas",
+   "resumen": "Conservación del momento, choques elásticos e inelásticos y posición del centro de masas.",
+   "hechos": [
+    {
+     "texto": "En todo choque sin fuerzas externas se conserva el momento, también en el inelástico.",
+     "preguntas": [
+      "2018-024",
+      "2014-003",
+      "2026-017",
+      "2021-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Choque inelástico total: la energía perdida es la del movimiento relativo, μ·v_rel²/2.",
+     "preguntas": [
+      "2011-003",
+      "2019-017",
+      "2013-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Elástico en una dimensión: v₁ = (m₁ − m₂)·v/(m₁ + m₂). Las velocidades relativas se invierten.",
+     "preguntas": [
+      "2023-005",
+      "2020-016",
+      "2015-044",
+      "2021-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coeficiente de restitución: velocidad relativa de separación entre la de aproximación.",
+     "preguntas": [
+      "2022-021",
+      "2018-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Impulso = cambio de momento: 0,70 kg a 5 m/s, 3,5 N·s.",
+     "preguntas": [
+      "2020-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Explosiones: el momento total no cambia y el centro de masas sigue su trayectoria.",
+     "preguntas": [
+      "2018-015",
+      "2024-011",
+      "2012-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin fuerzas externas, el centro de masas va a velocidad constante. Las fuerzas internas sí pueden cambiar la energía cinética.",
+     "preguntas": [
+      "2010-031",
+      "2023-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Personas en un bote o en hielo: m₁·d₁ = m₂·d₂.",
+     "preguntas": [
+      "2012-002",
+      "2015-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa que entra: M₀·v₀ = (M₀ + λt)·v.",
+     "preguntas": [
+      "2015-002",
+      "2011-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cohete en despegue: dm/dt = M₀·g/u.",
+     "preguntas": [
+      "2012-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Centro de masas por integración: ∫x·λdx/M. Semidisco: 4R/(3π).",
+     "preguntas": [
+      "2013-002",
+      "2018-002",
+      "2018-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disco con agujero: se resta la masa que falta. El centro se aleja del hueco: 5/3 cm.",
+     "preguntas": [
+      "2011-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esfera dura clásica: sección diferencial R²/4, total πR².",
+     "preguntas": [
+      "2024-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ladrillos apilados: el saliente máximo es la suma de L/2, L/4, L/6…",
+     "preguntas": [
+      "2022-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Equilibrio de barras: suma de momentos nula respecto a cualquier punto.",
+     "preguntas": [
+      "2018-022",
+      "2015-033",
+      "2011-037"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Masa reducida",
+     "puntos": [
+      "μ = m₁m₂/(m₁ + m₂)."
+     ]
+    },
+    {
+     "titulo": "Sistema del centro de masas",
+     "puntos": [
+      "En él, el momento total es 0; tras un choque elástico, cada partícula mantiene el módulo de su velocidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se conserva en un choque inelástico?",
+     "r": "El momento."
+    },
+    {
+     "p": "¿Qué energía se pierde en un choque inelástico total?",
+     "r": "μ·v_rel²/2."
+    },
+    {
+     "p": "¿Qué es el coeficiente de restitución?",
+     "r": "Velocidad relativa de separación entre la de aproximación."
+    },
+    {
+     "p": "¿Dónde está el centro de masas de un semidisco?",
+     "r": "A 4R/(3π) del diámetro."
+    },
+    {
+     "p": "¿Pueden las fuerzas internas mover el centro de masas?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuál es la sección total de una esfera dura clásica?",
+     "r": "πR²."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-07",
+   "nombre": "Momentos de inercia",
+   "resumen": "Valores de tablas y teorema de Steiner. Hay que saberlos de memoria.",
+   "hechos": [
+    {
+     "texto": "Esfera maciza 2MR²/5; esfera hueca 2MR²/3; su cociente es 3/5.",
+     "preguntas": [
+      "2012-011",
+      "2026-018",
+      "2014-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cilindro o aro delgado: MR². Cilindro macizo: MR²/2. Cilindro grueso: M(R₁² + R₂²)/2.",
+     "preguntas": [
+      "2011-029",
+      "2014-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Varilla: ML²/12 por el centro y ML²/3 por el extremo.",
+     "preguntas": [
+      "2013-037",
+      "2020-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Steiner: I = I_cm + M·d².",
+     "preguntas": [
+      "2023-020",
+      "2012-017",
+      "2026-014",
+      "2013-003",
+      "2019-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aro respecto a una tangente en su plano: 3MR²/2.",
+     "preguntas": [
+      "2012-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cilindro: los momentos axial y transversal son iguales si h² = 3a².",
+     "preguntas": [
+      "2013-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Radio de giro: I = MK². En un disco, K = R/√2.",
+     "preguntas": [
+      "2018-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden a igual masa y radio: esfera < disco < aro.",
+     "preguntas": [
+      "2022-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En cualquier punto de un sólido hay tres ejes principales de inercia.",
+     "preguntas": [
+      "2019-030",
+      "2011-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El giro alrededor del eje de momento intermedio es inestable.",
+     "preguntas": [
+      "2026-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el eje no es principal, L y ω tienen direcciones distintas. En un eje principal son paralelos.",
+     "preguntas": [
+      "2024-020",
+      "2023-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "T = (1/2)·Σ I_i·ω_i².",
+     "preguntas": [
+      "2011-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ángulos de Euler son tres e independientes. En el sistema del centro de masas se separan traslación y giro.",
+     "preguntas": [
+      "2014-037",
+      "2025-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ejes perpendiculares",
+     "puntos": [
+      "En una figura plana, I_z = I_x + I_y."
+     ]
+    },
+    {
+     "titulo": "Disco",
+     "puntos": [
+      "Disco respecto a un diámetro: MR²/4."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale I de una esfera maciza?",
+     "r": "2MR²/5."
+    },
+    {
+     "p": "¿Cuánto vale I de una varilla por el extremo?",
+     "r": "ML²/3."
+    },
+    {
+     "p": "¿Qué dice Steiner?",
+     "r": "I = I_cm + M·d²."
+    },
+    {
+     "p": "¿Qué giro es inestable?",
+     "r": "El del eje de momento intermedio."
+    },
+    {
+     "p": "¿Cuántos ejes principales hay en un punto?",
+     "r": "Tres."
+    },
+    {
+     "p": "¿Qué dice el teorema de los ejes perpendiculares?",
+     "r": "I_z = I_x + I_y en una figura plana."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-08",
+   "nombre": "Dinámica de rotación y momento angular",
+   "resumen": "Conservación de L, rodadura sin deslizar y giróscopo.",
+   "hechos": [
+    {
+     "texto": "Si el momento externo es 0, el momento angular se conserva.",
+     "preguntas": [
+      "2014-009",
+      "2014-002",
+      "2014-040",
+      "2019-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estrella que colapsa: T ∝ R² si la masa no cambia. El Sol con 5 km giraría en 0,11 ms.",
+     "preguntas": [
+      "2015-004",
+      "2019-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "M = I·α. Trabajo de giro: M·θ = ΔT.",
+     "preguntas": [
+      "2012-251",
+      "2012-012",
+      "2018-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rodadura sin deslizar: a = g·sen θ/(1 + I/(mR²)). La esfera llega antes; el aro, después.",
+     "preguntas": [
+      "2010-022",
+      "2014-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rodar sin deslizar no disipa energía, aunque haya rozamiento.",
+     "preguntas": [
+      "2020-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía al rodar: moneda, (3/4)·m·v²; esfera, (7/10)·m·v².",
+     "preguntas": [
+      "2020-020",
+      "2011-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esfera que empieza deslizando: al rodar tiene 5v₀/7.",
+     "preguntas": [
+      "2011-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bola de billar: hay que golpear a 7R/5 de altura. Con 5 cm de diámetro, 3,50 cm.",
+     "preguntas": [
+      "2024-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un plano sin rozamiento, la esfera baja sin girar: ω = 0.",
+     "preguntas": [
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barra que cae desde la horizontal: α = 3g/(2L).",
+     "preguntas": [
+      "2019-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barra con masas en los extremos: L = [Ml²/12 + (m₁ + m₂)·l²/4]·ω.",
+     "preguntas": [
+      "2024-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Partícula atada a un hilo por un agujero: L se conserva. Con la mitad de radio, el cuádruple de ω.",
+     "preguntas": [
+      "2023-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Giróscopo: Ω = m·g·d/(I·ω).",
+     "preguntas": [
+      "2014-032"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Relación entre traslación y giro",
+     "puntos": [
+      "v = ω·R solo si rueda sin deslizar."
+     ]
+    },
+    {
+     "titulo": "Energía cinética total",
+     "puntos": [
+      "T = m·v²/2 + I_cm·ω²/2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo se conserva el momento angular?",
+     "r": "Cuando el momento externo es nulo."
+    },
+    {
+     "p": "¿Quién baja antes rodando, la esfera o el aro?",
+     "r": "La esfera."
+    },
+    {
+     "p": "¿Con qué velocidad rueda una esfera lanzada deslizando a v₀?",
+     "r": "5v₀/7."
+    },
+    {
+     "p": "¿A qué altura se golpea una bola de billar para que ruede?",
+     "r": "A 7R/5."
+    },
+    {
+     "p": "¿Disipa energía la rodadura pura?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuál es la velocidad de precesión de un giróscopo?",
+     "r": "m·g·d/(I·ω)."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-09",
+   "nombre": "Oscilaciones",
+   "resumen": "Muelle, péndulos, amortiguamiento, resonancia y modos normales.",
+   "hechos": [
+    {
+     "texto": "Muelle: T = 2π·√(m/k). Con el doble de masa, √2 veces más.",
+     "preguntas": [
+      "2020-011",
+      "2021-019",
+      "2015-041",
+      "2013-013",
+      "2014-019",
+      "2024-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alargamiento en equilibrio: mg/k. De ahí, T = 2π·√(Δx/g).",
+     "preguntas": [
+      "2011-050",
+      "2012-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Péndulo simple: T = 2π·√(L/g). No depende de la masa ni, si es pequeña, de la amplitud.",
+     "preguntas": [
+      "2010-028",
+      "2010-053",
+      "2023-031",
+      "2014-015",
+      "2025-034",
+      "2023-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía: m·ω²·A²/2. Velocidad máxima: ω·A.",
+     "preguntas": [
+      "2022-026",
+      "2013-006",
+      "2022-017",
+      "2010-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía cinética media es la mitad de la total. Cinética y potencial se igualan en x = A/√2.",
+     "preguntas": [
+      "2012-043",
+      "2018-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencial parabólico; en el espacio de fases, una elipse.",
+     "preguntas": [
+      "2019-007",
+      "2019-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pequeñas oscilaciones: ω² = U''(x₀)/m.",
+     "preguntas": [
+      "2018-025",
+      "2015-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Péndulo físico: T = 2π·√(I/(Mgd)). Varilla de 1 m por el extremo, 1,64 s.",
+     "preguntas": [
+      "2025-027",
+      "2020-027",
+      "2022-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sobreamortiguado: vuelve sin oscilar y más despacio que en el caso crítico.",
+     "preguntas": [
+      "2011-032",
+      "2020-021",
+      "2026-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amortiguamiento crítico: β = ω₀, es decir, γ = 2·√(k·m).",
+     "preguntas": [
+      "2022-030",
+      "2015-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Forzado: amplitud = F₀/√(m²(ω₀² − ω²)² + b²ω²).",
+     "preguntas": [
+      "2015-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lissajous: la trayectoria se cierra si el cociente de frecuencias es racional.",
+     "preguntas": [
+      "2019-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Modos normales: tantos como grados de libertad. Las masas libres dan un modo de frecuencia 0.",
+     "preguntas": [
+      "2021-018",
+      "2025-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Densidad de probabilidad clásica: 1/(π·√(x₀² − x²)), mayor en los extremos.",
+     "preguntas": [
+      "2025-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reloj de péndulo: ΔT/T = ΔL/(2L) = −Δg/(2g).",
+     "preguntas": [
+      "2019-034",
+      "2011-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exponente de Liapunov negativo: movimiento no caótico.",
+     "preguntas": [
+      "2023-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cicloide: el periodo no depende de la amplitud, 4π·√(a/g).",
+     "preguntas": [
+      "2024-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alambre como muelle: k = Y·A/L. Péndulo de torsión: ω ∝ 1/√m.",
+     "preguntas": [
+      "2015-028",
+      "2015-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Calidad",
+     "puntos": [
+      "Q = 2π·energía/pérdida por ciclo = ω₀/Δω."
+     ]
+    },
+    {
+     "titulo": "Muelles",
+     "puntos": [
+      "En serie, 1/k = 1/k₁ + 1/k₂. En paralelo, k = k₁ + k₂."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el periodo de un muelle?",
+     "r": "2π·√(m/k)."
+    },
+    {
+     "p": "¿De qué no depende el periodo de un péndulo simple?",
+     "r": "De la masa."
+    },
+    {
+     "p": "¿Dónde se igualan energía cinética y potencial?",
+     "r": "En x = A/√2."
+    },
+    {
+     "p": "¿Cuál es la condición de amortiguamiento crítico?",
+     "r": "β = ω₀."
+    },
+    {
+     "p": "¿Cómo se halla ω en un potencial cualquiera?",
+     "r": "ω² = U''(x₀)/m."
+    },
+    {
+     "p": "¿Qué significa un exponente de Liapunov negativo?",
+     "r": "Que no hay caos."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-10",
+   "nombre": "Gravitación y órbitas",
+   "resumen": "Kepler, velocidad de escape, campo de esferas y agujeros negros.",
+   "hechos": [
+    {
+     "texto": "Tercera ley: T² ∝ a³. Venus, 0,6 años; Marte, 1,88; Júpiter, 11,9.",
+     "preguntas": [
+      "2014-036",
+      "2010-038",
+      "2022-007",
+      "2011-021",
+      "2024-010",
+      "2015-009",
+      "2011-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "M = 4π²·a³/(G·T²).",
+     "preguntas": [
+      "2012-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Segunda ley: el momento angular se conserva. Entre d y 4d, la velocidad cae a un cuarto.",
+     "preguntas": [
+      "2013-004",
+      "2019-033",
+      "2025-017",
+      "2015-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Órbita circular: v = √(GM/r). A 385 km, 92 min.",
+     "preguntas": [
+      "2015-025",
+      "2026-020",
+      "2015-005",
+      "2021-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad de escape: √(2GM/R). A igual densidad, proporcional a R.",
+     "preguntas": [
+      "2011-024",
+      "2011-019",
+      "2014-041",
+      "2024-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "g en la superficie: GM/R² ∝ ρ·R. Con 3 masas y 2 radios, 3/4 de g.",
+     "preguntas": [
+      "2020-028",
+      "2014-021",
+      "2026-009",
+      "2013-032",
+      "2019-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dentro de una esfera homogénea, g ∝ r.",
+     "preguntas": [
+      "2012-013",
+      "2013-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Túnel por el centro: movimiento armónico; cruzar la Tierra lleva 42 min.",
+     "preguntas": [
+      "2019-031",
+      "2023-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuera de una esfera, hueca o maciza, el campo es GM/r². El dato oficial de R²/r² supone otra lectura.",
+     "preguntas": [
+      "2011-001",
+      "2011-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Radio de Schwarzschild: 2GM/c². Sol, 3 km; Tierra, 8,8 mm.",
+     "preguntas": [
+      "2013-007",
+      "2011-018",
+      "2022-092",
+      "2024-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación de Hawking es inversamente proporcional a la masa.",
+     "preguntas": [
+      "2010-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Órbitas cerradas solo con potencial −1/r o r² (Bertrand). Con repulsión, hipérbolas.",
+     "preguntas": [
+      "2024-018",
+      "2019-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un campo central conserva L y la energía.",
+     "preguntas": [
+      "2024-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Puntos de Lagrange: cinco.",
+     "preguntas": [
+      "2025-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Límite de Roche: distancia mínima antes de que las mareas rompan el objeto.",
+     "preguntas": [
+      "2026-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las estrellas externas de una galaxia giran igual de rápido que las internas: materia oscura.",
+     "preguntas": [
+      "2019-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con todas las longitudes al doble y la misma densidad, el año no cambia.",
+     "preguntas": [
+      "2019-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Choque con la Tierra: el parámetro de impacto límite es d² = R²(1 + 2GM/(R·v²)).",
+     "preguntas": [
+      "2024-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos masas iguales en y = ±a: campo en el eje, 2GMx/(x² + a²)^(3/2).",
+     "preguntas": [
+      "2019-036",
+      "2023-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clases espectrales: O, B, A, F, G, K, M, de caliente a fría.",
+     "preguntas": [
+      "2021-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Energía de una órbita",
+     "puntos": [
+      "E = −GMm/(2a). La cinética media es la mitad de la potencial, con signo contrario."
+     ]
+    },
+    {
+     "titulo": "Datos",
+     "puntos": [
+      "Geoestacionaria: 36 000 km de altura. Escape de la Tierra: 11,2 km/s."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice la tercera ley de Kepler?",
+     "r": "T² es proporcional a a³."
+    },
+    {
+     "p": "¿Cuál es la velocidad de escape?",
+     "r": "√(2GM/R)."
+    },
+    {
+     "p": "¿Cómo varía g dentro de una esfera homogénea?",
+     "r": "Es proporcional a r."
+    },
+    {
+     "p": "¿Cuál es el radio de Schwarzschild del Sol?",
+     "r": "3 km."
+    },
+    {
+     "p": "¿Qué potenciales dan siempre órbitas cerradas?",
+     "r": "−1/r y r²."
+    },
+    {
+     "p": "¿Cuánto vale la energía de una órbita?",
+     "r": "−GMm/(2a)."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-11",
+   "nombre": "Mecánica analítica y simetrías",
+   "resumen": "Lagrangiana, hamiltoniana, corchetes de Poisson y teorema de Noether.",
+   "hechos": [
+    {
+     "texto": "L = T − V. Las ecuaciones salen del principio de Hamilton, que hace estacionaria la acción.",
+     "preguntas": [
+      "2026-011",
+      "2021-012",
+      "2019-004",
+      "2023-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Momento generalizado: p = ∂L/∂q̇. En polares, p_θ = m·r²·θ̇.",
+     "preguntas": [
+      "2026-010",
+      "2025-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "L y H se relacionan por una transformada de Legendre.",
+     "preguntas": [
+      "2022-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Añadir a L una derivada total, como f(x)·ẋ, no cambia el movimiento.",
+     "preguntas": [
+      "2021-008",
+      "2019-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Noether: a cada simetría continua le corresponde una magnitud conservada, en mecánica clásica y cuántica.",
+     "preguntas": [
+      "2024-024",
+      "2010-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Traslación en el espacio: momento. Traslación en el tiempo: energía. Rotación: momento angular.",
+     "preguntas": [
+      "2013-005",
+      "2012-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corchetes de Poisson: antisimétricos, [u,v] = −[v,u], y cumplen la identidad de Jacobi.",
+     "preguntas": [
+      "2020-006",
+      "2010-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El conmutador cuántico es iħ por el corchete de Poisson.",
+     "preguntas": [
+      "2023-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inversa de una transformación canónica es canónica. Q = q + p³, P = p lo es.",
+     "preguntas": [
+      "2010-014",
+      "2025-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hamilton-Jacobi: H + ∂S/∂t = 0. En un sistema conservativo, la acción varía linealmente con el tiempo final.",
+     "preguntas": [
+      "2013-026",
+      "2018-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sistema regular: la matriz de segundas derivadas de L respecto a las velocidades tiene inversa.",
+     "preguntas": [
+      "2020-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuenta en un anillo que gira: H se conserva, pero no coincide con la energía mecánica.",
+     "preguntas": [
+      "2025-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Virial: 2⟨T⟩ = ⟨r·∇V⟩. Con U = A·r^k, 2⟨T⟩ = k⟨U⟩.",
+     "preguntas": [
+      "2019-003",
+      "2020-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con una fuerza central extra, las ecuaciones de Lagrange dan el término en r y en θ.",
+     "preguntas": [
+      "2023-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones de Hamilton",
+     "puntos": [
+      "q̇ = ∂H/∂p; ṗ = −∂H/∂q."
+     ]
+    },
+    {
+     "titulo": "Coordenada cíclica",
+     "puntos": [
+      "Si L no depende de q, su momento p se conserva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la lagrangiana?",
+     "r": "L = T − V."
+    },
+    {
+     "p": "¿Qué relaciona simetrías y conservación?",
+     "r": "El teorema de Noether."
+    },
+    {
+     "p": "¿Qué se conserva por invariancia en el tiempo?",
+     "r": "La energía."
+    },
+    {
+     "p": "¿Qué transformada une L y H?",
+     "r": "La de Legendre."
+    },
+    {
+     "p": "¿Cómo se relaciona el conmutador con el corchete de Poisson?",
+     "r": "Es iħ veces el corchete."
+    },
+    {
+     "p": "¿Qué pasa si L no depende de una coordenada?",
+     "r": "Se conserva su momento."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-12",
+   "nombre": "Relatividad especial: tiempo, longitud y velocidades",
+   "resumen": "Dilatación, contracción, simultaneidad y suma de velocidades.",
+   "hechos": [
+    {
+     "texto": "γ = 1/√(1 − β²). Tiempo dilatado: γ·τ. Péndulo de 3 s a 0,96c: 10,7 s.",
+     "preguntas": [
+      "2021-089",
+      "2026-102",
+      "2018-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Longitud contraída: L₀/γ. Con c/2, 0,866·L₀; con 3c/5, 0,8·L₀.",
+     "preguntas": [
+      "2011-067",
+      "2013-170",
+      "2018-044",
+      "2010-021",
+      "2025-106",
+      "2021-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distancia que recorre una partícula: γ·β·c·τ. Pion a 0,99c, 54,8 m.",
+     "preguntas": [
+      "2014-187",
+      "2013-147",
+      "2022-099",
+      "2026-101",
+      "2025-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Suma de velocidades: (u + v)/(1 + uv/c²). Dos veces 0,5c dan 0,8c; con c, siempre c.",
+     "preguntas": [
+      "2025-103",
+      "2026-100",
+      "2014-190",
+      "2014-191",
+      "2012-175",
+      "2014-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidades perpendiculares: la transversal se divide por γ. 0,90c y 0,75c dan 0,96c.",
+     "preguntas": [
+      "2011-064",
+      "2013-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos sucesos simultáneos en un sistema no lo son en otro si están en lugares distintos.",
+     "preguntas": [
+      "2019-190",
+      "2020-162",
+      "2012-176",
+      "2019-199",
+      "2018-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para ver simultáneos dos sucesos: v = c²·Δt/Δx. Con 600 m y 8·10⁻⁷ s, 0,4c.",
+     "preguntas": [
+      "2014-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de ondas en el vacío es invariante bajo Lorentz.",
+     "preguntas": [
+      "2026-103",
+      "2014-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un círculo que se mueve a 0,9c se ve como una elipse de excentricidad 0,9.",
+     "preguntas": [
+      "2024-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Luz dentro de un vagón o cohete visto desde fuera: L₀·√((1 + β)/(1 − β))/c.",
+     "preguntas": [
+      "2026-099",
+      "2021-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Viaje de ida más señal de vuelta: d/v + d/c en la Tierra.",
+     "preguntas": [
+      "2025-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corrimiento al rojo: 1 + z = √((1 + β)/(1 − β)). Con z = 2,012, 2,4·10⁸ m/s.",
+     "preguntas": [
+      "2011-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El supuesto resultado de OPERA con neutrinos superlumínicos contradecía la relatividad.",
+     "preguntas": [
+      "2012-188"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Intervalo",
+     "puntos": [
+      "s² = c²Δt² − Δx² es igual para todos los observadores."
+     ]
+    },
+    {
+     "titulo": "Valores de γ",
+     "puntos": [
+      "β = 0,6: 1,25. β = 0,8: 1,67. β = 0,99: 7,1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale γ a 0,8c?",
+     "r": "1,67."
+    },
+    {
+     "p": "¿Cómo se suman velocidades?",
+     "r": "(u + v)/(1 + uv/c²)."
+    },
+    {
+     "p": "¿Qué magnitud es invariante?",
+     "r": "El intervalo c²Δt² − Δx²."
+    },
+    {
+     "p": "¿Qué longitud se ve de una barra en movimiento?",
+     "r": "L₀/γ."
+    },
+    {
+     "p": "¿Son simultáneos para todos dos sucesos simultáneos?",
+     "r": "Solo si ocurren en el mismo lugar."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-13",
+   "nombre": "Dinámica relativista y aceleradores",
+   "resumen": "Energía, momento, masa invariante y partículas en ciclotrones y sincrotrones.",
+   "hechos": [
+    {
+     "texto": "E² = (p·c)² + (m·c²)². Protón de 1100 MeV: p = 1,8·10³ MeV/c y β = 0,89.",
+     "preguntas": [
+      "2021-087",
+      "2018-172",
+      "2019-138",
+      "2013-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "T = (γ − 1)·m·c². Con 100 MeV, un protón va a 0,428c.",
+     "preguntas": [
+      "2021-088",
+      "2023-099",
+      "2011-051",
+      "2024-103",
+      "2023-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "E = γ·m·c². Electrón a 0,85c: 0,970 MeV.",
+     "preguntas": [
+      "2018-180",
+      "2014-188",
+      "2013-084",
+      "2015-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "p = γ·m·v. A 0,8c es 1/0,6 veces el clásico; a 0,75c, un 50 % mayor.",
+     "preguntas": [
+      "2018-045",
+      "2011-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el límite ultrarrelativista, E ≈ p·c. El error es menor del 1 % a partir de 0,99c.",
+     "preguntas": [
+      "2026-098",
+      "2014-181",
+      "2022-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Partícula en reposo que decae en m y una sin masa: p = (M² − m²)·c/(2M).",
+     "preguntas": [
+      "2015-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Choque que forma una sola partícula: M² = 2m² + 2m·E/c². Con T = 2mc², M = 2√2·m.",
+     "preguntas": [
+      "2018-148",
+      "2020-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual energía cinética baja, la partícula más pesada tiene más momento.",
+     "preguntas": [
+      "2014-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Absorción de un fotón por un átomo en reposo: hν = Δ·c²·(1 + Δ/(2M)).",
+     "preguntas": [
+      "2018-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sincrotrón: p(GeV/c) = 0,3·B·R. Con 1 T y 60 cm, 0,18.",
+     "preguntas": [
+      "2022-152",
+      "2018-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ciclotrón: T_max = q²B²R²/(2m); se cuadruplica al doblar B.",
+     "preguntas": [
+      "2022-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Acelerar desde el reposo: q·V = m·v²/2. A igual velocidad, un deuterón necesita el doble de tensión que un protón.",
+     "preguntas": [
+      "2025-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía «mc²» crece con la velocidad: con γ = 3, v = 0,943c.",
+     "preguntas": [
+      "2019-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neutrones térmicos a 20 °C: 2200 m/s.",
+     "preguntas": [
+      "2026-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "E = m·c² aplicado a la radiación solar: potencia total = flujo en la Tierra × 4πd², y la masa perdida al día es 3,8·10¹⁴ kg.",
+     "preguntas": [
+      "2015-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Masas útiles",
+     "puntos": [
+      "Electrón 0,511 MeV; protón 938 MeV; 1 u = 931,5 MeV."
+     ]
+    },
+    {
+     "titulo": "Criterio",
+     "puntos": [
+      "Si T es menor del 1 % de m·c², se puede usar la fórmula clásica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación une E, p y m?",
+     "r": "E² = (p·c)² + (m·c²)²."
+    },
+    {
+     "p": "¿Cuál es la energía cinética relativista?",
+     "r": "(γ − 1)·m·c²."
+    },
+    {
+     "p": "¿Cómo se calcula p en un sincrotrón?",
+     "r": "0,3·B·R en GeV/c."
+    },
+    {
+     "p": "¿Qué velocidad tiene un neutrón térmico?",
+     "r": "2200 m/s."
+    },
+    {
+     "p": "¿Qué pasa con T_max del ciclotrón al doblar B?",
+     "r": "Se cuadruplica."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-14",
+   "nombre": "Relatividad general y cosmología",
+   "resumen": "Pruebas, ondas gravitacionales y ecuaciones de Einstein.",
+   "hechos": [
+    {
+     "texto": "La invariancia de la luz en sistemas inerciales no es una prueba de la relatividad general, sino de la especial.",
+     "preguntas": [
+      "2010-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pound y Rebka midieron el cambio de frecuencia de fotones en un campo gravitatorio: Δf/f = g·h/c².",
+     "preguntas": [
+      "2024-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ondas gravitacionales tienen 2 polarizaciones y su orden más bajo es cuadrupolar.",
+     "preguntas": [
+      "2022-093",
+      "2024-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De las 10 ecuaciones de Einstein, 6 son dinámicas.",
+     "preguntas": [
+      "2022-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tensor de curvatura es el que se construye con la métrica y sus derivadas primeras y segundas.",
+     "preguntas": [
+      "2010-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fondo cósmico tiene su máximo en frecuencia a 160 GHz.",
+     "preguntas": [
+      "2026-195"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pruebas clásicas",
+     "puntos": [
+      "Precesión del perihelio de Mercurio, desvío de la luz por el Sol y corrimiento al rojo gravitatorio."
+     ]
+    },
+    {
+     "titulo": "Principio de equivalencia",
+     "puntos": [
+      "Un campo gravitatorio uniforme no se distingue de un sistema acelerado.",
+      "La primera detección directa de ondas gravitacionales fue en 2015, por LIGO."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué orden multipolar tiene la radiación gravitatoria?",
+     "r": "Cuadrupolar."
+    },
+    {
+     "p": "¿Cuántas polarizaciones tienen las ondas gravitacionales?",
+     "r": "Dos."
+    },
+    {
+     "p": "¿Qué midieron Pound y Rebka?",
+     "r": "El cambio de frecuencia de fotones en un campo gravitatorio."
+    },
+    {
+     "p": "¿Cuántas ecuaciones de Einstein son dinámicas?",
+     "r": "Seis de diez."
+    },
+    {
+     "p": "¿Qué dice el principio de equivalencia?",
+     "r": "Que gravedad uniforme y aceleración no se distinguen."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-15",
+   "nombre": "Hidrostática y flotación",
+   "resumen": "Presión, Arquímedes, prensa hidráulica y fuerza sobre paredes.",
+   "hechos": [
+    {
+     "texto": "P = P₀ + ρ·g·h. Equilibrio: f = ∇P/ρ. Pascal: un cambio de presión se transmite entero.",
+     "preguntas": [
+      "2025-021",
+      "2015-037",
+      "2011-022",
+      "2012-034",
+      "2019-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prensa hidráulica: F₁/A₁ = F₂/A₂. 1500 kg con radios de 20 y 2 cm: 147 N.",
+     "preguntas": [
+      "2010-006",
+      "2013-030",
+      "2014-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fracción sumergida al flotar = ρ_cuerpo/ρ_líquido. Iceberg: asoma un 10 %.",
+     "preguntas": [
+      "2013-031",
+      "2011-025",
+      "2020-176",
+      "2024-044",
+      "2011-004",
+      "2015-032",
+      "2023-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuerpo entre dos líquidos: ρ = Σ fracción·ρ_i.",
+     "preguntas": [
+      "2015-006",
+      "2025-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Peso aparente = peso − empuje. Densidad = ρ_agua·P/(P − P_aparente).",
+     "preguntas": [
+      "2012-009",
+      "2023-019",
+      "2022-020",
+      "2019-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El empuje depende del volumen sumergido, no de la densidad del cuerpo.",
+     "preguntas": [
+      "2013-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carga que soporta un flotador: ρ_agua·V − masa propia.",
+     "preguntas": [
+      "2013-039",
+      "2010-016",
+      "2013-022",
+      "2019-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tensión de un hilo que sujeta un cuerpo ligero al fondo: empuje − peso.",
+     "preguntas": [
+      "2015-035",
+      "2025-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Subida desde un submarino: a = g·(ρ_agua/ρ − 1).",
+     "preguntas": [
+      "2018-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuerza en una pared vertical: se aplica a 2L/3 de profundidad.",
+     "preguntas": [
+      "2024-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cúpula a gran profundidad: la sujeta ρ·g·h·πR².",
+     "preguntas": [
+      "2022-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuerza por diferencia de presión: ΔP·A.",
+     "preguntas": [
+      "2010-049",
+      "2023-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Atmósfera uniforme: 8 km de altura. Su masa es 5·10¹⁸ kg. Al subir 100 m, la presión baja unos 10 mmHg.",
+     "preguntas": [
+      "2011-043",
+      "2026-001",
+      "2015-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vaciar un depósito cúbico por arriba: W = m·g·h/2.",
+     "preguntas": [
+      "2013-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Burbuja en un fluido de densidad variable: se integra la presión y se aplica PV constante.",
+     "preguntas": [
+      "2020-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una cuerda sumergida cambia su tensión y, con ella, la frecuencia de otra: f ∝ √T.",
+     "preguntas": [
+      "2011-040",
+      "2018-042"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Variación con la altura",
+     "puntos": [
+      "Atmósfera isoterma: P = P₀·e^(−Mgh/RT)."
+     ]
+    },
+    {
+     "titulo": "Estabilidad",
+     "puntos": [
+      "Un cuerpo flota estable si su metacentro está por encima del centro de gravedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fracción se sumerge al flotar?",
+     "r": "ρ_cuerpo/ρ_líquido."
+    },
+    {
+     "p": "¿De qué depende el empuje?",
+     "r": "Del volumen sumergido y de la densidad del líquido."
+    },
+    {
+     "p": "¿Dónde actúa la fuerza del agua en una presa?",
+     "r": "A 2L/3 de profundidad."
+    },
+    {
+     "p": "¿Qué altura tendría una atmósfera uniforme?",
+     "r": "Unos 8 km."
+    },
+    {
+     "p": "¿Qué dice Pascal?",
+     "r": "Que un cambio de presión se transmite a todo el fluido."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-16",
+   "nombre": "Fluidos en movimiento: Bernoulli",
+   "resumen": "Continuidad, Torricelli, Venturi, Pitot y fuerza del viento.",
+   "hechos": [
+    {
+     "texto": "Continuidad: A₁v₁ = A₂v₂; en un fluido incompresible, div v = 0.",
+     "preguntas": [
+      "2018-030",
+      "2012-028",
+      "2012-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bernoulli: P + ρv²/2 + ρgh es constante.",
+     "preguntas": [
+      "2011-009",
+      "2024-200",
+      "2019-038",
+      "2026-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al estrecharse un tubo horizontal, sube la velocidad y baja la presión.",
+     "preguntas": [
+      "2011-016",
+      "2010-015",
+      "2022-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un Venturi con fluido viscoso, la presión no se recupera del todo tras el estrechamiento.",
+     "preguntas": [
+      "2023-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Torricelli: v = √(2gh). A 5 m, 9,9 m/s. A 1 m, 4,43 m/s.",
+     "preguntas": [
+      "2014-046",
+      "2014-030",
+      "2015-010",
+      "2018-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Depósito con aire a presión: v = √(2(ΔP/ρ + gh)).",
+     "preguntas": [
+      "2019-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos orificios con igual alcance: la altura del agua es la suma de sus alturas.",
+     "preguntas": [
+      "2021-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Venturi: Q = A₁·√(2ΔP/(ρ((A₁/A₂)² − 1))).",
+     "preguntas": [
+      "2014-039",
+      "2011-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pitot: v = √(2ΔP/ρ).",
+     "preguntas": [
+      "2012-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Chorro que cae de un grifo: la sección disminuye, S = Q/√((Q/S₀)² + 2gh).",
+     "preguntas": [
+      "2022-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vaciado de un depósito: t = (S/S')·√(2H/g).",
+     "preguntas": [
+      "2023-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sustentación y fuerza del viento: ∝ v².",
+     "preguntas": [
+      "2010-050",
+      "2021-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trabajo del corazón: presión por volumen por latido. 75 ml y 65 latidos/min: 1,08 W.",
+     "preguntas": [
+      "2014-045",
+      "2015-034"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Límites de Bernoulli",
+     "puntos": [
+      "Exige flujo estacionario, sin viscosidad, incompresible y a lo largo de una línea de corriente."
+     ]
+    },
+    {
+     "titulo": "Regla clínica",
+     "puntos": [
+      "Gradiente en una válvula: ΔP(mmHg) ≈ 4·v²(m/s), que es Bernoulli con la densidad de la sangre."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dice Bernoulli?",
+     "r": "P + ρv²/2 + ρgh es constante."
+    },
+    {
+     "p": "¿Qué ocurre con la presión en un estrechamiento?",
+     "r": "Baja."
+    },
+    {
+     "p": "¿Cuál es la velocidad de salida por un orificio?",
+     "r": "√(2gh)."
+    },
+    {
+     "p": "¿Cómo depende la fuerza del viento de la velocidad?",
+     "r": "Con su cuadrado."
+    },
+    {
+     "p": "¿Qué mide un tubo de Pitot?",
+     "r": "La velocidad del fluido."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-17",
+   "nombre": "Viscosidad y flujo en tubos",
+   "resumen": "Poiseuille, Reynolds, Stokes y velocidad límite.",
+   "hechos": [
+    {
+     "texto": "Poiseuille: Q = π·r⁴·ΔP/(8·η·L). Con el triple de diámetro, 81 veces más caudal.",
+     "preguntas": [
+      "2011-027",
+      "2011-010",
+      "2022-013",
+      "2019-041",
+      "2014-044",
+      "2023-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Resistencia al flujo: R = ΔP/Q = 8ηL/(πr⁴).",
+     "preguntas": [
+      "2010-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reynolds: N = 2·ρ·v·r/η. No depende de la longitud del tubo.",
+     "preguntas": [
+      "2010-047",
+      "2014-034",
+      "2010-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Poiseuille vale con flujo laminar, por ejemplo con N = 100.",
+     "preguntas": [
+      "2021-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Flujo desarrollado: la presión cae linealmente con la distancia.",
+     "preguntas": [
+      "2025-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stokes: F = 6πηrv. A velocidad baja el rozamiento es ∝ v; a velocidad alta, ∝ v².",
+     "preguntas": [
+      "2012-030",
+      "2020-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad límite de una esfera: 2r²(ρ − ρ_L)·g/(9η).",
+     "preguntas": [
+      "2010-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una pared fija, un fluido viscoso tiene velocidad nula.",
+     "preguntas": [
+      "2022-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos placas: F = η·A·v/d.",
+     "preguntas": [
+      "2023-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La viscosidad de los líquidos disminuye al subir la temperatura.",
+     "preguntas": [
+      "2012-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Modelos a escala: igual número de Reynolds. A menor tamaño, mayor velocidad.",
+     "preguntas": [
+      "2012-027",
+      "2026-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de Mach es la velocidad del foco entre la del sonido. A 540 m/s, 1,59.",
+     "preguntas": [
+      "2026-032",
+      "2010-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Régimen",
+     "puntos": [
+      "Laminar por debajo de N ≈ 2000; turbulento por encima de N ≈ 3000-4000."
+     ]
+    },
+    {
+     "titulo": "Perfil de velocidades",
+     "puntos": [
+      "En régimen laminar es una parábola: la velocidad máxima, en el centro, es el doble de la media.",
+      "En los gases, al contrario que en los líquidos, la viscosidad sube con la temperatura."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo depende el caudal del radio?",
+     "r": "Con r⁴."
+    },
+    {
+     "p": "¿Hasta qué Reynolds es laminar un tubo?",
+     "r": "Hasta unos 2000."
+    },
+    {
+     "p": "¿Cuál es la ley de Stokes?",
+     "r": "F = 6πηrv."
+    },
+    {
+     "p": "¿Qué le pasa a la viscosidad de un líquido al calentarlo?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "¿Qué velocidad tiene un fluido viscoso en la pared?",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Qué se iguala en un modelo a escala?",
+     "r": "El número de Reynolds."
+    }
+   ]
+  },
+  {
+   "id": "mecanica-18",
+   "nombre": "Tensión superficial y elasticidad",
+   "resumen": "Capilaridad, burbujas, módulo de Young y compresibilidad.",
+   "hechos": [
+    {
+     "texto": "Jurin: h = 2σ·cos θ/(ρ·g·r). Con 25 μm, 0,594 m de agua.",
+     "preguntas": [
+      "2015-031",
+      "2011-014",
+      "2014-033",
+      "2010-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exceso de presión: gota, 2σ/r; pompa, 4σ/r. Pompa de 5 cm, 3,2 Pa.",
+     "preguntas": [
+      "2010-045",
+      "2011-015",
+      "2022-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tensión en la pared de una esfera (Laplace): T = P·r/2.",
+     "preguntas": [
+      "2014-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al unir 8 gotas iguales, la energía superficial baja a la mitad.",
+     "preguntas": [
+      "2010-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Insecto sobre el agua: 6·2πr·σ·cos θ = m·g.",
+     "preguntas": [
+      "2011-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Young: Y = (F/A)/(ΔL/L).",
+     "preguntas": [
+      "2012-024",
+      "2014-010",
+      "2011-005",
+      "2019-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Misma deformación con la mitad de radio: un cuarto de fuerza.",
+     "preguntas": [
+      "2022-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cizalla: esfuerzo = F/A; ángulo = desplazamiento/altura = esfuerzo/M.",
+     "preguntas": [
+      "2024-023",
+      "2013-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Compresibilidad: K = −V·ΔP/ΔV.",
+     "preguntas": [
+      "2020-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Relación entre módulos: Y = 3K·(1 − 2σ), con σ el coeficiente de Poisson.",
+     "preguntas": [
+      "2024-019",
+      "2021-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dilatación: ΔL = α·L·ΔT. Puente de 1000 m, 30 °C: 33 cm.",
+     "preguntas": [
+      "2010-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La flexión no se debe a fuerzas normales puras.",
+     "preguntas": [
+      "2018-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un pulso en un alambre estirado mide su tensión con v = √(T/μ).",
+     "preguntas": [
+      "2022-029"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Módulo de rigidez",
+     "puntos": [
+      "G = Y/(2(1 + σ))."
+     ]
+    },
+    {
+     "titulo": "Ángulo de contacto",
+     "puntos": [
+      "Menor de 90° moja y sube; mayor de 90°, como el mercurio en vidrio, baja.",
+      "El coeficiente de Poisson de la mayoría de los materiales está entre 0 y 0,5."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto sube un líquido en un capilar?",
+     "r": "2σ·cos θ/(ρ·g·r)."
+    },
+    {
+     "p": "¿Qué exceso de presión tiene una pompa?",
+     "r": "4σ/r."
+    },
+    {
+     "p": "¿Cómo se define el módulo de Young?",
+     "r": "(F/A)/(ΔL/L)."
+    },
+    {
+     "p": "¿Qué relación hay entre Y y K?",
+     "r": "Y = 3K·(1 − 2σ)."
+    },
+    {
+     "p": "¿Qué hace el mercurio en un capilar de vidrio?",
+     "r": "Baja."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2019-001": "mecanica-01",
+  "2010-026": "mecanica-01",
+  "2023-001": "mecanica-01",
+  "2021-002": "mecanica-01",
+  "2011-150": "mecanica-01",
+  "2011-020": "mecanica-01",
+  "2026-008": "mecanica-01",
+  "2014-017": "mecanica-01",
+  "2010-030": "mecanica-01",
+  "2010-005": "mecanica-01",
+  "2013-017": "mecanica-01",
+  "2023-003": "mecanica-01",
+  "2019-002": "mecanica-01",
+  "2020-003": "mecanica-01",
+  "2024-003": "mecanica-01",
+  "2012-029": "mecanica-01",
+  "2018-028": "mecanica-01",
+  "2011-011": "mecanica-01",
+  "2019-008": "mecanica-01",
+  "2015-020": "mecanica-01",
+  "2012-032": "mecanica-01",
+  "2011-030": "mecanica-01",
+  "2020-004": "mecanica-01",
+  "2015-136": "mecanica-01",
+  "2010-002": "mecanica-01",
+  "2013-040": "mecanica-01",
+  "2021-005": "mecanica-02",
+  "2019-014": "mecanica-02",
+  "2020-015": "mecanica-02",
+  "2021-010": "mecanica-02",
+  "2014-031": "mecanica-02",
+  "2021-176": "mecanica-02",
+  "2018-020": "mecanica-02",
+  "2011-008": "mecanica-02",
+  "2015-008": "mecanica-02",
+  "2018-009": "mecanica-02",
+  "2018-008": "mecanica-02",
+  "2013-011": "mecanica-02",
+  "2013-009": "mecanica-02",
+  "2023-018": "mecanica-02",
+  "2022-011": "mecanica-02",
+  "2013-012": "mecanica-02",
+  "2020-014": "mecanica-02",
+  "2012-014": "mecanica-02",
+  "2019-009": "mecanica-02",
+  "2013-019": "mecanica-02",
+  "2018-017": "mecanica-02",
+  "2025-007": "mecanica-02",
+  "2023-015": "mecanica-02",
+  "2013-018": "mecanica-02",
+  "2012-010": "mecanica-02",
+  "2018-012": "mecanica-02",
+  "2010-013": "mecanica-02",
+  "2025-020": "mecanica-02",
+  "2012-015": "mecanica-02",
+  "2015-042": "mecanica-02",
+  "2018-014": "mecanica-02",
+  "2025-025": "mecanica-02",
+  "2025-023": "mecanica-02",
+  "2015-047": "mecanica-02",
+  "2015-013": "mecanica-02",
+  "2012-001": "mecanica-02",
+  "2013-036": "mecanica-02",
+  "2021-013": "mecanica-02",
+  "2020-008": "mecanica-02",
+  "2014-026": "mecanica-02",
+  "2019-024": "mecanica-02",
+  "2011-048": "mecanica-02",
+  "2021-011": "mecanica-02",
+  "2023-024": "mecanica-02",
+  "2018-013": "mecanica-02",
+  "2011-006": "mecanica-02",
+  "2019-026": "mecanica-02",
+  "2022-014": "mecanica-02",
+  "2011-049": "mecanica-02",
+  "2013-028": "mecanica-03",
+  "2020-012": "mecanica-03",
+  "2020-010": "mecanica-03",
+  "2015-021": "mecanica-03",
+  "2018-005": "mecanica-03",
+  "2021-017": "mecanica-03",
+  "2013-027": "mecanica-03",
+  "2018-019": "mecanica-03",
+  "2015-012": "mecanica-03",
+  "2012-022": "mecanica-03",
+  "2015-027": "mecanica-03",
+  "2015-016": "mecanica-03",
+  "2014-007": "mecanica-03",
+  "2020-005": "mecanica-03",
+  "2026-015": "mecanica-03",
+  "2014-024": "mecanica-03",
+  "2026-019": "mecanica-03",
+  "2019-012": "mecanica-03",
+  "2010-003": "mecanica-03",
+  "2011-039": "mecanica-03",
+  "2013-021": "mecanica-03",
+  "2024-034": "mecanica-03",
+  "2015-039": "mecanica-03",
+  "2010-001": "mecanica-03",
+  "2013-016": "mecanica-03",
+  "2014-029": "mecanica-03",
+  "2022-201": "mecanica-03",
+  "2018-007": "mecanica-03",
+  "2024-021": "mecanica-03",
+  "2010-032": "mecanica-03",
+  "2015-018": "mecanica-03",
+  "2018-016": "mecanica-03",
+  "2014-006": "mecanica-03",
+  "2015-048": "mecanica-03",
+  "2011-047": "mecanica-03",
+  "2012-008": "mecanica-03",
+  "2011-031": "mecanica-04",
+  "2018-027": "mecanica-04",
+  "2021-006": "mecanica-04",
+  "2013-014": "mecanica-04",
+  "2020-017": "mecanica-04",
+  "2011-046": "mecanica-04",
+  "2020-024": "mecanica-04",
+  "2022-006": "mecanica-04",
+  "2019-010": "mecanica-04",
+  "2015-038": "mecanica-04",
+  "2010-007": "mecanica-04",
+  "2020-023": "mecanica-04",
+  "2018-026": "mecanica-04",
+  "2014-011": "mecanica-04",
+  "2020-026": "mecanica-04",
+  "2014-013": "mecanica-04",
+  "2024-015": "mecanica-04",
+  "2018-021": "mecanica-04",
+  "2012-026": "mecanica-04",
+  "2026-013": "mecanica-04",
+  "2025-011": "mecanica-04",
+  "2014-012": "mecanica-04",
+  "2014-027": "mecanica-04",
+  "2021-003": "mecanica-04",
+  "2025-018": "mecanica-04",
+  "2020-013": "mecanica-04",
+  "2012-020": "mecanica-04",
+  "2015-019": "mecanica-04",
+  "2011-013": "mecanica-04",
+  "2022-016": "mecanica-04",
+  "2010-008": "mecanica-05",
+  "2025-026": "mecanica-05",
+  "2014-025": "mecanica-05",
+  "2013-035": "mecanica-05",
+  "2024-201": "mecanica-05",
+  "2025-012": "mecanica-05",
+  "2026-024": "mecanica-05",
+  "2023-017": "mecanica-05",
+  "2019-013": "mecanica-05",
+  "2012-016": "mecanica-05",
+  "2013-020": "mecanica-05",
+  "2015-030": "mecanica-05",
+  "2011-035": "mecanica-05",
+  "2015-014": "mecanica-05",
+  "2011-012": "mecanica-05",
+  "2015-029": "mecanica-05",
+  "2014-008": "mecanica-05",
+  "2013-034": "mecanica-05",
+  "2014-001": "mecanica-05",
+  "2021-016": "mecanica-05",
+  "2018-018": "mecanica-05",
+  "2018-011": "mecanica-05",
+  "2019-023": "mecanica-05",
+  "2011-007": "mecanica-05",
+  "2013-010": "mecanica-05",
+  "2012-023": "mecanica-05",
+  "2019-020": "mecanica-05",
+  "2024-029": "mecanica-05",
+  "2023-011": "mecanica-05",
+  "2024-009": "mecanica-05",
+  "2011-044": "mecanica-05",
+  "2013-033": "mecanica-05",
+  "2021-014": "mecanica-05",
+  "2025-014": "mecanica-05",
+  "2018-024": "mecanica-06",
+  "2014-003": "mecanica-06",
+  "2026-017": "mecanica-06",
+  "2021-015": "mecanica-06",
+  "2011-003": "mecanica-06",
+  "2019-017": "mecanica-06",
+  "2013-015": "mecanica-06",
+  "2023-005": "mecanica-06",
+  "2020-016": "mecanica-06",
+  "2015-044": "mecanica-06",
+  "2021-091": "mecanica-06",
+  "2022-021": "mecanica-06",
+  "2018-010": "mecanica-06",
+  "2020-018": "mecanica-06",
+  "2018-015": "mecanica-06",
+  "2024-011": "mecanica-06",
+  "2012-004": "mecanica-06",
+  "2010-031": "mecanica-06",
+  "2023-006": "mecanica-06",
+  "2012-002": "mecanica-06",
+  "2015-036": "mecanica-06",
+  "2015-002": "mecanica-06",
+  "2011-041": "mecanica-06",
+  "2012-006": "mecanica-06",
+  "2013-002": "mecanica-06",
+  "2018-002": "mecanica-06",
+  "2018-003": "mecanica-06",
+  "2011-045": "mecanica-06",
+  "2024-026": "mecanica-06",
+  "2022-009": "mecanica-06",
+  "2018-022": "mecanica-06",
+  "2015-033": "mecanica-06",
+  "2011-037": "mecanica-06",
+  "2012-011": "mecanica-07",
+  "2026-018": "mecanica-07",
+  "2014-004": "mecanica-07",
+  "2011-029": "mecanica-07",
+  "2014-016": "mecanica-07",
+  "2013-037": "mecanica-07",
+  "2020-009": "mecanica-07",
+  "2023-020": "mecanica-07",
+  "2012-017": "mecanica-07",
+  "2026-014": "mecanica-07",
+  "2013-003": "mecanica-07",
+  "2019-029": "mecanica-07",
+  "2012-003": "mecanica-07",
+  "2013-038": "mecanica-07",
+  "2018-004": "mecanica-07",
+  "2022-008": "mecanica-07",
+  "2019-030": "mecanica-07",
+  "2011-038": "mecanica-07",
+  "2026-012": "mecanica-07",
+  "2024-020": "mecanica-07",
+  "2023-008": "mecanica-07",
+  "2011-026": "mecanica-07",
+  "2014-037": "mecanica-07",
+  "2025-009": "mecanica-07",
+  "2014-009": "mecanica-08",
+  "2014-002": "mecanica-08",
+  "2014-040": "mecanica-08",
+  "2019-021": "mecanica-08",
+  "2015-004": "mecanica-08",
+  "2019-016": "mecanica-08",
+  "2012-251": "mecanica-08",
+  "2012-012": "mecanica-08",
+  "2018-166": "mecanica-08",
+  "2010-022": "mecanica-08",
+  "2014-020": "mecanica-08",
+  "2020-019": "mecanica-08",
+  "2020-020": "mecanica-08",
+  "2011-002": "mecanica-08",
+  "2011-042": "mecanica-08",
+  "2024-012": "mecanica-08",
+  "2024-017": "mecanica-08",
+  "2019-018": "mecanica-08",
+  "2024-022": "mecanica-08",
+  "2023-013": "mecanica-08",
+  "2014-032": "mecanica-08",
+  "2020-011": "mecanica-09",
+  "2021-019": "mecanica-09",
+  "2015-041": "mecanica-09",
+  "2013-013": "mecanica-09",
+  "2014-019": "mecanica-09",
+  "2024-013": "mecanica-09",
+  "2011-050": "mecanica-09",
+  "2012-005": "mecanica-09",
+  "2010-028": "mecanica-09",
+  "2010-053": "mecanica-09",
+  "2023-031": "mecanica-09",
+  "2014-015": "mecanica-09",
+  "2025-034": "mecanica-09",
+  "2023-025": "mecanica-09",
+  "2022-026": "mecanica-09",
+  "2013-006": "mecanica-09",
+  "2022-017": "mecanica-09",
+  "2010-042": "mecanica-09",
+  "2012-043": "mecanica-09",
+  "2018-033": "mecanica-09",
+  "2019-007": "mecanica-09",
+  "2019-028": "mecanica-09",
+  "2018-025": "mecanica-09",
+  "2015-011": "mecanica-09",
+  "2025-027": "mecanica-09",
+  "2020-027": "mecanica-09",
+  "2022-015": "mecanica-09",
+  "2011-032": "mecanica-09",
+  "2020-021": "mecanica-09",
+  "2026-025": "mecanica-09",
+  "2022-030": "mecanica-09",
+  "2015-017": "mecanica-09",
+  "2015-007": "mecanica-09",
+  "2019-027": "mecanica-09",
+  "2021-018": "mecanica-09",
+  "2025-033": "mecanica-09",
+  "2025-079": "mecanica-09",
+  "2019-034": "mecanica-09",
+  "2011-122": "mecanica-09",
+  "2023-021": "mecanica-09",
+  "2024-031": "mecanica-09",
+  "2015-028": "mecanica-09",
+  "2015-045": "mecanica-09",
+  "2014-036": "mecanica-10",
+  "2010-038": "mecanica-10",
+  "2022-007": "mecanica-10",
+  "2011-021": "mecanica-10",
+  "2024-010": "mecanica-10",
+  "2015-009": "mecanica-10",
+  "2011-063": "mecanica-10",
+  "2012-019": "mecanica-10",
+  "2013-004": "mecanica-10",
+  "2019-033": "mecanica-10",
+  "2025-017": "mecanica-10",
+  "2015-015": "mecanica-10",
+  "2015-025": "mecanica-10",
+  "2026-020": "mecanica-10",
+  "2015-005": "mecanica-10",
+  "2021-007": "mecanica-10",
+  "2011-024": "mecanica-10",
+  "2011-019": "mecanica-10",
+  "2014-041": "mecanica-10",
+  "2024-099": "mecanica-10",
+  "2020-028": "mecanica-10",
+  "2014-021": "mecanica-10",
+  "2026-009": "mecanica-10",
+  "2013-032": "mecanica-10",
+  "2019-035": "mecanica-10",
+  "2012-013": "mecanica-10",
+  "2013-029": "mecanica-10",
+  "2019-031": "mecanica-10",
+  "2023-029": "mecanica-10",
+  "2011-001": "mecanica-10",
+  "2011-033": "mecanica-10",
+  "2013-007": "mecanica-10",
+  "2011-018": "mecanica-10",
+  "2022-092": "mecanica-10",
+  "2024-100": "mecanica-10",
+  "2010-019": "mecanica-10",
+  "2024-018": "mecanica-10",
+  "2019-103": "mecanica-10",
+  "2024-016": "mecanica-10",
+  "2025-010": "mecanica-10",
+  "2026-197": "mecanica-10",
+  "2019-197": "mecanica-10",
+  "2019-032": "mecanica-10",
+  "2024-008": "mecanica-10",
+  "2019-036": "mecanica-10",
+  "2023-022": "mecanica-10",
+  "2021-173": "mecanica-10",
+  "2026-011": "mecanica-11",
+  "2021-012": "mecanica-11",
+  "2019-004": "mecanica-11",
+  "2023-201": "mecanica-11",
+  "2026-010": "mecanica-11",
+  "2025-008": "mecanica-11",
+  "2022-010": "mecanica-11",
+  "2021-008": "mecanica-11",
+  "2019-153": "mecanica-11",
+  "2024-024": "mecanica-11",
+  "2010-033": "mecanica-11",
+  "2013-005": "mecanica-11",
+  "2012-181": "mecanica-11",
+  "2020-006": "mecanica-11",
+  "2010-235": "mecanica-11",
+  "2023-085": "mecanica-11",
+  "2010-014": "mecanica-11",
+  "2025-201": "mecanica-11",
+  "2013-026": "mecanica-11",
+  "2018-006": "mecanica-11",
+  "2020-007": "mecanica-11",
+  "2025-024": "mecanica-11",
+  "2019-003": "mecanica-11",
+  "2020-022": "mecanica-11",
+  "2023-014": "mecanica-11",
+  "2021-089": "mecanica-12",
+  "2026-102": "mecanica-12",
+  "2018-182": "mecanica-12",
+  "2011-067": "mecanica-12",
+  "2013-170": "mecanica-12",
+  "2018-044": "mecanica-12",
+  "2010-021": "mecanica-12",
+  "2025-106": "mecanica-12",
+  "2021-090": "mecanica-12",
+  "2014-187": "mecanica-12",
+  "2013-147": "mecanica-12",
+  "2022-099": "mecanica-12",
+  "2026-101": "mecanica-12",
+  "2025-104": "mecanica-12",
+  "2025-103": "mecanica-12",
+  "2026-100": "mecanica-12",
+  "2014-190": "mecanica-12",
+  "2014-191": "mecanica-12",
+  "2012-175": "mecanica-12",
+  "2014-182": "mecanica-12",
+  "2011-064": "mecanica-12",
+  "2013-145": "mecanica-12",
+  "2019-190": "mecanica-12",
+  "2020-162": "mecanica-12",
+  "2012-176": "mecanica-12",
+  "2019-199": "mecanica-12",
+  "2018-060": "mecanica-12",
+  "2014-185": "mecanica-12",
+  "2026-103": "mecanica-12",
+  "2014-183": "mecanica-12",
+  "2024-102": "mecanica-12",
+  "2026-099": "mecanica-12",
+  "2021-086": "mecanica-12",
+  "2025-105": "mecanica-12",
+  "2011-062": "mecanica-12",
+  "2012-188": "mecanica-12",
+  "2021-087": "mecanica-13",
+  "2018-172": "mecanica-13",
+  "2019-138": "mecanica-13",
+  "2013-127": "mecanica-13",
+  "2021-088": "mecanica-13",
+  "2023-099": "mecanica-13",
+  "2011-051": "mecanica-13",
+  "2024-103": "mecanica-13",
+  "2023-159": "mecanica-13",
+  "2018-180": "mecanica-13",
+  "2014-188": "mecanica-13",
+  "2013-084": "mecanica-13",
+  "2015-160": "mecanica-13",
+  "2018-045": "mecanica-13",
+  "2011-225": "mecanica-13",
+  "2026-098": "mecanica-13",
+  "2014-181": "mecanica-13",
+  "2022-089": "mecanica-13",
+  "2015-001": "mecanica-13",
+  "2018-148": "mecanica-13",
+  "2020-163": "mecanica-13",
+  "2014-157": "mecanica-13",
+  "2018-147": "mecanica-13",
+  "2022-152": "mecanica-13",
+  "2018-184": "mecanica-13",
+  "2022-171": "mecanica-13",
+  "2025-203": "mecanica-13",
+  "2019-191": "mecanica-13",
+  "2026-125": "mecanica-13",
+  "2015-040": "mecanica-13",
+  "2010-020": "mecanica-14",
+  "2024-101": "mecanica-14",
+  "2022-093": "mecanica-14",
+  "2024-098": "mecanica-14",
+  "2022-112": "mecanica-14",
+  "2010-018": "mecanica-14",
+  "2026-195": "mecanica-14",
+  "2025-021": "mecanica-15",
+  "2015-037": "mecanica-15",
+  "2011-022": "mecanica-15",
+  "2012-034": "mecanica-15",
+  "2019-037": "mecanica-15",
+  "2010-006": "mecanica-15",
+  "2013-030": "mecanica-15",
+  "2014-023": "mecanica-15",
+  "2013-031": "mecanica-15",
+  "2011-025": "mecanica-15",
+  "2020-176": "mecanica-15",
+  "2024-044": "mecanica-15",
+  "2011-004": "mecanica-15",
+  "2015-032": "mecanica-15",
+  "2023-200": "mecanica-15",
+  "2015-006": "mecanica-15",
+  "2025-016": "mecanica-15",
+  "2012-009": "mecanica-15",
+  "2023-019": "mecanica-15",
+  "2022-020": "mecanica-15",
+  "2019-015": "mecanica-15",
+  "2013-023": "mecanica-15",
+  "2013-039": "mecanica-15",
+  "2010-016": "mecanica-15",
+  "2013-022": "mecanica-15",
+  "2019-039": "mecanica-15",
+  "2015-035": "mecanica-15",
+  "2025-022": "mecanica-15",
+  "2018-031": "mecanica-15",
+  "2024-007": "mecanica-15",
+  "2022-005": "mecanica-15",
+  "2010-049": "mecanica-15",
+  "2023-007": "mecanica-15",
+  "2011-043": "mecanica-15",
+  "2026-001": "mecanica-15",
+  "2015-003": "mecanica-15",
+  "2013-008": "mecanica-15",
+  "2020-032": "mecanica-15",
+  "2011-040": "mecanica-15",
+  "2018-042": "mecanica-15",
+  "2018-030": "mecanica-16",
+  "2012-028": "mecanica-16",
+  "2012-035": "mecanica-16",
+  "2011-009": "mecanica-16",
+  "2024-200": "mecanica-16",
+  "2019-038": "mecanica-16",
+  "2026-196": "mecanica-16",
+  "2011-016": "mecanica-16",
+  "2010-015": "mecanica-16",
+  "2022-019": "mecanica-16",
+  "2023-009": "mecanica-16",
+  "2014-046": "mecanica-16",
+  "2014-030": "mecanica-16",
+  "2015-010": "mecanica-16",
+  "2018-032": "mecanica-16",
+  "2019-040": "mecanica-16",
+  "2021-004": "mecanica-16",
+  "2014-039": "mecanica-16",
+  "2011-053": "mecanica-16",
+  "2012-031": "mecanica-16",
+  "2022-018": "mecanica-16",
+  "2023-010": "mecanica-16",
+  "2010-050": "mecanica-16",
+  "2021-029": "mecanica-16",
+  "2014-045": "mecanica-16",
+  "2015-034": "mecanica-16",
+  "2011-027": "mecanica-17",
+  "2011-010": "mecanica-17",
+  "2022-013": "mecanica-17",
+  "2019-041": "mecanica-17",
+  "2014-044": "mecanica-17",
+  "2023-023": "mecanica-17",
+  "2010-027": "mecanica-17",
+  "2010-047": "mecanica-17",
+  "2014-034": "mecanica-17",
+  "2010-025": "mecanica-17",
+  "2021-009": "mecanica-17",
+  "2025-019": "mecanica-17",
+  "2012-030": "mecanica-17",
+  "2020-025": "mecanica-17",
+  "2010-037": "mecanica-17",
+  "2022-198": "mecanica-17",
+  "2023-012": "mecanica-17",
+  "2012-033": "mecanica-17",
+  "2012-027": "mecanica-17",
+  "2026-021": "mecanica-17",
+  "2026-032": "mecanica-17",
+  "2010-051": "mecanica-17",
+  "2015-031": "mecanica-18",
+  "2011-014": "mecanica-18",
+  "2014-033": "mecanica-18",
+  "2010-039": "mecanica-18",
+  "2010-045": "mecanica-18",
+  "2011-015": "mecanica-18",
+  "2022-022": "mecanica-18",
+  "2014-035": "mecanica-18",
+  "2010-017": "mecanica-18",
+  "2011-066": "mecanica-18",
+  "2012-024": "mecanica-18",
+  "2014-010": "mecanica-18",
+  "2011-005": "mecanica-18",
+  "2019-006": "mecanica-18",
+  "2022-012": "mecanica-18",
+  "2024-023": "mecanica-18",
+  "2013-025": "mecanica-18",
+  "2020-033": "mecanica-18",
+  "2024-019": "mecanica-18",
+  "2021-110": "mecanica-18",
+  "2010-052": "mecanica-18",
+  "2018-194": "mecanica-18",
+  "2022-029": "mecanica-18"
+ }
+}
