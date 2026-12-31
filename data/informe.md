@@ -1,6 +1,6 @@
 # Informe de extracción · OráculoRFIR
 
-Generado: 2026-11-18T12:05:26+00:00
+Generado: 2026-12-31T13:10:22+00:00
 
 | Año | Preguntas | Opciones | Con respuesta | Anuladas | Cotejo con lo publicado | Estado |
 |---|---|---|---|---|---|---|
