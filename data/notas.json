@@ -9,5 +9,142 @@
   "  origen: quién la ha propuesto (IA, aviso de usuario, profesor…) · revisada: true cuando la ha confirmado una persona · aviso: enlace a la incidencia de GitHub, si la hay",
   "Para quitar una nota, borra su entrada. Las pruebas de datos comprueban que cada id existe y que los campos son válidos."
  ],
- "notas": {}
+ "notas": {
+  "2010-120": {
+   "estado": "discutible",
+   "nota": "Los relojes atómicos usan la transición entre dos niveles hiperfinos del cesio-133, en microondas. No es una resonancia magnética nuclear.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2010-156": {
+   "estado": "discutible",
+   "nota": "13,6 eV corresponden a 91 nm. 121 nm es la línea Lyman alfa (10,2 eV). Con el dato del enunciado la respuesta es coherente, pero el dato es erróneo.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2010-254": {
+   "estado": "discutible",
+   "nota": "La banda comercial de AM va de unos 530 a 1.700 kHz. La opción oficial es solo la más cercana.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-001": {
+   "estado": "discutible",
+   "nota": "Fuera de una esfera, hueca o maciza, el campo es GM/D². Con la misma masa y distancia, el cociente es 1 (opción 3).",
+   "opcion_actual": 3,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-186": {
+   "estado": "discutible",
+   "nota": "30.000 pares × 33,97 eV son 1,02 MeV/cm, no 1,19. La opción oficial solo acierta en las unidades y el orden de magnitud.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-210": {
+   "estado": "discutible",
+   "nota": "La interacción débil puede no conservar la paridad, pero no la cambia siempre. Las interacciones fuerte y electromagnética la conservan.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-256": {
+   "estado": "discutible",
+   "nota": "Con diez veces más medidas, la varianza de la media se divide por 10 (0,2 %). El valor oficial, 0,0063, sale de dividir por √10, que corresponde a la desviación estándar.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2012-114": {
+   "estado": "discutible",
+   "nota": "Un cuanto de flujo (h/2e) en 1 mm² son 2·10⁻⁹ T, es decir, 2·10⁻⁵ gauss. La opción oficial tiene la unidad equivocada.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2012-179": {
+   "estado": "discutible",
+   "nota": "En la estructura fina la energía depende de n y j. Con n = 3, j vale 1/2, 3/2 o 5/2: son 3 subniveles (opción 1). 18 es el número de estados.",
+   "opcion_actual": 1,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2013-071": {
+   "estado": "discutible",
+   "nota": "El recorrido libre a presión constante es proporcional a T y la velocidad a √T, así que el tiempo libre medio es proporcional a √T (opción 1).",
+   "opcion_actual": 1,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2013-177": {
+   "estado": "discutible",
+   "nota": "El silicio es unas 2.000 veces más denso que el aire, no 200. Con ese valor y una energía por par unas 10 veces menor, la respuesta sería unas 20.000 veces mayor. La oficial es coherente con el dato del enunciado.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2014-005": {
+   "estado": "discutible",
+   "nota": "La energía cinética media de una partícula browniana es 3kT/2 y no depende de su tamaño. Lo que depende del tamaño es la velocidad.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2015-218": {
+   "estado": "discutible",
+   "nota": "Con diez veces más medidas, la varianza de la media se divide por 10 (0,2 %). El valor oficial, 0,0063, sale de dividir por √10, que corresponde a la desviación estándar.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2018-029": {
+   "estado": "discutible",
+   "nota": "La constante solar es de unos 1.367 W/m². El enunciado da 13.670, un valor diez veces mayor, con el que la presión sería 4,6·10⁻⁵ N/m².",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2018-129": {
+   "estado": "discutible",
+   "nota": "La radiación de frenado no es isótropa: al crecer la energía del electrón se concentra hacia delante.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2022-165": {
+   "estado": "discutible",
+   "nota": "Los electrones no muestran pico de Bragg, porque se dispersan mucho. Es propio de partículas cargadas pesadas, como protones e iones.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2024-014": {
+   "estado": "discutible",
+   "nota": "La propiedad que mide la tendencia de un líquido a evaporarse es la presión de vapor, que no está entre las opciones.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  }
+ }
 }

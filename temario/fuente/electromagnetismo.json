@@ -2512,7 +2512,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "Nobel de Física de 2025: Clarke, Devoret y Martinis, por el efecto túnel macroscópico y la cuantización de la energía en un circuito con una unión Josephson.",
+     "fuente": "Fundación Nobel, 2025",
+     "url": "https://www.nobelprize.org/prizes/physics/2025/press-release/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Qué forman los electrones en un superconductor?",

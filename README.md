@@ -16,6 +16,13 @@ Forma parte de la familia [Oráculo](https://fborrasumh.github.io/oraculo/) (MIR
 5. **Generador con un panel de cinco agentes** (redactor, dos resolutores a ciegas, Contradictor y Lista de control) con la clave de IA de cada persona; exporta a Word, CSV y Moodle (GIFT).
 6. **Examen RFIR 2027 completo con IA**, «¿Por qué?» en cada pregunta corregida, repaso espaciado de fallos, banco por año y buscador, instalable y sin conexión.
 
+7. **Al corregir**, el hecho del temario que se preguntaba y enlace a la ficha. «Practicar este tema».
+8. **Mi estudio:** repaso espaciado de fallos y aciertos, tarjetas del temario, neta prevista por día, temas donde más puntos se ganan, cuándo contestar y cuándo dejar en blanco, y copia de seguridad.
+9. **Temario deducido de los exámenes** ([`temario/`](https://fborrasumh.github.io/oraculorfir/temario/)): 150 temas en 15 asignaturas, con 1.720 hechos que citan las preguntas oficiales de 2010 a 2026 de las que salen, desarrollo, cuatro novedades con su fuente y 815 tarjetas. Está redactado con IA, sin revisión de especialistas.
+10. **Infografías por tema** ([`infografias/`](https://fborrasumh.github.io/oraculorfir/infografias/)): 150 mapas de relaciones y [PDF completo](https://fborrasumh.github.io/oraculorfir/infografias/infografias_oraculorfir.pdf).
+11. **OráculoRFIR en una página** ([`flyer/`](https://fborrasumh.github.io/oraculorfir/flyer/)).
+12. **Notas de vigencia** (`data/notas.json`): aviso al corregir cuando el criterio ha cambiado; nunca cambia la respuesta oficial. El paso `vigencia` de Actions hace la criba con IA.
+
 ## Lo que no hace
 
 - **No predice preguntas concretas**, solo cuántas tendrá cada asignatura.
@@ -95,6 +102,10 @@ python3 build.py                   # monta index.html
 node tests/test_nucleo.js          # lógica pura
 python3 tests/test_datos.py        # extractor de PDF
 python3 tests/smoke_test.py        # la app en Chromium con IA simulada
+python3 scripts/temario_build.py       # temario/ desde temario/fuente/*.json
+python3 scripts/infografias_build.py   # infografías desde infografias/fuente/*.txt
+python3 scripts/infografias_pdf.py     # PDF completo
+python3 scripts/flyer_build.py         # flyer/index.html; imagen y PDF con scripts/flyer_render.py
 ```
 
 ## Autoría

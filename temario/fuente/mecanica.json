@@ -126,7 +126,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "El segundo sigue definido con el cesio. La 28.ª CGPM (octubre de 2026) acordó preparar una nueva definición para 2030.",
+     "fuente": "BIPM, Resolución 4 (2026)",
+     "url": "https://www.bipm.org/en/cgpm-2026/resolution-4"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Con qué constante se define el kilogramo?",

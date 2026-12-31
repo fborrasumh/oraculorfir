@@ -54,7 +54,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "Niveles de referencia para diagnóstico: la Recomendación (Euratom) 2026/403 los fija normalmente en el percentil 75 de los valores típicos nacionales y pide revisarlos cada 3 a 5 años.",
+     "fuente": "Comisión Europea, 2026",
+     "url": "https://www.boe.es/doue/2026/403/L00001-00014.pdf"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Por qué se usa tungsteno en el ánodo?",

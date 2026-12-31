@@ -211,7 +211,11 @@ def mapa(g, pref=''):
     return ''.join(o) + '</svg>', mejor[0]
 
 # ---------- conexiones entre temas: conceptos poco frecuentes que comparten ----------
-GEN = set('''paciente pacientes enfermera enfermeras enfermero enfermeria enfermedad enfermedades cuidado cuidados tratamiento diagnostico diagnosticos valoracion valorar riesgo riesgos salud persona personas intervencion intervenciones
+GEN = set('''fuera dentro lejos lejano cercano cercana cuarto cuatro principio producto fraccion serie series paralelo natural simetrico correccion cambian limites cargas crece bajan limita evita manda entero impar extremo caliente calienta
+circulo lados cuadrados gramo palabras vectores ecuacion ecuaciones funciones parametros constantes dimension dimensiones distinto distintos cualquier cualquier_punto pesado ligero ligado uniforme clasico optico aparente estrecha recibida
+aplicada reales real complejo compleja totales relativa eficaz seleccion entrada salida deposito cadena cadenas interna doble triplica superficie distancia alturas curvas barra cinetica recorrido caida combinaciones temporal elemento integra bloque
+efectiva transferida depositada imagen imagenes producción produccion medio intensidad espacio conmuta sistemas reparto tamano cristalina invertida
+paciente pacientes enfermera enfermeras enfermero enfermeria enfermedad enfermedades cuidado cuidados tratamiento diagnostico diagnosticos valoracion valorar riesgo riesgos salud persona personas intervencion intervenciones
 prevencion control tecnica tecnicas tipo tipos fase fases grado grados nivel niveles menos mayor menor mayores antes despues durante sobre entre desde hasta cuando datos objetivo objetivos actividad actividades general edad horas
 semanas meses minutos signos signo sintomas sintoma grave graves leve moderada moderado aumento aumenta aumentar disminuye disminucion alteracion alteraciones perdida normal primera primer primero segunda segundo tercera principal
 principales forma formas causa causas factores factor posible medidas medida evitar vigilar administrar administracion dosis segun decreto articulo derecho derechos modelo teoria proceso procesos clinica clinico familia tiene tienen
