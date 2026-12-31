@@ -1,0 +1,231 @@
+@nuclear-01|Tiempo|Definición|Queda|Uso
+a1=Semivida T; a2=Vida media τ; a3=Dos vías de desintegración
+b1=ln 2/λ; b2=1/λ; b3=λ = λ₁ + λ₂
+c1=50 %; c2=37 %; c3=Probabilidad λ_i/λ
+d1=Fracción 1/2ⁿ; d2=Total N₀ = A₀·τ
+a1>b1 vale 1; a2>b2 vale 4; a3>b3 se tratan con 12
+b1>c1 tras ella 14; b2>c2 tras ella 5,14; b3>c3 reparte según 12
+c1>d1 repetida n veces 2; c2>d2 sirve para 15
+T Tiempo y actividad|Queda
+r Una semivida|50 %|14
+r 6,6 semividas|1 %|7
+@nuclear-02|Dato|Operación|Magnitud|Ejemplo
+a1=Masa del isótopo; a2=Flujo de neutrones Φ; a3=Actividad inicial
+b1=Por N_A/M; b2=Por N·σ; b3=Entre λ
+c1=Actividad λ·N; c2=Factor 1 − e^(−λt); c3=Desintegraciones totales
+d1=Radio: 3,65·10¹⁰ Bq/g; d2=87,5 % en tres semividas; d3=1,15·10¹² con 1 mCi
+a1>b1 se convierte en átomos 1; a2>b2 se multiplica 5,6; a3>b3 se divide 4
+b1>c1 da la 1; b2>c2 crece con el 5; b3>c3 da las 4
+c1>d1 por gramo de 2; c2>d2 llega al 10; c3>d3 son 4
+T Irradiación|Fracción de saturación
+r Una semivida|50 %|10
+r Tres semividas|87,5 %|10
+@nuclear-03|Padre|Relación o serie|Resultado|Detalle
+a1=T₁ ≫ T₂; a2=T₁ algo mayor; a3=²³⁸U; a4=²³²Th
+b1=Equilibrio secular; b2=Equilibrio transitorio; b3=Serie 4n + 2; b4=Serie 4n
+c1=Actividades iguales; c2=²⁰⁶Pb; c3=²⁰⁸Pb
+d1=N₁/T₁ = N₂/T₂; d2=8 alfa y 6 beta; d3=6 alfa y 4 beta
+a1>b1 da 1; a2>b2 da 3; a3>b3 encabeza la 5; a4>b4 encabeza la 5
+b1>c1 lleva a 2; b3>c2 acaba en 6; b4>c3 acaba en 8
+c1>d1 se escribe 2; c2>d2 se alcanza con 7; c3>d3 se alcanza con 8
+T Series radiactivas|Regla|Final
+r Torio|4n|²⁰⁸Pb|5,8
+r Neptunio|4n + 1|²⁰⁹Bi|5,13
+r Uranio|4n + 2|²⁰⁶Pb|5,6
+@nuclear-04|Isótopo|Origen o dato|Señal|Edad
+a1=¹⁴C; a2=Tritio
+b1=¹⁴N con un neutrón; b2=Semivida de 12,3 años; b3=Intercambio con el ambiente
+c1=15 por minuto y gramo; c2=375 por minuto en 200 g; c3=40 % de actividad
+d1=3 semividas; d2=16,3 años; d3=Límite: 50 000 años
+a1>b1 se forma de 3; a2>b2 tiene una 4; a1>b3 se repone por el 8
+b3>c1 mantiene 2; b2>c3 si queda el 4
+c1>d1 comparada con la muestra da 2; c2>d1 han pasado 2; c3>d2 han pasado 4; a1>d3 tiene un 7
+T Fracción que queda|Tiempo en semividas
+r 3/4|0,415|6
+r 2/3|0,585|6
+@nuclear-05|Magnitud|Mecanismo|Relación|Consecuencia
+a1=Valor Q; a2=Barrera de Coulomb
+b1=Reparto con el núcleo hijo; b2=Efecto túnel; b3=Hijo excitado
+c1=T = Q·(A − 4)/A; c2=λ ≈ f·P; c3=Geiger-Nuttall
+d1=Espectro discreto; d2=Más Q, menos semivida; d3=Alfa menor y gamma
+a1>b1 se divide en 1; a2>b2 se atraviesa por 12; a1>b3 baja si hay un 13
+b1>c1 da 1; b2>c2 da 5; b2>c3 explica la 4,6
+c1>d1 por eso hay 3; c3>d2 afirma que 4; b3>d3 emite 13
+T Reparto de energía|Fracción de Q
+r Alfa|(A − 4)/A|1
+r Núcleo hijo|4/A|1,2
+@nuclear-06|Situación del núcleo|Proceso|Emisión|Espectro o señal
+a1=Exceso de neutrones; a2=Exceso de protones
+b1=β⁻; b2=β⁺; b3=Captura electrónica
+c1=Electrón y antineutrino; c2=Positrón y neutrino; c3=Solo neutrino
+d1=Continuo; d2=Discreto; d3=Pico de 511 keV; d4=Rayos X
+a1>b1 lleva a 20; a2>b2 lleva a 20; a2>b3 lleva a 20; b2>b3 compite con 7
+b1>c1 emite 1; b2>c2 emite 9; b3>c3 emite 5
+c1>d1 con espectro 3; c3>d2 con espectro 5; c2>d3 al aniquilarse 9; b3>d4 se detecta por 6
+T Energía disponible con masas atómicas|Q
+r β⁻|M_padre − M_hijo|18
+r β⁺|M_padre − M_hijo − 2·m_e|19
+@nuclear-07|Estado excitado|Vía|Regla|Señal
+a1=2⁺ → 0⁺; a2=0⁺ → 0⁺; a3=3/2⁺ → 5/2⁺
+b1=Emisión gamma; b2=Conversión interna
+c1=Solo E2; c2=M1 y E2; c3=Crece como Z³
+d1=Electrón discreto; d2=Rayos X; d3=Mössbauer
+a1>b1 decae por 7; a2>b2 solo puede por 6; a3>b1 decae por 8
+b1>c1 en el primer caso 7; b1>c2 en el tercero 8; b2>c3 su coeficiente 4
+b2>d1 emite un 1,2; b2>d2 deja un hueco y 3; b1>d3 sin retroceso es el 13
+T Paridad de los multipolos|Cambio
+r Eléctrico EL|(−1)^L|17
+r Magnético ML|(−1)^(L+1)|17
+@nuclear-08|Propiedad|Regla|Dato|Excepción o matiz
+a1=Radio; a2=Densidad; a3=Estabilidad; a4=Números mágicos
+b1=R = r₀·A^(1/3); b2=Constante; b3=Par-par; b4=Capas cerradas en 2, 8, 20, 28, 50, 82 y 126
+c1=²⁰⁸Pb: 7 fm; c2=2,3·10¹⁷ kg/m³; c3=58 % de los estables
+d1=Tc y Pm sin isótopos estables; d2=⁵⁶Ni no es estable
+a1>b1 cumple 1; a2>b2 es 3; a3>b3 se favorece si es 5; a4>b4 son 8
+b1>c1 da 1; b2>c2 vale 3; b3>c3 son el 5
+a3>d1 falla en 7; b4>d2 aunque 9
+T Nombres|Tienen igual
+r Isótopos|Z|12
+r Isótonos|N|12
+r Isóbaros|A|10
+@nuclear-09|Término|Dependencia|Origen|Consecuencia
+a1=Volumen; a2=Superficie; a3=Coulomb; a4=Asimetría; a5=Apareamiento
+b1=A; b2=A^(2/3); b3=Z²/A^(1/3); b4=(N − Z)²/A; b5=±δ
+c1=B/A cercano a 8 MeV; c2=Limita los núcleos pesados; c3=Favorece par-par
+d1=Máximo en ⁵⁶Fe; d2=³H más ligado que ³He
+a1>b1 crece con 13; a2>b2 resta con 13; a3>b3 resta con 7,13; a4>b4 resta con 13; a5>b5 aporta 13
+b1>c1 domina y da 2; b5>c3 suma cuando 14; b3>d2 explica que 9
+b3>c2 por eso la fisión 15; c1>d1 llega a su 3
+T Energías de enlace|Valor
+r Deuterón|2,22 MeV|4
+r ⁴He|28,3 MeV|5
+r ¹⁶O, por nucleón|7,98 MeV|2
+@nuclear-10|Núcleo|Regla|Espín y paridad|Consecuencia
+a1=Par-par; a2=A impar; a3=Deuterón
+b1=Nucleones apareados; b2=Un nucleón desapareado; b3=Mezcla de S y D
+c1=0⁺; c2=j con paridad (−1)^l; c3=1⁺
+d1=Sin momento magnético; d2=¹⁷O: 5/2⁺; d3=Momento cuadrupolar positivo
+a1>b1 tiene todos sus 1; a2>b2 tiene 2; a3>b3 es una 5
+b1>c1 da 1; b2>c2 da 2; b3>c3 da 5
+c1>d1 por eso 8; c2>d2 en el caso 2; b3>d3 le da un 5,6
+T Capacidad de niveles|Nucleones
+r 1f₇/₂|8|3
+r 1g₉/₂ (l = 4)|10|3
+@nuclear-11|Observación|Interpretación|Expresión|Valor
+a1=Corto alcance; a2=Desfase que cambia de signo; a3=Triplete con longitud positiva; a4=Aumento hacia atrás
+b1=Mediador con masa; b2=Repulsión a corta distancia; b3=Estado ligado; b4=Términos de intercambio
+c1=ħ/(m·c); c2=Potencial de Yukawa; c3=σ = 4π·a²
+d1=200 MeV/c²; d2=Decae más que Coulomb; d3=4,03 barn
+a1>b1 implica un 2; a2>b2 indica 6; a3>b3 indica un 7; a4>b4 se debe a 8
+b1>c1 fija el alcance 2; b1>c2 da el 4; b3>c3 a baja energía 9
+c1>d1 con 1 fm da 2; c2>d2 por eso 3; c3>d3 con 5,66 fm da 9
+T Yukawa y Coulomb|Mediador|Alcance
+r Yukawa|Con masa|Corto|2,3
+r Coulomb|Fotón sin masa|Infinito|3
+@nuclear-12|Entrada|Proceso|Salida|Magnitud
+a1=Neutrón térmico; a2=Moderador ligero; a3=Mezcla de berilio y emisor alfa
+b1=Fisión del ²³⁵U; b2=Frena los neutrones; b3=Reacción (α,n)
+c1=Fragmentos asimétricos; c2=2,4 neutrones; c3=200 MeV
+d1=Factor k; d2=8,2·10¹⁰ J por gramo; d3=Neutrones de 4 MeV
+a1>b1 provoca la 7; a2>b2 al chocar 6; a3>b3 funciona por 12
+b1>c1 produce 8; b1>c2 emite 13; b1>c3 libera 1
+c2>d1 determinan el 4,15; c3>d2 equivale a 2; b3>d3 emite 12
+T Estado del reactor|k
+r Subcrítico|Menor que 1|15
+r Crítico|Igual a 1|4
+r Supercrítico|Mayor que 1|15
+@nuclear-13|Combustible|Obstáculo o ciclo|Reacción|Energía o dato
+a1=Deuterio y tritio; a2=Dos deuterones; a3=Hidrógeno en estrellas
+b1=Barrera de Coulomb; b2=Ciclo CNO; b3=Cadena protón-protón
+c1=⁴He + n; c2=³H + ¹H; c3=¹²C como catalizador
+d1=17,6 MeV; d2=4 MeV; d3=Criterio de Lawson
+a1>b1 debe superar la 6; a2>b1 debe superar la 7; a3>b2 en las masivas 14; a3>b3 en el Sol 14
+b1>c1 superada, da 1; b1>c2 superada, da 2; b2>c3 utiliza 5
+c1>d1 libera 1; c2>d2 libera 2; b1>d3 el confinamiento sigue el 3,15
+T Reparto en D + T|Energía
+r Alfa|3,5 MeV|1
+r Neutrón|14,1 MeV|1
+@nuclear-14|Reacción|Balance|Tipo|Resultado
+a1=p + p → antiprotón; a2=¹⁰B(n,α)⁷Li; a3=(p,d); a4=Resonancia aislada
+b1=Q < 0; b2=Q = 2,31 MeV; b3=Arranca un nucleón; b4=Núcleo compuesto
+c1=Con umbral; c2=Exotérmica; c3=Pick-up; c4=Breit-Wigner
+d1=5,6 GeV; d2=Alfa de 1,47 MeV; d3=Vive 10⁻¹⁶ s
+a1>b1 tiene 3,15; a2>b2 libera 6; a3>b3 el proyectil 8,12; a4>b4 pasa por un 9
+b1>c1 es 15; b2>c2 es 15; b3>c3 se llama 8,12; b4>c4 se describe con 9
+c1>d1 vale 3; c2>d2 deja una 6; b4>d3 dura más: 13
+T Umbrales con protón en reposo|Energía cinética
+r Crear π⁰ en p + p|280 MeV|2
+r Crear π⁺ con un fotón|151 MeV|4
+r Crear antiprotón en p + p|5,6 GeV|3
+@nuclear-15|Quarks|Grupo|Ejemplo|Propiedad
+a1=Tres quarks; a2=Quark y antiquark; a3=u, c, t; a4=d, s, b
+b1=Barión; b2=Mesón; b3=Carga +2/3; b4=Carga −1/3
+c1=Protón uud; c2=Ξ⁰ uss; c3=π⁺; c4=J/ψ
+d1=Sin color; d2=Top, el más pesado; d3=c y anti-c
+a1>b1 forman un 6; a2>b2 forman un 6; a3>b3 llevan 1; a4>b4 llevan 1
+b1>c1 como el 2; b1>c2 como el 3; b2>c3 como el 2; b2>c4 como la 5
+b1>d1 siempre 8; a3>d2 incluyen al 10; c4>d3 contiene 5
+T Contenido en quarks|Quarks
+r Neutrón|udd|2
+r Σ⁰|uds|3
+r K⁺|u y anti-s|4
+@nuclear-16|Partícula|Clase|Isospín|Rasgo
+a1=Pion; a2=Kaón; a3=Nucleón; a4=Λ y Σ; a5=Δ
+b1=Mesón, espín entero; b2=Barión, espín semientero
+c1=Isospín 1; c2=Isospín 1/2; c3=Isospín 3/2
+d1=0⁻; d2=Q = T₃ + Y/2; d3=Hiperones
+a1>b1 es 1,2; a2>b1 es 1; a3>b2 es 1; a4>b2 es 1; a5>b2 es 1
+a1>c1 tiene 15; a2>c2 tiene 15; a3>c2 tiene 15; a5>c3 tiene 6
+a1>d1 su espín-paridad 2; c2>d2 da la carga con 4; a4>d3 son 9
+T Masas en MeV|Masa
+r Muon|106|14
+r Pion|140|14
+r Kaón|495|14
+r Protón|938|14
+@nuclear-17|Interacción|Mediador|Grupo|Participan
+a1=Fuerte; a2=Débil; a3=Electromagnética; a4=Gravitatoria
+b1=Gluones; b2=W y Z⁰; b3=Fotón; b4=Gravitón, espín 2
+c1=SU(3); c2=SU(2) × U(1)
+d1=Solo hadrones y quarks; d2=También los neutrinos
+a1>b1 actúa por 15; a2>b2 actúa por 15; a3>b3 actúa por 15; a4>b4 actuaría por el 8
+b1>c1 corresponden al grupo 9; b2>c2 corresponden a 9; b3>c2 corresponde a 9
+c1>d1 no afecta a leptones: 1; a2>d2 la sienten 5,17
+T Masas de bosones|Masa
+r W|80,4 GeV|6
+r Z⁰|91,2 GeV|6
+r Higgs|125 GeV|7
+@nuclear-18|Interacción|Conserva|No conserva|Ejemplo
+a1=Fuerte; a2=Electromagnética; a3=Débil
+b1=Paridad y extrañeza; b2=Carga; b3=Número leptónico
+c1=Isospín total; c2=Paridad; c3=CP
+d1=η → γγ; d2=Neutrinos levógiros; d3=Kaones neutros
+a1>b1 respeta la 1,14; a2>b1 respeta la 4; a3>b2 respeta la 13; a3>b3 respeta el 13
+a2>c1 cambia el 4; a3>c2 viola la 1; a3>c3 viola a veces 3
+a2>d1 produce 10; c2>d2 se ve en los 2; c3>d3 se vio en los 3
+T ¿Es posible?|Respuesta|Motivo
+r π⁺ → μ⁺ + ν_μ|Sí|Conserva todo|7
+r μ⁻ → e⁻ + antineutrino|No|Número leptónico|8
+r p + antiprotón → π⁺ + π⁰|No|Carga|9
+@nuclear-19|Interacción|Vida típica|Partícula|Observación
+a1=Fuerte; a2=Electromagnética; a3=Débil
+b1=10⁻²³ s; b2=10⁻²⁰ a 10⁻¹⁶ s; b3=Desde 10⁻¹³ s
+c1=Resonancia Δ; c2=π⁰; c3=Muon, 2 μs; c4=Neutrón, 879 s
+d1=Anchura τ = ħ/Γ; d2=Dilatación por γ
+a1>b1 actúa en 7; a2>b2 actúa en 7; a3>b3 actúa en 7
+b1>c1 caracteriza a la 9; b2>c2 caracteriza al 4; b3>c3 incluye al 4; b3>c4 incluye al 5
+c1>d1 se mide por su 1; c3>d2 llega al suelo por 6
+T Vidas medias|Valor
+r Pion cargado|26 ns|4
+r Muon|2 μs|4
+r Neutrón libre|879 s|5
+@nuclear-20|Estado inicial|Productos|Ley|Energía
+a1=e⁺ y e⁻ en reposo; a2=π⁰ en reposo; a3=π⁺ en reposo; a4=Choque inelástico
+b1=Dos fotones; b2=Muon y neutrino; b3=Una sola partícula
+c1=Momentos opuestos; c2=E₁ = (M² + m₁² − m₂²)·c²/(2M); c3=p·c = √(T² + 2·T·m·c²)
+d1=511 keV cada uno; d2=67,5 MeV cada uno; d3=El ligero, más energía
+a1>b1 se aniquilan en 1; a2>b1 decae en 2; a3>b2 decae en 3; a4>b3 deja 5
+b1>c1 salen con 7; b2>c2 cumplen 3; b3>c3 conserva 5
+c1>d1 en la aniquilación 1; c1>d2 en el pion 2; c2>d3 implica que 10
+T Fotones de dos desintegraciones|Energía|Longitud de onda
+r Aniquilación|511 keV|2,43·10⁻³ nm|1
+r π⁰|67,5 MeV|1,84·10⁻¹⁴ m|2

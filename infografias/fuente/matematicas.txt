@@ -55,7 +55,7 @@ c1>d2 da 1; c2>d3 en 10 dimensiones 3; b3>d4 da 6
 T Valores de gamma|Valor
 r Γ(1/2)|√π|1
 r Γ(5/2)|3√π/4|1
-r Γ(n)|(n − 1)!|15
+r Γ(n)|(n − 1)!|17
 @matematicas-06|Objeto|Operación|Propiedad|Aplicación
 a1=Campo escalar; a2=Campo vectorial; a3=Dos vectores; a4=Rotaciones SO(3)
 b1=Gradiente; b2=Divergencia del rotacional; b3=Producto vectorial; b4=Isomorfismo local

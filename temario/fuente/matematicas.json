@@ -703,6 +703,21 @@
       "2024-195"
      ],
      "nota": ""
+    },
+    {
+     "texto": "∫₀^∞ x³·e^(−x)dx = 3! = 6. Si la exponencial fuera creciente, e^(ax) con a > 0, la integral diverge.",
+     "preguntas": [
+      "2011-250",
+      "2012-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "∫tg⁴x dx entre 0 y π/4 = π/4 − 2/3 = 0,119.",
+     "preguntas": [
+      "2012-241"
+     ],
+     "nota": ""
     }
    ],
    "diagrama": "",
@@ -1522,6 +1537,9 @@
   "2014-230": "matematicas-05",
   "2018-196": "matematicas-05",
   "2024-195": "matematicas-05",
+  "2011-250": "matematicas-05",
+  "2012-225": "matematicas-05",
+  "2012-241": "matematicas-05",
   "2014-018": "matematicas-06",
   "2015-235": "matematicas-06",
   "2018-212": "matematicas-06",

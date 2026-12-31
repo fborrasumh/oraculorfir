@@ -1,0 +1,3137 @@
+{
+ "asig": "nuclear",
+ "temas": [
+  {
+   "id": "nuclear-01",
+   "nombre": "Ley de desintegración, semivida y vida media",
+   "resumen": "La ley exponencial y sus tres tiempos característicos. Muchas preguntas se resuelven contando semividas.",
+   "hechos": [
+    {
+     "texto": "A = λ·N = A₀·e^(−λt), con λ = ln 2/T. La ley vale para todo tipo de desintegración.",
+     "preguntas": [
+      "2011-183",
+      "2019-165",
+      "2021-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras n semividas queda 1/2ⁿ. De 800 a 50 GBq son 4 semividas; con ⁶⁰Co, 21,08 años.",
+     "preguntas": [
+      "2025-140",
+      "2018-138",
+      "2024-140",
+      "2020-091",
+      "2019-166",
+      "2026-138",
+      "2010-147",
+      "2015-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La semivida se lee en una serie de medidas: si 400 pasa a 199 en un intervalo, ese intervalo es la semivida.",
+     "preguntas": [
+      "2011-196",
+      "2014-180",
+      "2014-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vida media: el valor medio de la vida de un átomo, τ = 1/λ = T/ln 2.",
+     "preguntas": [
+      "2026-126",
+      "2024-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras un tiempo 1/λ la actividad cae en un factor e: ha desaparecido el 63 %.",
+     "preguntas": [
+      "2018-136",
+      "2023-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la semivida de X es igual a la vida media de Y, Y decae más rápido.",
+     "preguntas": [
+      "2020-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para que desaparezca el 99 % hacen falta 6,6 semividas: con ⁹⁰Sr, 186 años.",
+     "preguntas": [
+      "2011-193",
+      "2012-123",
+      "2022-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para volver atrás en el tiempo se multiplica: 50 kBq a las 3 p. m. eran 112 kBq a las 8 a. m.",
+     "preguntas": [
+      "2018-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cociente de dos actividades cambia de forma exponencial: si en 10 años es 2, en 20 años es 4.",
+     "preguntas": [
+      "2021-122",
+      "2011-195",
+      "2025-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una actividad de 2000 Bq son 2000 desintegraciones por segundo de media.",
+     "preguntas": [
+      "2011-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desintegración sigue una distribución binomial. La probabilidad de que un átomo decaiga en t es 1 − e^(−λt).",
+     "preguntas": [
+      "2013-141",
+      "2015-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay varias vías, las constantes se suman: λ = λ₁ + λ₂, y la rama i tiene probabilidad λ_i/λ.",
+     "preguntas": [
+      "2012-154",
+      "2026-133",
+      "2015-151",
+      "2026-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con eliminación biológica también se suman las constantes.",
+     "preguntas": [
+      "2018-135"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Semivida y vida media",
+     "puntos": [
+      "τ = 1,44·T. Tras una vida media queda el 37 %; tras una semivida, el 50 %.",
+      "Número total de desintegraciones de una fuente: N₀ = A₀·τ."
+     ]
+    },
+    {
+     "titulo": "Atajos",
+     "puntos": [
+      "10 semividas reducen la actividad unas 1000 veces.",
+      "Si λt es pequeño, la fracción que decae es aproximadamente λt.",
+      "Con 1 mCi de ⁹⁹ᵐTc se producen en total 1,15·10¹² desintegraciones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fracción queda tras n semividas?",
+     "r": "1/2ⁿ."
+    },
+    {
+     "p": "¿Qué relación hay entre vida media y semivida?",
+     "r": "τ = T/ln 2 = 1,44·T."
+    },
+    {
+     "p": "¿Qué queda tras una vida media?",
+     "r": "El 37 %."
+    },
+    {
+     "p": "¿Cómo se combinan dos vías de desintegración?",
+     "r": "Se suman sus constantes λ."
+    },
+    {
+     "p": "¿Cuántas desintegraciones da una fuente en total?",
+     "r": "N₀ = A₀·τ."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-02",
+   "nombre": "Actividad, masa y activación",
+   "resumen": "Pasar de gramos a becquerelios y calcular la actividad inducida en un reactor.",
+   "hechos": [
+    {
+     "texto": "A = λ·m·N_A/M. Con 1 MBq y un año de semivida hay 4,5·10¹³ átomos.",
+     "preguntas": [
+      "2022-143",
+      "2012-126",
+      "2012-120",
+      "2015-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Actividad específica del ²²⁶Ra: 3,65·10¹⁰ Bq/g = 3,65·10¹³ Bq/kg.",
+     "preguntas": [
+      "2018-133",
+      "2019-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potasio de una persona de 60 kg da según la respuesta oficial 185 Bq.",
+     "preguntas": [
+      "2021-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Número total de desintegraciones de una fuente: A₀/λ. Con 1 mCi de ⁹⁹ᵐTc son 1,15·10¹².",
+     "preguntas": [
+      "2025-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Activación: A = N·σ·Φ·(1 − e^(−λt)).",
+     "preguntas": [
+      "2021-116",
+      "2026-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tasa de activación por gramo: (N_A/M)·σ·Φ. Con ²³Na, 1,38·10¹¹ por gramo y segundo.",
+     "preguntas": [
+      "2012-148",
+      "2011-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Atenuación de neutrones térmicos en cadmio: x = ln(1000)/(N·σ) = 0,055 cm.",
+     "preguntas": [
+      "2026-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mezcla de isótopos: masa atómica media ponderada. El litio natural es un 92,51 % de ⁷Li.",
+     "preguntas": [
+      "2014-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una bomba de fisión supera en actividad a una unidad de ⁶⁰Co, a la gammagrafía y al mineral de uranio.",
+     "preguntas": [
+      "2026-135"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Saturación",
+     "puntos": [
+      "Tras una semivida de irradiación se alcanza el 50 % de la saturación; tras tres, el 87,5 %.",
+      "No compensa irradiar más de 4 o 5 semividas."
+     ]
+    },
+    {
+     "titulo": "Unidades",
+     "puntos": [
+      "1 Ci = 3,7·10¹⁰ Bq, casi la actividad de 1 g de ²²⁶Ra."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se pasa de masa a actividad?",
+     "r": "A = λ·m·N_A/M."
+    },
+    {
+     "p": "¿Cuál es la fórmula de activación?",
+     "r": "N·σ·Φ·(1 − e^(−λt))."
+    },
+    {
+     "p": "¿Cuánto vale 1 Ci?",
+     "r": "3,7·10¹⁰ Bq."
+    },
+    {
+     "p": "¿Qué saturación se alcanza en tres semividas?",
+     "r": "El 87,5 %."
+    },
+    {
+     "p": "¿Qué actividad específica tiene el ²²⁶Ra?",
+     "r": "3,65·10¹⁰ Bq/g."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-03",
+   "nombre": "Cadenas, equilibrio y series radiactivas",
+   "resumen": "Condición de equilibrio secular o transitorio y recuento de alfas y betas en las series naturales.",
+   "hechos": [
+    {
+     "texto": "Equilibrio secular: la semivida del padre es mucho mayor que la del hijo, T₁ ≫ T₂.",
+     "preguntas": [
+      "2013-125",
+      "2024-138",
+      "2011-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En equilibrio secular se igualan las actividades: N₁/T₁ = N₂/T₂.",
+     "preguntas": [
+      "2013-139",
+      "2024-142",
+      "2022-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Equilibrio transitorio: la semivida del padre es algo mayor, como 10 h frente a 1 h.",
+     "preguntas": [
+      "2014-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad del hijo es máxima cuando iguala a la del padre. Ocurre en t = ln(λ_D/λ_P)/(λ_D − λ_P).",
+     "preguntas": [
+      "2014-162",
+      "2021-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Series: torio 4n, neptunio 4n + 1, uranio 4n + 2, actinio 4n + 3.",
+     "preguntas": [
+      "2021-127",
+      "2022-207",
+      "2010-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serie del uranio acaba en ²⁰⁶Pb e incluye el ²²²Rn.",
+     "preguntas": [
+      "2014-163",
+      "2015-127",
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De ²³⁸U a ²⁰⁶Pb: 8 alfa y 6 beta. De ²³⁸U a ²²²Rn: 4 alfa y 2 beta.",
+     "preguntas": [
+      "2018-139",
+      "2020-100",
+      "2021-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De ²³²Th a ²⁰⁸Pb: 6 alfa y 4 beta.",
+     "preguntas": [
+      "2015-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una roca, el ²²⁶Ra puede tener más actividad que el ²¹⁰Po porque el ²²²Rn escapa como gas.",
+     "preguntas": [
+      "2022-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una emisión alfa y dos beta negativas dan un isótopo del núcleo inicial.",
+     "preguntas": [
+      "2022-142"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Contar partículas",
+     "puntos": [
+      "Número de alfa = ΔA/4. Número de beta = 2·(número de alfa) − ΔZ."
+     ]
+    },
+    {
+     "titulo": "Sin equilibrio",
+     "puntos": [
+      "Si el padre vive menos que el hijo, no hay equilibrio: queda solo el hijo.",
+      "La serie del neptunio no existe en la naturaleza, porque su semivida es corta frente a la edad de la Tierra; acaba en ²⁰⁹Bi."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo hay equilibrio secular?",
+     "r": "Cuando T del padre es mucho mayor que T del hijo."
+    },
+    {
+     "p": "¿Qué se iguala en el equilibrio secular?",
+     "r": "Las actividades."
+    },
+    {
+     "p": "¿En qué acaba la serie del uranio-238?",
+     "r": "En ²⁰⁶Pb."
+    },
+    {
+     "p": "¿Qué serie es 4n + 1?",
+     "r": "La del neptunio."
+    },
+    {
+     "p": "¿Cuántas alfa y beta hay de ²³²Th a ²⁰⁸Pb?",
+     "r": "6 alfa y 4 beta."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-04",
+   "nombre": "Datación con carbono-14 y otros relojes",
+   "resumen": "Problemas de edad a partir de la actividad específica. Casi siempre con 5730 años de semivida.",
+   "hechos": [
+    {
+     "texto": "t = (T/ln 2)·ln(A₀/A).",
+     "preguntas": [
+      "2014-154",
+      "2022-133",
+      "2025-141",
+      "2019-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carbono vivo: 15 desintegraciones por minuto y gramo. Una muestra con 375 por minuto en 200 g tiene 3 semividas: unos 17 200 años.",
+     "preguntas": [
+      "2026-134",
+      "2018-134",
+      "2012-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ¹⁴C atmosférico se forma cuando el nitrógeno-14 absorbe un neutrón y emite un protón.",
+     "preguntas": [
+      "2022-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tritio sirve para fechar líquidos: con el 40 % de actividad y 12,3 años de semivida, 16,3 años.",
+     "preguntas": [
+      "2019-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el agua pesada, el hidrógeno se ha sustituido por deuterio.",
+     "preguntas": [
+      "2020-119"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estimaciones rápidas",
+     "puntos": [
+      "Queda 3/4 de la actividad a 0,415 semividas; 2/3, a 0,585 semividas.",
+      "El método del ¹⁴C llega a unos 50 000 años."
+     ]
+    },
+    {
+     "titulo": "Fundamento",
+     "puntos": [
+      "El organismo vivo intercambia carbono con el ambiente; al morir, el ¹⁴C ya no se repone.",
+      "La relación ¹⁴C/¹²C en un ser vivo es de alrededor de 1,3·10⁻¹².",
+      "La semivida del ¹⁴C es de 5730 años."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué semivida tiene el ¹⁴C?",
+     "r": "5730 años."
+    },
+    {
+     "p": "¿Qué actividad tiene el carbono vivo?",
+     "r": "15 desintegraciones por minuto y gramo."
+    },
+    {
+     "p": "¿Cómo se forma el ¹⁴C?",
+     "r": "¹⁴N absorbe un neutrón y emite un protón."
+    },
+    {
+     "p": "¿Hasta qué edad sirve el ¹⁴C?",
+     "r": "Hasta unos 50 000 años."
+    },
+    {
+     "p": "¿Qué fórmula da la edad?",
+     "r": "t = (T/ln 2)·ln(A₀/A)."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-05",
+   "nombre": "Desintegración alfa",
+   "resumen": "Energía de la alfa, retroceso, efecto túnel y regla de Geiger-Nuttall.",
+   "hechos": [
+    {
+     "texto": "La partícula alfa se lleva casi toda la energía: T = Q·(1 − 4/A) = Q·(A − 4)/A.",
+     "preguntas": [
+      "2023-142",
+      "2010-149",
+      "2011-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo residual retrocede con T_R = T_α·4/(A − 4). Con ²²⁷Th y 6 MeV, 0,108 MeV.",
+     "preguntas": [
+      "2020-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro de energía de las alfas es discreto, no continuo.",
+     "preguntas": [
+      "2026-127",
+      "2025-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Geiger-Nuttall: a mayor Q, menor semivida.",
+     "preguntas": [
+      "2022-137",
+      "2024-132",
+      "2022-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gamow: λ ≈ f·P, con f la frecuencia de choque contra la barrera y P la probabilidad de atravesarla.",
+     "preguntas": [
+      "2025-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La altura de la barrera de Coulomb es proporcional a 1/R. La transmisión crece exponencialmente con la energía.",
+     "preguntas": [
+      "2020-117",
+      "2010-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual constante de desintegración, un núcleo con Z menor emite alfas de menor energía.",
+     "preguntas": [
+      "2018-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Solo es posible a partir de cierto número atómico. Que Q sea positivo no significa que sea instantánea.",
+     "preguntas": [
+      "2010-161",
+      "2024-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los emisores alfa pesados son estables frente a la emisión de neutrones.",
+     "preguntas": [
+      "2014-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía liberada procede de una disminución de la masa.",
+     "preguntas": [
+      "2026-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para decidir la vía se comparan masas atómicas. El ²²⁵Ac emite alfa, pero no beta.",
+     "preguntas": [
+      "2012-128"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Efecto túnel",
+     "puntos": [
+      "La alfa tiene unos 5 MeV y la barrera supera los 20 MeV: solo sale por efecto túnel."
+     ]
+    },
+    {
+     "titulo": "Estructura fina",
+     "puntos": [
+      "Si el hijo queda excitado, la alfa sale con menos energía y se emite después un gamma.",
+      "Q = (M_padre − M_hijo − M_He)·c², con masas atómicas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué energía se lleva la alfa?",
+     "r": "Q·(A − 4)/A."
+    },
+    {
+     "p": "¿Qué dice Geiger-Nuttall?",
+     "r": "A mayor Q, menor semivida."
+    },
+    {
+     "p": "¿Cómo sale la alfa del núcleo?",
+     "r": "Por efecto túnel."
+    },
+    {
+     "p": "¿Cómo es el espectro alfa?",
+     "r": "Discreto."
+    },
+    {
+     "p": "¿Qué pasa si el hijo queda excitado?",
+     "r": "La alfa lleva menos energía y se emite un gamma."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-06",
+   "nombre": "Desintegración beta y captura electrónica",
+   "resumen": "Qué se emite, cómo es el espectro y cuándo es posible cada vía. Es el tema con más preguntas de Física nuclear.",
+   "hechos": [
+    {
+     "texto": "β⁻: n → p + e⁻ + antineutrino. A no cambia y Z sube 1.",
+     "preguntas": [
+      "2025-147",
+      "2026-142",
+      "2010-199",
+      "2025-150",
+      "2018-143",
+      "2018-137",
+      "2020-096",
+      "2010-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A nivel de quarks, d → u con emisión de un W⁻.",
+     "preguntas": [
+      "2013-167",
+      "2020-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espectro beta es continuo porque la energía se reparte con el neutrino.",
+     "preguntas": [
+      "2026-136",
+      "2022-136",
+      "2013-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía media de la beta es aproximadamente un tercio de la máxima. Para un mismo núcleo, es mayor en β⁺ que en β⁻.",
+     "preguntas": [
+      "2019-172",
+      "2025-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Captura electrónica: p + e⁻ → n + neutrino. El neutrino sale con energía discreta.",
+     "preguntas": [
+      "2024-135",
+      "2012-139",
+      "2022-144",
+      "2024-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La captura se detecta por los rayos X o los electrones Auger del átomo hijo.",
+     "preguntas": [
+      "2011-211",
+      "2025-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "β⁺ y captura electrónica compiten y dejan el mismo núcleo.",
+     "preguntas": [
+      "2010-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "β⁺ exige que las masas atómicas difieran en más de 2·m_e = 1,022 MeV. El ⁷Be solo decae por captura.",
+     "preguntas": [
+      "2022-140",
+      "2015-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los núcleos ¹³N y ¹⁸F emiten positrones, que producen un pico de 511 keV.",
+     "preguntas": [
+      "2021-126",
+      "2019-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁶⁰Co decae por β⁻ a un estado excitado del ⁶⁰Ni, que emite dos gammas de 1,17 y 1,33 MeV.",
+     "preguntas": [
+      "2025-146",
+      "2023-148",
+      "2012-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un núcleo impar-impar como el ⁷⁴As puede decaer a ⁷⁴Ge y a ⁷⁴Se.",
+     "preguntas": [
+      "2024-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Doble beta: ⁷⁶Ge → ⁷⁶Se y ¹²⁸Te → ¹²⁸Xe, con dos electrones y dos antineutrinos.",
+     "preguntas": [
+      "2024-143",
+      "2014-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transición permitida: Δl = 0, sin cambio de paridad y ΔJ de 0 o 1. De 0⁺ no se pasa a 2⁻ por vía permitida.",
+     "preguntas": [
+      "2023-136",
+      "2019-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gran variedad de semividas beta se debe a la dificultad de emitir el par con momento angular mayor que 0.",
+     "preguntas": [
+      "2023-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La masa del núcleo padre supera a la suma de la del hijo y la del electrón.",
+     "preguntas": [
+      "2023-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁹⁹Mo da ⁹⁹ᵐTc con emisión de electrón y gamma. El ²⁸Al, formado a partir de ²⁷Al y un neutrón, es emisor β⁻.",
+     "preguntas": [
+      "2019-164",
+      "2023-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un antineutrino y un protón pueden dar un neutrón y un positrón.",
+     "preguntas": [
+      "2010-200"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Balance con masas atómicas",
+     "puntos": [
+      "Q(β⁻) = M_padre − M_hijo. Q(captura) = M_padre − M_hijo − energía de enlace.",
+      "Q(β⁺) = M_padre − M_hijo − 2·m_e."
+     ]
+    },
+    {
+     "titulo": "Pistas de examen",
+     "puntos": [
+      "Exceso de neutrones: β⁻. Exceso de protones: β⁺ o captura.",
+      "La captura gana a β⁺ en núcleos pesados, porque sus electrones K están más cerca del núcleo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se emite en β⁻?",
+     "r": "Un electrón y un antineutrino."
+    },
+    {
+     "p": "¿Por qué es continuo el espectro beta?",
+     "r": "Porque la energía se reparte con el neutrino."
+    },
+    {
+     "p": "¿Qué diferencia de masa exige β⁺?",
+     "r": "Más de 2·m_e = 1,022 MeV."
+    },
+    {
+     "p": "¿Qué cambia a nivel de quarks en β⁻?",
+     "r": "Un quark d pasa a u."
+    },
+    {
+     "p": "¿Qué emite la captura electrónica?",
+     "r": "Un neutrino de energía discreta y rayos X."
+    },
+    {
+     "p": "¿Cuánto vale la energía media beta?",
+     "r": "Un tercio de la máxima, aproximadamente."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-07",
+   "nombre": "Transiciones gamma y conversión interna",
+   "resumen": "Reglas de selección, estimaciones de Weisskopf y electrones de conversión.",
+   "hechos": [
+    {
+     "texto": "Conversión interna: el núcleo excitado cede su energía a un electrón atómico, que sale despedido.",
+     "preguntas": [
+      "2024-106",
+      "2012-125",
+      "2013-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los electrones de conversión tienen energía discreta. En ¹³⁷Cs, 0,624 y 0,656 MeV.",
+     "preguntas": [
+      "2020-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la conversión interna se observan rayos X. Sus electrones sirven para calibrar detectores beta.",
+     "preguntas": [
+      "2013-131",
+      "2013-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de conversión depende de Z, de la energía y de la multipolaridad. Crece como Z³, no como Z⁴.",
+     "preguntas": [
+      "2023-138",
+      "2014-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un núcleo excitado puede emitir gamma, hacer conversión interna o crear un par interno.",
+     "preguntas": [
+      "2022-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre dos estados 0⁺ no se puede emitir un solo gamma. A 691 keV, solo queda la conversión interna.",
+     "preguntas": [
+      "2021-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De 2⁺ a 0⁺ solo hay E2.",
+     "preguntas": [
+      "2014-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De 3/2⁺ a 5/2⁺: M1 con mezcla de E2. De 1/2⁻ a 3/2⁻ también es posible M1.",
+     "preguntas": [
+      "2024-134",
+      "2020-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Weisskopf, la multipolaridad más baja es la más probable.",
+     "preguntas": [
+      "2023-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No existe el fotón E0.",
+     "preguntas": [
+      "2022-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La excitación de 1p₁/₂ a 1d puede contribuir a los estados que salen de combinar los dos momentos angulares.",
+     "preguntas": [
+      "2020-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Captura electrónica seguida de conversión interna: se emiten un neutrino y un electrón.",
+     "preguntas": [
+      "2011-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Mössbauer: absorción resonante de rayos gamma sin retroceso.",
+     "preguntas": [
+      "2021-121",
+      "2015-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los rayos X y los gamma se diferencian en su origen: atómico o nuclear.",
+     "preguntas": [
+      "2023-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Retroceso del núcleo al emitir un gamma: E²/(2·M·c²). En ⁹⁹Tc, 0,11 eV.",
+     "preguntas": [
+      "2012-135"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas de selección",
+     "puntos": [
+      "|J_i − J_f| ≤ L ≤ J_i + J_f, con L ≥ 1.",
+      "Paridad: EL cambia como (−1)^L; ML, como (−1)^(L+1)."
+     ]
+    },
+    {
+     "titulo": "Energía del electrón",
+     "puntos": [
+      "T = E_transición − energía de ligadura de la capa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la conversión interna?",
+     "r": "La cesión de energía del núcleo a un electrón atómico."
+    },
+    {
+     "p": "¿Qué transición gamma es imposible?",
+     "r": "0⁺ → 0⁺ con un solo fotón."
+    },
+    {
+     "p": "¿Qué multipolo emite 2⁺ → 0⁺?",
+     "r": "E2."
+    },
+    {
+     "p": "¿Qué paridad tiene EL?",
+     "r": "(−1)^L."
+    },
+    {
+     "p": "¿Qué emplea la espectroscopía Mössbauer?",
+     "r": "Rayos gamma."
+    },
+    {
+     "p": "¿En qué se diferencian los rayos X y los gamma?",
+     "r": "En su origen."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-08",
+   "nombre": "Tamaño, densidad y estabilidad nuclear",
+   "resumen": "R = r₀·A^(1/3), números mágicos y qué combinaciones de Z y N son estables.",
+   "hechos": [
+    {
+     "texto": "R = r₀·A^(1/3), con r₀ = 1,2 fm. El ²⁰⁸Pb mide unos 7 fm y el ²³⁹Pu, 7,44 fm.",
+     "preguntas": [
+      "2026-122",
+      "2019-130",
+      "2024-130",
+      "2018-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cociente de radios es la raíz cúbica del cociente de A. ⁸Be/²⁷Al: (8/27)^(1/3).",
+     "preguntas": [
+      "2023-137",
+      "2015-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La densidad nuclear es uniforme, unos 2,3·10¹⁷ kg/m³, y el volumen es proporcional a A.",
+     "preguntas": [
+      "2019-176",
+      "2013-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de forma nuclear es la transformada de Fourier de la distribución de carga.",
+     "preguntas": [
+      "2018-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de los núcleos estables son par-par: alrededor del 58 %.",
+     "preguntas": [
+      "2015-126",
+      "2011-174",
+      "2020-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con A impar hay como mucho uno o dos nucleidos estables. La mayoría está en la zona A > Z del plano A-Z.",
+     "preguntas": [
+      "2018-156",
+      "2019-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Todos los elementos con Z < 83 tienen algún isótopo estable, salvo Tc y Pm.",
+     "preguntas": [
+      "2022-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Números mágicos: 2, 8, 20, 28, 50, 82 y 126. El 92 no lo es.",
+     "preguntas": [
+      "2010-190",
+      "2020-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁵⁶Ni es doblemente mágico, pero no estable. El ²⁰⁶Pb es estable.",
+     "preguntas": [
+      "2024-206",
+      "2020-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Isóbaros: igual A y distinto Z.",
+     "preguntas": [
+      "2019-188"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valle de estabilidad",
+     "puntos": [
+      "Los núcleos ligeros estables tienen N ≈ Z; los pesados, N/Z cercano a 1,5."
+     ]
+    },
+    {
+     "titulo": "Vocabulario",
+     "puntos": [
+      "Isótopos: igual Z. Isótonos: igual N. Isómeros: el mismo núcleo en distinto estado de energía.",
+      "El radio de un núcleo de masa 125 es la mitad del de uno de masa 1000: la raíz cúbica crece despacio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la fórmula del radio nuclear?",
+     "r": "R = 1,2·A^(1/3) fm."
+    },
+    {
+     "p": "¿Depende la densidad nuclear de A?",
+     "r": "No, es casi constante."
+    },
+    {
+     "p": "¿Cuáles son los números mágicos?",
+     "r": "2, 8, 20, 28, 50, 82 y 126."
+    },
+    {
+     "p": "¿Qué elementos con Z < 83 no tienen isótopos estables?",
+     "r": "Tc y Pm."
+    },
+    {
+     "p": "¿Qué son los isótonos?",
+     "r": "Núcleos con igual N."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-09",
+   "nombre": "Energía de enlace y fórmula semiempírica",
+   "resumen": "Defecto de masa, los cinco términos de Weizsäcker y el máximo cerca del hierro.",
+   "hechos": [
+    {
+     "texto": "Energía de enlace: B = (Z·m_p + N·m_n − M)·c². 1 u = 931,5 MeV.",
+     "preguntas": [
+      "2019-200",
+      "2019-181",
+      "2012-253",
+      "2018-158",
+      "2011-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "B/A ronda los 8 MeV en núcleos estables con A > 12. En ¹⁶O, 7,98; en ²³Na, 8,11.",
+     "preguntas": [
+      "2023-127",
+      "2011-177",
+      "2022-123",
+      "2015-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El máximo de B/A está cerca del ⁵⁶Fe. Entre ²H, ⁴He, ⁴⁰Ca, ⁶³Cu y ²³⁸U, gana el cobre.",
+     "preguntas": [
+      "2022-128",
+      "2010-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Deuterón: 2,22 MeV. Esa es la energía que se libera en p + n → d + γ.",
+     "preguntas": [
+      "2024-133",
+      "2011-190",
+      "2014-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "⁴He: 28,3 MeV en 6 parejas de nucleones, 4,72 MeV por pareja.",
+     "preguntas": [
+      "2012-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cinco términos: volumen, superficie, Coulomb, asimetría y apareamiento.",
+     "preguntas": [
+      "2023-135",
+      "2024-136",
+      "2021-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término de Coulomb va como Z²/A^(1/3).",
+     "preguntas": [
+      "2022-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término de apareamiento, escrito para la masa, es negativo en núcleos par-par.",
+     "preguntas": [
+      "2014-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ³H está más ligado que el ³He, porque solo tiene un protón.",
+     "preguntas": [
+      "2022-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En núcleos espejo, la diferencia de energía de Coulomb es proporcional a 2Z − 1.",
+     "preguntas": [
+      "2018-155",
+      "2015-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de la gota no sirve para núcleos con A menor que 20.",
+     "preguntas": [
+      "2010-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía de enlace del hidrógeno, 13,6 eV, solo cambia su masa en un 1,45·10⁻⁶ %.",
+     "preguntas": [
+      "2018-176"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Signos de los términos en B",
+     "puntos": [
+      "Volumen +a·A; superficie −a·A^(2/3); Coulomb −a·Z²/A^(1/3); asimetría −a·(N − Z)²/A; apareamiento ±δ.",
+      "δ suma en núcleos par-par, resta en impar-impar y es 0 con A impar."
+     ]
+    },
+    {
+     "titulo": "Consecuencias",
+     "puntos": [
+      "A la izquierda del hierro la fusión libera energía; a la derecha, la fisión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale B/A en núcleos medios?",
+     "r": "Unos 8 MeV."
+    },
+    {
+     "p": "¿Qué energía de enlace tiene el deuterón?",
+     "r": "2,22 MeV."
+    },
+    {
+     "p": "¿Cuáles son los cinco términos?",
+     "r": "Volumen, superficie, Coulomb, asimetría y apareamiento."
+    },
+    {
+     "p": "¿Dónde está el máximo de B/A?",
+     "r": "Cerca del ⁵⁶Fe."
+    },
+    {
+     "p": "¿A cuánta energía equivale 1 u?",
+     "r": "A 931,5 MeV."
+    },
+    {
+     "p": "¿Quién está más ligado, ³H o ³He?",
+     "r": "³H."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-10",
+   "nombre": "Modelo de capas, espín y momentos nucleares",
+   "resumen": "Predicción del espín y la paridad, y momentos magnético y cuadrupolar.",
+   "hechos": [
+    {
+     "texto": "Los núcleos par-par tienen 0⁺ en su estado fundamental.",
+     "preguntas": [
+      "2024-129",
+      "2011-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con A impar, el nucleón desapareado fija el espín, y la paridad es (−1)^l. ¹⁷O: 5/2⁺. ⁴³Ca: 7/2⁻.",
+     "preguntas": [
+      "2020-120",
+      "2025-128",
+      "2022-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un nivel j admite 2j + 1 nucleones. 8 nucleones con paridad negativa: l = 3, j = 7/2. 10 con paridad positiva: l = 4, j = 9/2.",
+     "preguntas": [
+      "2020-102",
+      "2023-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término espín-órbita explica los números mágicos.",
+     "preguntas": [
+      "2021-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El deuterón es 1⁺, con mezcla de estados S y D: a = 0,98 y b = 0,2.",
+     "preguntas": [
+      "2023-131",
+      "2021-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El momento cuadrupolar del deuterón es positivo: está alargado en la dirección del espín.",
+     "preguntas": [
+      "2018-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Momento cuadrupolar observado: Q_J = Q₀·(2J − 1)/(2J + 2).",
+     "preguntas": [
+      "2015-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un núcleo con espín 0, como ¹²C o ¹⁶O, no tiene momento magnético ni sirve para resonancia magnética.",
+     "preguntas": [
+      "2023-206",
+      "2018-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Frecuencia de resonancia magnética nuclear: f = g·μ_N·B/h.",
+     "preguntas": [
+      "2025-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un protón tratado como cuerpo uniforme con s = 1/2 tendría un momento √3/2 magnetones.",
+     "preguntas": [
+      "2019-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los núcleos espejo ²¹Ne y ²¹Na tienen espectros de baja energía muy parecidos.",
+     "preguntas": [
+      "2023-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía cinética media de un nucleón en el núcleo es de unos 20 MeV.",
+     "preguntas": [
+      "2019-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden de llenado",
+     "puntos": [
+      "1s₁/₂, 1p₃/₂, 1p₁/₂, 1d₅/₂, 2s₁/₂, 1d₃/₂, 1f₇/₂…",
+      "El espín-órbita nuclear baja el nivel j = l + 1/2, al contrario que en el átomo."
+     ]
+    },
+    {
+     "titulo": "Paridad y espín",
+     "puntos": [
+      "Los núcleos impar-impar tienen espín entero y suelen ser inestables.",
+      "Un núcleo con J < 1 no muestra momento cuadrupolar observable."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué espín y paridad tiene un núcleo par-par?",
+     "r": "0⁺."
+    },
+    {
+     "p": "¿Cuántos nucleones caben en un nivel j?",
+     "r": "2j + 1."
+    },
+    {
+     "p": "¿Qué espín y paridad tiene el deuterón?",
+     "r": "1⁺."
+    },
+    {
+     "p": "¿Qué término explica los números mágicos?",
+     "r": "El espín-órbita."
+    },
+    {
+     "p": "¿Qué núcleos no dan señal en resonancia magnética?",
+     "r": "Los de espín 0, como ¹²C y ¹⁶O."
+    },
+    {
+     "p": "¿Qué espín y paridad tiene el ¹⁷O?",
+     "r": "5/2⁺."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-11",
+   "nombre": "Fuerza nuclear y potencial de Yukawa",
+   "resumen": "Alcance, partícula mediadora y rasgos de la interacción entre nucleones.",
+   "hechos": [
+    {
+     "texto": "La fuerza nuclear es de corto alcance, del orden de 1 fm: atractiva a 1 fm y repulsiva a distancias menores.",
+     "preguntas": [
+      "2026-128",
+      "2024-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alcance = ħ/(m·c). Con 1 fm, la masa del mediador es de unos 200 MeV/c².",
+     "preguntas": [
+      "2023-133",
+      "2014-139",
+      "2020-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de Yukawa decae más rápido que el de Coulomb.",
+     "preguntas": [
+      "2022-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es la solución de ∇²φ = (mc/ħ)²·φ − g·δ(r).",
+     "preguntas": [
+      "2025-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía de interacción entre nucleones es proporcional a g². g²/(ħc) es unas 2000 veces la constante de estructura fina.",
+     "preguntas": [
+      "2025-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desfase ¹S₀ cambia de signo hacia 250 MeV: hay un núcleo repulsivo a corta distancia.",
+     "preguntas": [
+      "2022-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una longitud de dispersión positiva en el triplete indica que existe un estado ligado: el deuterón.",
+     "preguntas": [
+      "2022-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de la sección eficaz neutrón-protón hacia atrás se debe a los términos de intercambio.",
+     "preguntas": [
+      "2023-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sección eficaz a baja energía: σ = 4π·a². Con a = 5,66 fm, 4,03 barn.",
+     "preguntas": [
+      "2021-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La longitud de onda Compton del protón es algo mayor que su tamaño, según la respuesta oficial.",
+     "preguntas": [
+      "2025-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En unidades naturales, la longitud se mide en MeV⁻¹.",
+     "preguntas": [
+      "2022-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rasgos generales",
+     "puntos": [
+      "La fuerza nuclear es casi independiente de la carga: pp, nn y np son parecidas.",
+      "También depende del espín y se satura: cada nucleón solo interacciona con sus vecinos."
+     ]
+    },
+    {
+     "titulo": "Dato útil",
+     "puntos": [
+      "ħ·c = 197 MeV·fm."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué alcance tiene la fuerza nuclear?",
+     "r": "Del orden de 1 fm."
+    },
+    {
+     "p": "¿Cómo se relacionan alcance y masa del mediador?",
+     "r": "Alcance = ħ/(m·c)."
+    },
+    {
+     "p": "¿Cuánto vale ħ·c?",
+     "r": "197 MeV·fm."
+    },
+    {
+     "p": "¿Qué sección eficaz da una longitud de dispersión a?",
+     "r": "4π·a²."
+    },
+    {
+     "p": "¿Qué significa que la fuerza nuclear se satura?",
+     "r": "Que cada nucleón solo interacciona con sus vecinos."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-12",
+   "nombre": "Fisión y reactores",
+   "resumen": "Energía por fisión, moderador, factor de reproducción y masas de los fragmentos.",
+   "hechos": [
+    {
+     "texto": "Cada fisión de ²³⁵U libera unos 200 MeV; unos 160 se los llevan los fragmentos.",
+     "preguntas": [
+      "2010-176",
+      "2021-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "1 g de ²³⁵U da 8,2·10¹⁰ J. Con ese dato se pasa de potencia a masa consumida.",
+     "preguntas": [
+      "2021-181",
+      "2015-124",
+      "2025-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un reactor de 100 MW produce del orden de 10¹⁸ fisiones por segundo.",
+     "preguntas": [
+      "2020-179",
+      "2011-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estado crítico: factor de reproducción k = 1.",
+     "preguntas": [
+      "2021-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con k = 1,001 y 10⁻³ s entre generaciones, la potencia se duplica en 0,7 s.",
+     "preguntas": [
+      "2020-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El moderador debe ser ligero y absorber poco, para llevar los neutrones a energía térmica.",
+     "preguntas": [
+      "2023-140",
+      "2024-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fisión del ²³⁵U es mucho más probable con neutrones térmicos (580 barn). Por encima de 10 MeV, ²³⁵U y ²³⁸U son parecidos.",
+     "preguntas": [
+      "2010-180",
+      "2022-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fragmentos son asimétricos: el pesado tiene masa media casi constante y el ligero crece con A.",
+     "preguntas": [
+      "2013-142",
+      "2020-093",
+      "2023-134",
+      "2025-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fisión no da siempre los mismos fragmentos; se conserva el número de nucleones.",
+     "preguntas": [
+      "2026-123",
+      "2011-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fisión espontánea instantánea: Z²/A > 47.",
+     "preguntas": [
+      "2018-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neutrones de fisión no son monoenergéticos.",
+     "preguntas": [
+      "2012-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuentes (α,n) con berilio o boro: neutrones de unos 4 MeV.",
+     "preguntas": [
+      "2010-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos de reactor",
+     "puntos": [
+      "Se emiten de media unos 2,4 neutrones por fisión de ²³⁵U.",
+      "El fragmento pesado ronda A = 140 y el ligero, A = 95."
+     ]
+    },
+    {
+     "titulo": "Control",
+     "puntos": [
+      "k < 1: subcrítico; k > 1: supercrítico.",
+      "Los neutrones retardados, menos del 1 %, hacen posible controlar el reactor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué energía libera una fisión?",
+     "r": "Unos 200 MeV."
+    },
+    {
+     "p": "¿Qué valor de k tiene un reactor crítico?",
+     "r": "k = 1."
+    },
+    {
+     "p": "¿Cómo debe ser un moderador?",
+     "r": "Ligero y poco absorbente."
+    },
+    {
+     "p": "¿Qué fragmento tiene masa casi constante?",
+     "r": "El pesado."
+    },
+    {
+     "p": "¿Cuántos neutrones se emiten por fisión?",
+     "r": "Unos 2,4."
+    },
+    {
+     "p": "¿Qué neutrones permiten controlar el reactor?",
+     "r": "Los retardados."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-13",
+   "nombre": "Fusión y astrofísica nuclear",
+   "resumen": "Reacciones D-T y D-D, barrera de Coulomb y ciclos estelares.",
+   "hechos": [
+    {
+     "texto": "D + T → ⁴He + n + 17,6 MeV. La alfa se lleva 3,5 MeV y el neutrón, 14,1.",
+     "preguntas": [
+      "2010-162",
+      "2012-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "D + D → ³H + ¹H libera 4 MeV.",
+     "preguntas": [
+      "2022-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El criterio de Lawson se aplica a la fusión.",
+     "preguntas": [
+      "2022-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por encima de la masa del hierro, la fusión absorbe energía.",
+     "preguntas": [
+      "2020-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ciclo CNO, el ¹²C actúa como catalizador.",
+     "preguntas": [
+      "2024-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barrera de Coulomb: V = 1,44·Z₁·Z₂/r, en MeV si r va en fm. Para un protón y un núcleo ligero es de 1 MeV.",
+     "preguntas": [
+      "2019-121",
+      "2015-114",
+      "2022-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos deuterones que se acercan a 2 fm necesitan 360 keV cada uno.",
+     "preguntas": [
+      "2012-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un protón necesita unos 4,4 MeV para superar la barrera del cloro.",
+     "preguntas": [
+      "2019-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Sol pierde masa según E = m·c²: 3,7·10¹⁴ kg al día.",
+     "preguntas": [
+      "2019-196",
+      "2019-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Sol hay unos 1,2·10⁵⁷ electrones.",
+     "preguntas": [
+      "2012-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la gigante roja, según la respuesta oficial, el combustible es el hidrógeno.",
+     "preguntas": [
+      "2010-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una estrella de neutrones, la proporción de electrones por neutrón es muy pequeña: 10⁻⁵ en la respuesta oficial.",
+     "preguntas": [
+      "2023-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "⁴He + ¹H y captura de un electrón: ⁵He.",
+     "preguntas": [
+      "2019-124"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclos estelares",
+     "puntos": [
+      "La cadena protón-protón domina en el Sol; el ciclo CNO, en estrellas más masivas y calientes."
+     ]
+    },
+    {
+     "titulo": "Condiciones",
+     "puntos": [
+      "Lawson: el producto de densidad por tiempo de confinamiento debe superar un mínimo.",
+      "La fusión ocurre por debajo de la barrera gracias al efecto túnel."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué energía libera D + T?",
+     "r": "17,6 MeV."
+    },
+    {
+     "p": "¿Quién se lleva más energía en D + T?",
+     "r": "El neutrón, 14,1 MeV."
+    },
+    {
+     "p": "¿Qué catalizador usa el ciclo CNO?",
+     "r": "El ¹²C."
+    },
+    {
+     "p": "¿A qué se aplica el criterio de Lawson?",
+     "r": "A la fusión."
+    },
+    {
+     "p": "¿Qué ciclo domina en el Sol?",
+     "r": "La cadena protón-protón."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-14",
+   "nombre": "Reacciones nucleares: energía umbral y tipos",
+   "resumen": "Valor Q, umbral en laboratorio, clasificación y resonancias.",
+   "hechos": [
+    {
+     "texto": "Umbral con el blanco en reposo: T = −Q·(suma de todas las masas)/(2·M_blanco). En baja energía, −Q·(1 + m_a/M).",
+     "preguntas": [
+      "2024-147",
+      "2015-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "p + p → p + p + π⁰: 280 MeV.",
+     "preguntas": [
+      "2015-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "p + p → p + p + p + antiprotón: 6·m_p·c² = 5,6 GeV.",
+     "preguntas": [
+      "2018-171",
+      "2011-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "γ + p → π⁺ + n: 151 MeV.",
+     "preguntas": [
+      "2019-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 4,5 GeV libres se puede crear como mucho un deuterio con su antimateria.",
+     "preguntas": [
+      "2015-121",
+      "2019-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía de los productos en ¹⁰B(n,α)⁷Li: la alfa se lleva 7/11 de Q. Con 2,31 MeV son 1,47, y el litio, 0,84.",
+     "preguntas": [
+      "2022-175",
+      "2025-182",
+      "2026-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una reacción (γ,n), la energía del neutrón es la del fotón menos la diferencia de masas.",
+     "preguntas": [
+      "2020-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "(p,d) y (n,d) son reacciones de transferencia directa tipo «pick-up». α + ¹⁴N → p + ¹⁷O también es de transferencia.",
+     "preguntas": [
+      "2022-148",
+      "2023-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Breit-Wigner describe una resonancia aislada: σ ∝ Γ_a·Γ_b/[(E − E_R)² + (Γ/2)²].",
+     "preguntas": [
+      "2025-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rutherford: el recuento varía como 1/sen⁴(θ/2). De 45° a 90° pasa de 450 a 39 por minuto.",
+     "preguntas": [
+      "2011-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un antineutrino, un fotón o un neutrón se identifican al equilibrar A, Z y número leptónico.",
+     "preguntas": [
+      "2013-134"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de reacción",
+     "puntos": [
+      "«Pick-up»: el proyectil arranca un nucleón. «Stripping»: el proyectil lo cede, como en (d,p).",
+      "Núcleo compuesto: vive unos 10⁻¹⁶ s. Reacción directa: unos 10⁻²² s."
+     ]
+    },
+    {
+     "titulo": "Umbral relativista",
+     "puntos": [
+      "En el umbral, todos los productos están en reposo en el centro de masas.",
+      "Q > 0: exotérmica, sin umbral. Q < 0: endotérmica, con umbral mayor que |Q|."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el umbral para crear un antiprotón en p + p?",
+     "r": "5,6 GeV, 6 masas del protón."
+    },
+    {
+     "p": "¿Por qué el umbral supera a |Q|?",
+     "r": "Porque se debe conservar el momento."
+    },
+    {
+     "p": "¿Qué es una reacción «pick-up»?",
+     "r": "El proyectil arranca un nucleón del blanco."
+    },
+    {
+     "p": "¿Qué fórmula describe una resonancia aislada?",
+     "r": "La de Breit-Wigner."
+    },
+    {
+     "p": "¿Qué energía tiene la alfa de ¹⁰B(n,α) con Q",
+     "r": "2,31 MeV? = 1,47 MeV."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-15",
+   "nombre": "Quarks y composición de los hadrones",
+   "resumen": "Cargas de los quarks y contenido de cada partícula. Son preguntas cortas y muy repetidas.",
+   "hechos": [
+    {
+     "texto": "Los quarks tienen carga fraccionaria: +2/3 (u, c, t) o −1/3 (d, s, b), en unidades de la carga del protón.",
+     "preguntas": [
+      "2010-154",
+      "2013-136",
+      "2019-201",
+      "2010-155",
+      "2022-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Protón: uud. Neutrón: udd. π⁺: u y anti-d.",
+     "preguntas": [
+      "2023-158",
+      "2010-186",
+      "2024-131",
+      "2014-169",
+      "2022-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Σ⁰: uds, con carga 0 y número bariónico 1. Ξ⁻: dss. Ξ⁰: uss, sin quark d.",
+     "preguntas": [
+      "2023-154",
+      "2023-161",
+      "2022-161",
+      "2024-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "K⁺: u y anti-s. Los kaones contienen un quark extraño.",
+     "preguntas": [
+      "2026-146",
+      "2020-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "J/ψ: c y anti-c.",
+     "preguntas": [
+      "2013-168",
+      "2025-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bariones: tres quarks. Mesones: un quark y un antiquark.",
+     "preguntas": [
+      "2020-106",
+      "2023-160",
+      "2014-151",
+      "2025-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La materia ordinaria, también un virus, solo contiene quarks u y d.",
+     "preguntas": [
+      "2021-135",
+      "2013-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Confinamiento: solo se observan estados sin color (singletes).",
+     "preguntas": [
+      "2026-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La combinación udc tiene carga +1.",
+     "preguntas": [
+      "2025-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El quark top es el más pesado. El charm tiene 1300 MeV y carga +2/3; el s, unas 200 masas del electrón.",
+     "preguntas": [
+      "2026-144",
+      "2026-147",
+      "2025-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los quarks son los constituyentes de los hadrones y tienen espín 1/2, como los leptones.",
+     "preguntas": [
+      "2012-122",
+      "2010-153",
+      "2011-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gluon es el mediador de la interacción fuerte y une a los quarks.",
+     "preguntas": [
+      "2024-151",
+      "2026-141"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Familias",
+     "puntos": [
+      "Tres familias: (u, d), (c, s) y (t, b)."
+     ]
+    },
+    {
+     "titulo": "Color",
+     "puntos": [
+      "Hay tres colores y ocho gluones, que también llevan color.",
+      "El acoplamiento fuerte baja a distancias cortas: es la libertad asintótica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué quarks forman el neutrón?",
+     "r": "udd."
+    },
+    {
+     "p": "¿Qué quarks forman el K⁺?",
+     "r": "u y anti-s."
+    },
+    {
+     "p": "¿Qué carga tiene el quark s?",
+     "r": "−1/3."
+    },
+    {
+     "p": "¿Qué quarks forman la J/ψ?",
+     "r": "c y anti-c."
+    },
+    {
+     "p": "¿Cuál es el quark más pesado?",
+     "r": "El top."
+    },
+    {
+     "p": "¿Cuántos gluones hay?",
+     "r": "Ocho."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-16",
+   "nombre": "Hadrones: isospín, extrañeza y masas",
+   "resumen": "Números cuánticos de mesones y bariones y orden de masas.",
+   "hechos": [
+    {
+     "texto": "Los mesones tienen espín entero y los bariones, semientero.",
+     "preguntas": [
+      "2015-154",
+      "2012-165",
+      "2010-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pion tiene espín 0 y paridad negativa: 0⁻.",
+     "preguntas": [
+      "2024-156",
+      "2026-143",
+      "2022-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tercera componente del isospín nuclear: T₃ = (Z − N)/2. En ¹⁴C, −1.",
+     "preguntas": [
+      "2013-126",
+      "2022-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gell-Mann-Nishijima: Q = T₃ + Y/2, con Y = B + S.",
+     "preguntas": [
+      "2025-157",
+      "2011-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Extrañeza: el quark s tiene −1; el K⁻, −1.",
+     "preguntas": [
+      "2019-193",
+      "2025-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resonancia Δ tiene isospín 3/2 y extrañeza 0.",
+     "preguntas": [
+      "2020-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barión neutro del decuplete con dos quarks s: uss, con T₃ = 1/2.",
+     "preguntas": [
+      "2024-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema π⁺π⁰ en estado D tiene isospín 2.",
+     "preguntas": [
+      "2020-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hiperones pesan más que los nucleones, piones y muones.",
+     "preguntas": [
+      "2019-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de masas: muon < kaón < protón < neutrón.",
+     "preguntas": [
+      "2026-140",
+      "2022-157",
+      "2022-130",
+      "2018-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Σ⁺ es un barión. El protón no es un leptón.",
+     "preguntas": [
+      "2025-153",
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Λ⁰ no es estable. El K⁰ corto vive unos 10⁻¹⁰ s.",
+     "preguntas": [
+      "2015-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La traza de las matrices de Gell-Mann es 0.",
+     "preguntas": [
+      "2018-170"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Masas para recordar, en MeV",
+     "puntos": [
+      "Electrón 0,511; muon 106; pion 140; kaón 495; protón 938; neutrón 940."
+     ]
+    },
+    {
+     "titulo": "Multipletes",
+     "puntos": [
+      "Isospín 1/2: nucleón y kaón. Isospín 1: pion y Σ. Isospín 0: Λ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación da la carga?",
+     "r": "Q = T₃ + Y/2."
+    },
+    {
+     "p": "¿Qué espín y paridad tiene el pion?",
+     "r": "0⁻."
+    },
+    {
+     "p": "¿Qué extrañeza tiene el quark s?",
+     "r": "−1."
+    },
+    {
+     "p": "¿Qué isospín tiene la Δ?",
+     "r": "3/2."
+    },
+    {
+     "p": "¿Qué masa tiene el muon?",
+     "r": "106 MeV."
+    },
+    {
+     "p": "¿Qué pesa más, el protón o el neutrón?",
+     "r": "El neutrón."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-17",
+   "nombre": "Leptones, bosones y Modelo Estándar",
+   "resumen": "Quién siente cada interacción, mediadores y bosón de Higgs.",
+   "hechos": [
+    {
+     "texto": "Los leptones no participan en la interacción fuerte y tienen espín 1/2.",
+     "preguntas": [
+      "2020-135",
+      "2021-134",
+      "2021-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neutrinos son fermiones. Su masa no nula se conoce por las oscilaciones.",
+     "preguntas": [
+      "2018-162",
+      "2025-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El muon es una partícula cargada. El τ⁻ no es un bosón.",
+     "preguntas": [
+      "2011-188",
+      "2023-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Números leptónicos del electrón: (1, 0, 0).",
+     "preguntas": [
+      "2018-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bosón W media la desintegración débil del Λ⁰.",
+     "preguntas": [
+      "2023-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La masa del Z⁰ es de 91,2 GeV; 80,4 GeV es la del W.",
+     "preguntas": [
+      "2019-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Higgs es una partícula escalar de 125 GeV/c², es decir, 2,2·10⁻²⁵ kg.",
+     "preguntas": [
+      "2025-159",
+      "2026-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gravitón tendría espín 2.",
+     "preguntas": [
+      "2025-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Grupo gauge del Modelo Estándar: SU(3) × SU(2) × U(1). Se basa en teorías de Yang-Mills.",
+     "preguntas": [
+      "2018-181",
+      "2023-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unificación de las interacciones fuerte, débil y electromagnética exigiría unos 10¹⁵ GeV.",
+     "preguntas": [
+      "2010-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fotino, pareja supersimétrica del fotón, tendría espín 1/2.",
+     "preguntas": [
+      "2015-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de estructura fina efectiva crece con la energía de forma logarítmica.",
+     "preguntas": [
+      "2023-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Corriente electromagnética en QED: proporcional a ψ̄γ^μψ.",
+     "preguntas": [
+      "2025-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los muones son las partículas cargadas más abundantes de la radiación cósmica a nivel del mar.",
+     "preguntas": [
+      "2022-160"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mediadores",
+     "puntos": [
+      "Electromagnética: fotón. Débil: W⁺, W⁻ y Z⁰. Fuerte: gluones."
+     ]
+    },
+    {
+     "titulo": "Familias de leptones",
+     "puntos": [
+      "Electrón, muon y tau, cada uno con su neutrino. El tau tiene 1777 MeV.",
+      "El número leptónico se conserva por familias, salvo en las oscilaciones de neutrinos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué espín tiene el Higgs?",
+     "r": "0, es escalar."
+    },
+    {
+     "p": "¿Qué masa tiene el Z⁰?",
+     "r": "91,2 GeV."
+    },
+    {
+     "p": "¿Cuál es el grupo gauge del Modelo Estándar?",
+     "r": "SU(3) × SU(2) × U(1)."
+    },
+    {
+     "p": "¿Qué prueba que los neutrinos tienen masa?",
+     "r": "Sus oscilaciones."
+    },
+    {
+     "p": "¿Qué partículas no sienten la interacción fuerte?",
+     "r": "Los leptones."
+    },
+    {
+     "p": "¿Qué partículas cósmicas cargadas dominan a nivel del mar?",
+     "r": "Los muones."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-18",
+   "nombre": "Simetrías y procesos permitidos",
+   "resumen": "Qué conserva cada interacción y cómo decidir si una reacción es posible.",
+   "hechos": [
+    {
+     "texto": "La paridad se conserva en las interacciones fuerte y electromagnética, pero no en la débil.",
+     "preguntas": [
+      "2012-124",
+      "2010-158",
+      "2023-156",
+      "2011-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La interacción débil solo produce neutrinos levógiros y antineutrinos dextrógiros.",
+     "preguntas": [
+      "2025-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La violación de CP se observó en 1964 en los kaones neutros.",
+     "preguntas": [
+      "2021-131",
+      "2024-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La interacción electromagnética conserva extrañeza, paridad y carga, pero no el isospín total.",
+     "preguntas": [
+      "2025-165",
+      "2020-133",
+      "2018-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paridad de un antifermión es opuesta a la de su fermión.",
+     "preguntas": [
+      "2012-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conjugación de carga no cambia el momento angular.",
+     "preguntas": [
+      "2020-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Permitidos: π⁺ → μ⁺ + ν_μ y K⁺ → π⁰ + μ⁺ + ν_μ.",
+     "preguntas": [
+      "2010-151",
+      "2011-194",
+      "2019-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "μ⁻ → e⁻ + antineutrino no es posible con un solo neutrino: falla el número leptónico.",
+     "preguntas": [
+      "2022-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No es posible p + antiprotón → π⁺ + π⁰: no conserva la carga.",
+     "preguntas": [
+      "2025-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se permiten η → γγ y Σ⁻ → n + π⁻.",
+     "preguntas": [
+      "2024-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "p + p → p + p + p + antiprotón es posible: conserva carga y número bariónico.",
+     "preguntas": [
+      "2023-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de vidas: fuerte < electromagnética < débil. Por eso ρ⁺ < η < μ⁻.",
+     "preguntas": [
+      "2022-151"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lista de comprobación",
+     "puntos": [
+      "Mira en este orden: carga, número bariónico, número leptónico por familia, energía y extrañeza.",
+      "La interacción débil puede cambiar la extrañeza en una unidad."
+     ]
+    },
+    {
+     "titulo": "Teorema CPT",
+     "puntos": [
+      "La combinación CPT se conserva siempre: partícula y antipartícula tienen igual masa y vida media."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué interacción viola la paridad?",
+     "r": "La débil."
+    },
+    {
+     "p": "¿En qué partículas se descubrió la violación de CP?",
+     "r": "En los kaones neutros."
+    },
+    {
+     "p": "¿Qué magnitud total no conserva la electromagnética?",
+     "r": "El isospín."
+    },
+    {
+     "p": "¿Qué helicidad tienen los neutrinos?",
+     "r": "Negativa: son levógiros."
+    },
+    {
+     "p": "¿Qué simetría se conserva siempre?",
+     "r": "CPT."
+    },
+    {
+     "p": "¿Qué se comprueba primero en una reacción?",
+     "r": "La carga."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-19",
+   "nombre": "Vidas medias, resonancias y muones cósmicos",
+   "resumen": "Relación entre anchura y vida, órdenes de magnitud por interacción y dilatación del tiempo.",
+   "hechos": [
+    {
+     "texto": "τ = ħ/Γ, con ħ = 6,58·10⁻²² MeV·s. Una anchura de 115 MeV da 5,72·10⁻²⁴ s.",
+     "preguntas": [
+      "2014-160",
+      "2015-118",
+      "2019-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un estado que vive 10⁻¹⁰ s y tiene 10 MeV presenta una anchura relativa de 10⁻¹².",
+     "preguntas": [
+      "2010-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las desintegraciones débiles tienen vidas del orden de 10⁻¹⁰ s.",
+     "preguntas": [
+      "2010-195",
+      "2018-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muon: unos 2 μs. Pion cargado: 26 ns. El π⁰ vive mucho menos.",
+     "preguntas": [
+      "2012-119",
+      "2024-155",
+      "2019-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neutrón libre vive unos 879 s de media; su semivida es de unos 10 minutos.",
+     "preguntas": [
+      "2024-150",
+      "2025-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muones cósmicos: la vida media se multiplica por γ. La probabilidad de llegar al suelo es e^(−t/(γτ)).",
+     "preguntas": [
+      "2025-101",
+      "2020-104"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órdenes de magnitud",
+     "puntos": [
+      "Fuerte: 10⁻²³ s. Electromagnética: de 10⁻²⁰ a 10⁻¹⁶ s. Débil: de 10⁻¹³ s en adelante."
+     ]
+    },
+    {
+     "titulo": "Relatividad",
+     "puntos": [
+      "Un muon a 0,985·c tiene γ = 5,8 y recorre de media unos 3,4 km.",
+      "Las resonancias como la Δ de 1232 MeV se detectan como un pico ancho en la sección eficaz."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se relacionan anchura y vida media?",
+     "r": "τ = ħ/Γ."
+    },
+    {
+     "p": "¿Cuánto vive un muon?",
+     "r": "Unos 2 μs."
+    },
+    {
+     "p": "¿Cuánto vive un neutrón libre?",
+     "r": "Unos 879 s de vida media."
+    },
+    {
+     "p": "¿Qué interacción produce desintegraciones de 10⁻²³ s?",
+     "r": "La fuerte."
+    },
+    {
+     "p": "¿Cuánto vive un pion cargado?",
+     "r": "26 ns."
+    }
+   ]
+  },
+  {
+   "id": "nuclear-20",
+   "nombre": "Cinemática de desintegraciones y aniquilación",
+   "resumen": "Conservación de energía y momento en casos sencillos.",
+   "hechos": [
+    {
+     "texto": "Aniquilación en reposo: dos fotones de 511 keV en sentidos opuestos, con λ = 2,43·10⁻³ nm.",
+     "preguntas": [
+      "2018-124",
+      "2011-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "π⁰ → γγ en reposo: cada fotón lleva 67,5 MeV y λ = 1,84·10⁻¹⁴ m.",
+     "preguntas": [
+      "2018-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desintegración en dos cuerpos: E₁ = (M² + m₁² − m₂²)·c²/(2M). Con π⁺ → μ⁺ + ν, m₂ = 0.",
+     "preguntas": [
+      "2025-161",
+      "2018-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía cinética total liberada = masa inicial − suma de masas finales. Υ → τ⁺τ⁻: 5900 MeV.",
+     "preguntas": [
+      "2023-147",
+      "2018-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Choque totalmente inelástico: el momento final es el del proyectil, p·c = √(T² + 2·T·m·c²). En el ejemplo, 4,58 MeV/c.",
+     "preguntas": [
+      "2026-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía máxima que un neutrino de 1,5 MeV cede a un electrón: 1,3 MeV.",
+     "preguntas": [
+      "2026-163"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Procedimiento",
+     "puntos": [
+      "Usa el sistema en reposo: los dos productos tienen momentos iguales y opuestos.",
+      "E² = (p·c)² + (m·c²)²."
+     ]
+    },
+    {
+     "titulo": "Observaciones",
+     "puntos": [
+      "Un par no se puede aniquilar en un solo fotón libre, porque no se conservaría el momento.",
+      "El producto más ligero se lleva más energía cinética."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos fotones da la aniquilación en reposo?",
+     "r": "Dos, de 511 keV."
+    },
+    {
+     "p": "¿Por qué no basta un solo fotón?",
+     "r": "Porque no se conserva el momento."
+    },
+    {
+     "p": "¿Qué energía lleva cada fotón del π⁰?",
+     "r": "67,5 MeV."
+    },
+    {
+     "p": "¿Qué producto se lleva más energía cinética?",
+     "r": "El más ligero."
+    },
+    {
+     "p": "¿Qué relación une energía y momento?",
+     "r": "E² = (p·c)² + (m·c²)²."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2011-183": "nuclear-01",
+  "2019-165": "nuclear-01",
+  "2021-182": "nuclear-01",
+  "2025-140": "nuclear-01",
+  "2018-138": "nuclear-01",
+  "2024-140": "nuclear-01",
+  "2020-091": "nuclear-01",
+  "2019-166": "nuclear-01",
+  "2026-138": "nuclear-01",
+  "2010-147": "nuclear-01",
+  "2015-134": "nuclear-01",
+  "2011-196": "nuclear-01",
+  "2014-180": "nuclear-01",
+  "2014-194": "nuclear-01",
+  "2026-126": "nuclear-01",
+  "2024-207": "nuclear-01",
+  "2018-136": "nuclear-01",
+  "2023-145": "nuclear-01",
+  "2020-094": "nuclear-01",
+  "2011-193": "nuclear-01",
+  "2012-123": "nuclear-01",
+  "2022-135": "nuclear-01",
+  "2018-140": "nuclear-01",
+  "2021-122": "nuclear-01",
+  "2011-195": "nuclear-01",
+  "2025-145": "nuclear-01",
+  "2011-176": "nuclear-01",
+  "2013-141": "nuclear-01",
+  "2015-216": "nuclear-01",
+  "2012-154": "nuclear-01",
+  "2026-133": "nuclear-01",
+  "2015-151": "nuclear-01",
+  "2026-124": "nuclear-01",
+  "2018-135": "nuclear-01",
+  "2022-143": "nuclear-02",
+  "2012-126": "nuclear-02",
+  "2012-120": "nuclear-02",
+  "2015-132": "nuclear-02",
+  "2018-133": "nuclear-02",
+  "2019-171": "nuclear-02",
+  "2021-124": "nuclear-02",
+  "2025-139": "nuclear-02",
+  "2021-116": "nuclear-02",
+  "2026-132": "nuclear-02",
+  "2012-148": "nuclear-02",
+  "2011-173": "nuclear-02",
+  "2026-164": "nuclear-02",
+  "2014-150": "nuclear-02",
+  "2026-135": "nuclear-02",
+  "2013-125": "nuclear-03",
+  "2024-138": "nuclear-03",
+  "2011-182": "nuclear-03",
+  "2013-139": "nuclear-03",
+  "2024-142": "nuclear-03",
+  "2022-149": "nuclear-03",
+  "2014-155": "nuclear-03",
+  "2014-162": "nuclear-03",
+  "2021-123": "nuclear-03",
+  "2021-127": "nuclear-03",
+  "2022-207": "nuclear-03",
+  "2010-189": "nuclear-03",
+  "2014-163": "nuclear-03",
+  "2015-127": "nuclear-03",
+  "2022-132": "nuclear-03",
+  "2018-139": "nuclear-03",
+  "2020-100": "nuclear-03",
+  "2021-129": "nuclear-03",
+  "2015-143": "nuclear-03",
+  "2022-139": "nuclear-03",
+  "2022-142": "nuclear-03",
+  "2014-154": "nuclear-04",
+  "2022-133": "nuclear-04",
+  "2025-141": "nuclear-04",
+  "2019-163": "nuclear-04",
+  "2026-134": "nuclear-04",
+  "2018-134": "nuclear-04",
+  "2012-146": "nuclear-04",
+  "2022-147": "nuclear-04",
+  "2019-169": "nuclear-04",
+  "2020-119": "nuclear-04",
+  "2023-142": "nuclear-05",
+  "2010-149": "nuclear-05",
+  "2011-172": "nuclear-05",
+  "2020-098": "nuclear-05",
+  "2026-127": "nuclear-05",
+  "2025-143": "nuclear-05",
+  "2022-137": "nuclear-05",
+  "2024-132": "nuclear-05",
+  "2022-134": "nuclear-05",
+  "2025-136": "nuclear-05",
+  "2020-117": "nuclear-05",
+  "2010-182": "nuclear-05",
+  "2018-165": "nuclear-05",
+  "2010-161": "nuclear-05",
+  "2024-139": "nuclear-05",
+  "2014-172": "nuclear-05",
+  "2026-131": "nuclear-05",
+  "2012-128": "nuclear-05",
+  "2025-147": "nuclear-06",
+  "2026-142": "nuclear-06",
+  "2010-199": "nuclear-06",
+  "2025-150": "nuclear-06",
+  "2018-143": "nuclear-06",
+  "2018-137": "nuclear-06",
+  "2020-096": "nuclear-06",
+  "2010-188": "nuclear-06",
+  "2013-167": "nuclear-06",
+  "2020-132": "nuclear-06",
+  "2026-136": "nuclear-06",
+  "2022-136": "nuclear-06",
+  "2013-140": "nuclear-06",
+  "2019-172": "nuclear-06",
+  "2025-206": "nuclear-06",
+  "2024-135": "nuclear-06",
+  "2012-139": "nuclear-06",
+  "2022-144": "nuclear-06",
+  "2024-141": "nuclear-06",
+  "2011-211": "nuclear-06",
+  "2025-142": "nuclear-06",
+  "2010-178": "nuclear-06",
+  "2022-140": "nuclear-06",
+  "2015-148": "nuclear-06",
+  "2021-126": "nuclear-06",
+  "2019-168": "nuclear-06",
+  "2025-146": "nuclear-06",
+  "2023-148": "nuclear-06",
+  "2012-145": "nuclear-06",
+  "2024-145": "nuclear-06",
+  "2024-143": "nuclear-06",
+  "2014-153": "nuclear-06",
+  "2023-136": "nuclear-06",
+  "2019-154": "nuclear-06",
+  "2023-132": "nuclear-06",
+  "2023-151": "nuclear-06",
+  "2019-164": "nuclear-06",
+  "2023-108": "nuclear-06",
+  "2010-200": "nuclear-06",
+  "2024-106": "nuclear-07",
+  "2012-125": "nuclear-07",
+  "2013-164": "nuclear-07",
+  "2020-099": "nuclear-07",
+  "2013-131": "nuclear-07",
+  "2013-132": "nuclear-07",
+  "2023-138": "nuclear-07",
+  "2014-174": "nuclear-07",
+  "2022-138": "nuclear-07",
+  "2021-112": "nuclear-07",
+  "2014-152": "nuclear-07",
+  "2024-134": "nuclear-07",
+  "2020-114": "nuclear-07",
+  "2023-130": "nuclear-07",
+  "2022-145": "nuclear-07",
+  "2020-118": "nuclear-07",
+  "2011-170": "nuclear-07",
+  "2021-121": "nuclear-07",
+  "2015-129": "nuclear-07",
+  "2023-150": "nuclear-07",
+  "2012-135": "nuclear-07",
+  "2026-122": "nuclear-08",
+  "2019-130": "nuclear-08",
+  "2024-130": "nuclear-08",
+  "2018-160": "nuclear-08",
+  "2023-137": "nuclear-08",
+  "2015-156": "nuclear-08",
+  "2019-176": "nuclear-08",
+  "2013-135": "nuclear-08",
+  "2018-167": "nuclear-08",
+  "2015-126": "nuclear-08",
+  "2011-174": "nuclear-08",
+  "2020-121": "nuclear-08",
+  "2018-156": "nuclear-08",
+  "2019-128": "nuclear-08",
+  "2022-129": "nuclear-08",
+  "2010-190": "nuclear-08",
+  "2020-123": "nuclear-08",
+  "2024-206": "nuclear-08",
+  "2020-126": "nuclear-08",
+  "2019-188": "nuclear-08",
+  "2019-200": "nuclear-09",
+  "2019-181": "nuclear-09",
+  "2012-253": "nuclear-09",
+  "2018-158": "nuclear-09",
+  "2011-220": "nuclear-09",
+  "2023-127": "nuclear-09",
+  "2011-177": "nuclear-09",
+  "2022-123": "nuclear-09",
+  "2015-131": "nuclear-09",
+  "2022-128": "nuclear-09",
+  "2010-192": "nuclear-09",
+  "2024-133": "nuclear-09",
+  "2011-190": "nuclear-09",
+  "2014-171": "nuclear-09",
+  "2012-132": "nuclear-09",
+  "2023-135": "nuclear-09",
+  "2024-136": "nuclear-09",
+  "2021-119": "nuclear-09",
+  "2022-118": "nuclear-09",
+  "2014-143": "nuclear-09",
+  "2022-122": "nuclear-09",
+  "2018-155": "nuclear-09",
+  "2015-144": "nuclear-09",
+  "2010-152": "nuclear-09",
+  "2018-176": "nuclear-09",
+  "2024-129": "nuclear-10",
+  "2011-212": "nuclear-10",
+  "2020-120": "nuclear-10",
+  "2025-128": "nuclear-10",
+  "2022-120": "nuclear-10",
+  "2020-102": "nuclear-10",
+  "2023-129": "nuclear-10",
+  "2021-114": "nuclear-10",
+  "2023-131": "nuclear-10",
+  "2021-118": "nuclear-10",
+  "2018-157": "nuclear-10",
+  "2015-149": "nuclear-10",
+  "2023-206": "nuclear-10",
+  "2018-161": "nuclear-10",
+  "2025-127": "nuclear-10",
+  "2019-186": "nuclear-10",
+  "2023-139": "nuclear-10",
+  "2019-173": "nuclear-10",
+  "2026-128": "nuclear-11",
+  "2024-006": "nuclear-11",
+  "2023-133": "nuclear-11",
+  "2014-139": "nuclear-11",
+  "2020-138": "nuclear-11",
+  "2022-126": "nuclear-11",
+  "2025-132": "nuclear-11",
+  "2025-129": "nuclear-11",
+  "2022-124": "nuclear-11",
+  "2022-121": "nuclear-11",
+  "2023-141": "nuclear-11",
+  "2021-117": "nuclear-11",
+  "2025-114": "nuclear-11",
+  "2022-001": "nuclear-11",
+  "2010-176": "nuclear-12",
+  "2021-130": "nuclear-12",
+  "2021-181": "nuclear-12",
+  "2015-124": "nuclear-12",
+  "2025-126": "nuclear-12",
+  "2020-179": "nuclear-12",
+  "2011-191": "nuclear-12",
+  "2021-120": "nuclear-12",
+  "2020-097": "nuclear-12",
+  "2023-140": "nuclear-12",
+  "2024-148": "nuclear-12",
+  "2010-180": "nuclear-12",
+  "2022-127": "nuclear-12",
+  "2013-142": "nuclear-12",
+  "2020-093": "nuclear-12",
+  "2023-134": "nuclear-12",
+  "2025-135": "nuclear-12",
+  "2026-123": "nuclear-12",
+  "2011-185": "nuclear-12",
+  "2018-154": "nuclear-12",
+  "2012-137": "nuclear-12",
+  "2010-171": "nuclear-12",
+  "2010-162": "nuclear-13",
+  "2012-144": "nuclear-13",
+  "2022-146": "nuclear-13",
+  "2022-125": "nuclear-13",
+  "2020-124": "nuclear-13",
+  "2024-137": "nuclear-13",
+  "2019-121": "nuclear-13",
+  "2015-114": "nuclear-13",
+  "2022-119": "nuclear-13",
+  "2012-133": "nuclear-13",
+  "2019-187": "nuclear-13",
+  "2019-196": "nuclear-13",
+  "2019-019": "nuclear-13",
+  "2012-159": "nuclear-13",
+  "2010-191": "nuclear-13",
+  "2023-198": "nuclear-13",
+  "2019-124": "nuclear-13",
+  "2024-147": "nuclear-14",
+  "2015-122": "nuclear-14",
+  "2015-117": "nuclear-14",
+  "2018-171": "nuclear-14",
+  "2011-221": "nuclear-14",
+  "2019-143": "nuclear-14",
+  "2015-121": "nuclear-14",
+  "2019-195": "nuclear-14",
+  "2022-175": "nuclear-14",
+  "2025-182": "nuclear-14",
+  "2026-129": "nuclear-14",
+  "2020-092": "nuclear-14",
+  "2022-148": "nuclear-14",
+  "2023-153": "nuclear-14",
+  "2025-131": "nuclear-14",
+  "2011-197": "nuclear-14",
+  "2013-134": "nuclear-14",
+  "2010-154": "nuclear-15",
+  "2013-136": "nuclear-15",
+  "2019-201": "nuclear-15",
+  "2010-155": "nuclear-15",
+  "2022-154": "nuclear-15",
+  "2023-158": "nuclear-15",
+  "2010-186": "nuclear-15",
+  "2024-131": "nuclear-15",
+  "2014-169": "nuclear-15",
+  "2022-156": "nuclear-15",
+  "2023-154": "nuclear-15",
+  "2023-161": "nuclear-15",
+  "2022-161": "nuclear-15",
+  "2024-154": "nuclear-15",
+  "2026-146": "nuclear-15",
+  "2020-137": "nuclear-15",
+  "2013-168": "nuclear-15",
+  "2025-158": "nuclear-15",
+  "2020-106": "nuclear-15",
+  "2023-160": "nuclear-15",
+  "2014-151": "nuclear-15",
+  "2025-155": "nuclear-15",
+  "2021-135": "nuclear-15",
+  "2013-155": "nuclear-15",
+  "2026-145": "nuclear-15",
+  "2025-162": "nuclear-15",
+  "2026-144": "nuclear-15",
+  "2026-147": "nuclear-15",
+  "2025-154": "nuclear-15",
+  "2012-122": "nuclear-15",
+  "2010-153": "nuclear-15",
+  "2011-198": "nuclear-15",
+  "2024-151": "nuclear-15",
+  "2026-141": "nuclear-15",
+  "2015-154": "nuclear-16",
+  "2012-165": "nuclear-16",
+  "2010-202": "nuclear-16",
+  "2024-156": "nuclear-16",
+  "2026-143": "nuclear-16",
+  "2022-158": "nuclear-16",
+  "2013-126": "nuclear-16",
+  "2022-131": "nuclear-16",
+  "2025-157": "nuclear-16",
+  "2011-213": "nuclear-16",
+  "2019-193": "nuclear-16",
+  "2025-163": "nuclear-16",
+  "2020-103": "nuclear-16",
+  "2024-149": "nuclear-16",
+  "2020-107": "nuclear-16",
+  "2019-202": "nuclear-16",
+  "2026-140": "nuclear-16",
+  "2022-157": "nuclear-16",
+  "2022-130": "nuclear-16",
+  "2018-159": "nuclear-16",
+  "2025-153": "nuclear-16",
+  "2022-159": "nuclear-16",
+  "2015-174": "nuclear-16",
+  "2018-170": "nuclear-16",
+  "2020-135": "nuclear-17",
+  "2021-134": "nuclear-17",
+  "2021-132": "nuclear-17",
+  "2018-162": "nuclear-17",
+  "2025-160": "nuclear-17",
+  "2011-188": "nuclear-17",
+  "2023-163": "nuclear-17",
+  "2018-169": "nuclear-17",
+  "2023-157": "nuclear-17",
+  "2019-189": "nuclear-17",
+  "2025-159": "nuclear-17",
+  "2026-006": "nuclear-17",
+  "2025-164": "nuclear-17",
+  "2018-181": "nuclear-17",
+  "2023-155": "nuclear-17",
+  "2010-150": "nuclear-17",
+  "2015-168": "nuclear-17",
+  "2023-162": "nuclear-17",
+  "2025-156": "nuclear-17",
+  "2022-160": "nuclear-17",
+  "2012-124": "nuclear-18",
+  "2010-158": "nuclear-18",
+  "2023-156": "nuclear-18",
+  "2011-210": "nuclear-18",
+  "2025-138": "nuclear-18",
+  "2021-131": "nuclear-18",
+  "2024-153": "nuclear-18",
+  "2025-165": "nuclear-18",
+  "2020-133": "nuclear-18",
+  "2018-175": "nuclear-18",
+  "2012-259": "nuclear-18",
+  "2020-105": "nuclear-18",
+  "2010-151": "nuclear-18",
+  "2011-194": "nuclear-18",
+  "2019-161": "nuclear-18",
+  "2022-150": "nuclear-18",
+  "2025-152": "nuclear-18",
+  "2024-158": "nuclear-18",
+  "2023-152": "nuclear-18",
+  "2022-151": "nuclear-18",
+  "2014-160": "nuclear-19",
+  "2015-118": "nuclear-19",
+  "2019-140": "nuclear-19",
+  "2010-167": "nuclear-19",
+  "2010-195": "nuclear-19",
+  "2018-174": "nuclear-19",
+  "2012-119": "nuclear-19",
+  "2024-155": "nuclear-19",
+  "2019-192": "nuclear-19",
+  "2024-150": "nuclear-19",
+  "2025-134": "nuclear-19",
+  "2025-101": "nuclear-19",
+  "2020-104": "nuclear-19",
+  "2018-124": "nuclear-20",
+  "2011-203": "nuclear-20",
+  "2018-164": "nuclear-20",
+  "2025-161": "nuclear-20",
+  "2018-183": "nuclear-20",
+  "2023-147": "nuclear-20",
+  "2018-163": "nuclear-20",
+  "2026-097": "nuclear-20",
+  "2026-163": "nuclear-20"
+ }
+}
